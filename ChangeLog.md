@@ -1,5 +1,4 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
----
 
 ### jPOS 1.8.7
 
