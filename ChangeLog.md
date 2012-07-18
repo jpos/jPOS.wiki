@@ -2,6 +2,7 @@
 
 ### jPOS 1.8.7
 * FSDMsg binary fields can be used as key (they get converted to hex when looking for the schema) [74d306c](https://github.com/jpos/jPOS/commit/74d306c71e39ebe38788638c741e48d1909a0f60)
+* ISOServer start/end now shows remote port number in realm
 
 ### jPOS 1.8.6 -- released 06/29/2012 (f075bf3)
 
