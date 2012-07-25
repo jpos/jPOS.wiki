@@ -3,7 +3,7 @@ Cribbed from: [https://github.com/diaspora/diaspora/wiki/Git-Workflow](https://g
 
 If you're familiar with git and GitHub, here's the short version of what you need to know. Once you fork and clone the jPOS code:
 
-*  **Don't develop on the master branch.** Always create a development branch specific to the issue(https://github.com/jpos/jPOS/issues) you're working on. Name it by issue # and description. For example, if you're working on Issue #359, an aspect naming fix, your development branch should be called 359-aspect-names. If you decide to work on another issue mid-stream, create a new branch for that issue--don't work on both in one branch.
+*  **Don't develop on the master branch.** Always create a development branch [specific to the issue](https://github.com/jpos/jPOS/issues) you're working on. Name it by issue # and description. For example, if you're working on Issue #359, an aspect naming fix, your development branch should be called 359-aspect-names. If you decide to work on another issue mid-stream, create a new branch for that issue--don't work on both in one branch.
 
 * **Do not merge** the upstream master with your development branch; **rebase** your branch on top of the upstream master.
 
