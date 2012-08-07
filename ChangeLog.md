@@ -3,6 +3,7 @@
 
 
 ### jPOS 1.8.7
+* [jPOS-85](https://jpos.org/issues/issue/jPOS-85) UnsupportedOperationException in BaseChannel.closeSocket when using SunJSSESocketFactory
 * XMLPackager.unpack input stream now honors header
 * FSDMsg binary fields can be used as key (they get converted to hex when looking for the schema) [74d306c](https://github.com/jpos/jPOS/commit/74d306c71e39ebe38788638c741e48d1909a0f60)
 * ISOServer start/end now shows remote port number in realm
