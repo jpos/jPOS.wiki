@@ -3,6 +3,7 @@
 
 
 ### jPOS 1.8.7
+* [jPOS-90](https://jpos.org/issues/issue/jPOS-90) Defect while extracting account number in EncryptedPIN
 * [jPOS-89](https://jpos.org/issues/issue/jPOS-89) GroupSelector's select should not be called if prepare is ABORTING (IMPORTANT NOTICE: make sure you don't need to set the `call-selector-on-abort` property)
 * Added wait-for-workers-on-stop to ChannelAdaptor [pull#14](https://github.com/jpos/jPOS/pull/14) [8e97165](https://github.com/jpos/jPOS/commit/8e9716574ced209dbd04e22190fe8af88f8b2724)
 * BaseChannel now has a setSoLinger method
