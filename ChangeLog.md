@@ -1,6 +1,9 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 1.8.9
+
+### jPOS 1.8.8 -- released 10/27/2012 (0c2925a)
 
 ### jPOS 1.8.7
 * [jPOS-94](https://jpos.org/issues/issue/jPOS-94) KeepAlive not honored in BaseChannel.connect(Socket)
