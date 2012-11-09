@@ -2,6 +2,9 @@
 ----
 
 ### jPOS 1.8.9
+* New Build system Gradle
+* added ISOUtil.calcLUHN
+* added ISOUtil.getRandomBlock
 
 ### jPOS 1.8.8 -- released 10/27/2012 (0c2925a)
 
