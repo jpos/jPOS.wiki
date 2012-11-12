@@ -5,6 +5,7 @@
 * New Build system Gradle
 * added ISOUtil.calcLUHN
 * added ISOUtil.getRandomBlock
+* [jPOS-95](https://jpos.org/issues/issue/jPOS-95) jPOS-95 Handling different character encodings by FSDMsg
 
 ### jPOS 1.8.8 -- released 10/27/2012 (0c2925a)
 
