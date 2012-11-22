@@ -2,11 +2,14 @@
 ----
 
 ### jPOS 1.8.9
-* New Build system Gradle
-* added ISOUtil.calcLUHN
-* added ISOUtil.getRandomBlock
+* added `IFE_LLLEBINARY` (Binary version of IFE_LLLCHAR)
+* added `EbcdicBinaryInterpreter`
+* added `ISOUtil.asciiToEbcdic(byte[] s, byte[] e, int offset)`
+* added `ISOUtil.char calcLUHN (String p)`
+* added `ISOUtil.String getRandomDigits(Random r, int l, int radix)`
 * [jPOS-95](https://jpos.org/issues/issue/jPOS-95) jPOS-95 Handling different character encodings by FSDMsg
-
+* New Build system Gradle
+* 
 ### jPOS 1.8.8 -- released 10/27/2012 (0c2925a)
 
 ### jPOS 1.8.7
