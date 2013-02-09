@@ -2,6 +2,8 @@
 ----
 
 ### jPOS 1.8.9
+* Added INSTALL support (backported from jPOS-EE, extract META-INF/q2/installs from available jars)
+* Context.dumpMap is now protected
 * added `IFE_LLLEBINARY` (Binary version of IFE_LLLCHAR)
 * added `EbcdicBinaryInterpreter`
 * added `ISOUtil.asciiToEbcdic(byte[] s, byte[] e, int offset)`
