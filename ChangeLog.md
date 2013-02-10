@@ -2,6 +2,7 @@
 ----
 
 ### jPOS 1.8.9
+* GenericPackager supports 'jar:' prefix in packager-config
 * Added INSTALL support (backported from jPOS-EE, extract META-INF/q2/installs from available jars)
 * Context.dumpMap is now protected
 * added `IFE_LLLEBINARY` (Binary version of IFE_LLLCHAR)
