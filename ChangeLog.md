@@ -2,6 +2,7 @@
 ----
 
 ### jPOS 1.8.9
+* [jPOS-98](https://jpos.org/issues/issue/jPOS-98) Context not serializable to JESpace
 * Added `org.jpos.util.BufferedExceptionLogListener`
 * GenericPackager supports 'jar:' prefix in packager-config
 * Added INSTALL support (backported from jPOS-EE, extract META-INF/q2/installs from available jars)
