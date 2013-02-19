@@ -2,6 +2,8 @@
 ----
 
 ### jPOS 1.8.9
+* KeyStoreAdaptor now registers with the NameRegistrar at init time
+* Upgraded to Gradle wrapper 1.4
 * [jPOS-98](https://jpos.org/issues/issue/jPOS-98) Context not serializable to JESpace
 * Added `org.jpos.util.BufferedExceptionLogListener`
 * GenericPackager supports 'jar:' prefix in packager-config
