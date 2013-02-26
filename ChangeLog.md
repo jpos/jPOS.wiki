@@ -2,6 +2,7 @@
 ----
 
 ### jPOS 1.8.9
+* BaseChannel removed double notification to observers at `connect` time
 * KeyStoreAdaptor now registers with the NameRegistrar at init time
 * Upgraded to Gradle wrapper 1.4
 * [jPOS-98](https://jpos.org/issues/issue/jPOS-98) Context not serializable to JESpace
