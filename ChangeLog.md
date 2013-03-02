@@ -1,7 +1,12 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 1.9.1
+
+### jPOS 1.9.0 -- released 2012-03-02
+
 ### jPOS 1.8.9
+* JESpace has now a default txn lock timeout of 5s (instead of JE's default 500ms)
 * BaseChannel removed double notification to observers at `connect` time
 * KeyStoreAdaptor now registers with the NameRegistrar at init time
 * Upgraded to Gradle wrapper 1.4
