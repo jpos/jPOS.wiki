@@ -2,6 +2,7 @@
 ----
 
 ### jPOS 1.9.1
+* TransactionManager `call-selector-on-abort` property now defaults to true
 
 ### jPOS 1.9.0 -- released 2012-03-02
 
