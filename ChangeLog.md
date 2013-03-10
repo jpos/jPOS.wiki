@@ -3,6 +3,7 @@
 
 ### jPOS 1.9.1
 * TransactionManager `call-selector-on-abort` property now defaults to true
+* Added QThreadPoolExecutor contributed by Damien [pull/18](https://github.com/jpos/jPOS/pull/18)
 
 ### jPOS 1.9.0 -- released 2012-03-02
 
