@@ -4,6 +4,7 @@
 ### jPOS 1.9.1
 * TransactionManager `call-selector-on-abort` property now defaults to true
 * Added QThreadPoolExecutor contributed by Damien [pull/18](https://github.com/jpos/jPOS/pull/18)
+* QServer now fire connect/disconnect events contributed by Chhil [pull 22](https://github.com/jpos/jPOS/pull/22) and [pull 23](https://github.com/jpos/jPOS/pull/23).
 
 ### jPOS 1.9.0 -- released 2012-03-02
 
