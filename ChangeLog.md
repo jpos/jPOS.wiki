@@ -5,6 +5,7 @@
 * TransactionManager `call-selector-on-abort` property now defaults to true
 * Added QThreadPoolExecutor contributed by Damien [pull/18](https://github.com/jpos/jPOS/pull/18)
 * QServer now fire connect/disconnect events contributed by Chhil [pull 22](https://github.com/jpos/jPOS/pull/22) and [pull 23](https://github.com/jpos/jPOS/pull/23).
+* Continue logging if log rotation fails on `RotateLogListener` and `DailyLogListener`
 
 ### jPOS 1.9.0 -- released 2012-03-02
 
@@ -25,7 +26,7 @@
 * added `ISOUtil.String getRandomDigits(Random r, int l, int radix)`
 * [jPOS-95](https://jpos.org/issues/issue/jPOS-95) jPOS-95 Handling different character encodings by FSDMsg
 * New Build system Gradle
-* 
+
 ### jPOS 1.8.8 -- released 10/27/2012 (0c2925a)
 
 ### jPOS 1.8.7
