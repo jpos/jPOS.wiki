@@ -9,7 +9,7 @@
 * Assorted contributed [code inspections](https://github.com/jpos/jPOS/pull/25)
 * Bugfix for ArrayIndexOutOfRange in EuroSubFieldPackager
 
-### jPOS 1.9.0 -- released 2012-03-02
+### jPOS 1.9.0 -- released 2013-03-02
 
 ### jPOS 1.8.9
 * JESpace has now a default txn lock timeout of 5s (instead of JE's default 500ms)
