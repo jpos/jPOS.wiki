@@ -9,6 +9,7 @@
 * Assorted contributed [code inspections](https://github.com/jpos/jPOS/pull/25)
 * Bugfix for ArrayIndexOutOfRange in EuroSubFieldPackager
 * Contributed IFE_LLLLCHAR and IFE_LLLLBINARY field packagers
+* QExec now has an QFactory alias, logs stdout to jPOS logger
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
