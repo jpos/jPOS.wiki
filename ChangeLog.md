@@ -11,6 +11,7 @@
 * Contributed IFE_LLLLCHAR and IFE_LLLLBINARY field packagers
 * QExec now has an QFactory alias, logs stdout to jPOS logger
 * SystemMonitor can run optional scripts (using multiple `script` properties)
+* [jPOS-104](https://jpos.org/issues/issue/jPOS-104) make sure the TransactionManager `sessions <= max-sessions <= max-active-sessions`
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
