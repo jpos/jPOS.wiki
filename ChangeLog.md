@@ -14,7 +14,7 @@
 * [jPOS-104](https://jpos.org/issues/issue/jPOS-104) make sure the TransactionManager `sessions <= max-sessions <= max-active-sessions`
 * [jPOS-103](https://jpos.org/issues/issue/jPOS-103) BaseChannel now has default 5 minutes timeout
 * [jPOS-101](https://jpos.org/issues/issue/jPOS-101) ISOAmount constructor forces ISOCurrency scale
-
+* `org.jpos.iso.Connector` now supports a `preserve-source-header` property (defaults to 'true')
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
