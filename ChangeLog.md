@@ -15,6 +15,8 @@
 * [jPOS-103](https://jpos.org/issues/issue/jPOS-103) BaseChannel now has default 5 minutes timeout
 * [jPOS-101](https://jpos.org/issues/issue/jPOS-101) ISOAmount constructor forces ISOCurrency scale
 * `org.jpos.iso.Connector` now supports a `preserve-source-header` property (defaults to 'true')
+d
+* Q2 now honors optional 'ignore' attribute in QBean descriptors
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
