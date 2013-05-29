@@ -5,7 +5,6 @@
 * TransactionManager `call-selector-on-abort` property now defaults to true
 * Added QThreadPoolExecutor contributed by Damien [pull/18](https://github.com/jpos/jPOS/pull/18)
 * QServer now fire connect/disconnect events contributed by Chhil [pull 22](https://github.com/jpos/jPOS/pull/22) and [pull 23](https://github.com/jpos/jPOS/pull/23).
-* Continue logging if log rotation fails on `RotateLogListener` and `DailyLogListener`
 * Assorted contributed [code inspections](https://github.com/jpos/jPOS/pull/25)
 * Bugfix for ArrayIndexOutOfRange in EuroSubFieldPackager
 * Contributed IFE_LLLLCHAR and IFE_LLLLBINARY field packagers
