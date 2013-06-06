@@ -16,6 +16,7 @@
 * `org.jpos.iso.Connector` now supports a `preserve-source-header` property (defaults to 'true')
 d
 * Q2 now honors optional 'enabled' attribute in QBean descriptors
+* PADChannel now supports ['delay' property](http://jpos.org/blog/2013/06/padchannel-delay-on-send/).
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
