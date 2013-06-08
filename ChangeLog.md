@@ -17,6 +17,8 @@
 d
 * Q2 now honors optional 'enabled' attribute in QBean descriptors
 * PADChannel now supports ['delay' property](http://jpos.org/blog/2013/06/padchannel-delay-on-send/).
+* Added `org.jpos.util.ConcurrentUtil`
+* [jPOS-102](https://jpos.org/issues/issue/jPOS-102) QMUX use ScheduledThreadPoolExecutor
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
