@@ -21,6 +21,7 @@ d
 * [jPOS-102](https://jpos.org/issues/issue/jPOS-102) QMUX use ScheduledThreadPoolExecutor
 * [jPOS-55](https://jpos.org/issues/issue/jPOS-55) QMUX getKey - make sure MTI is padded to 4 positions
 * [jPOS-63](https://jpos.org/issues/issue/jPOS-63) Filter sensitive in org.jpos.transaction.Context dumpMap
+* [jPOS-61](https://jpos.org/issues/issue/jPOS-61) Extending SMAdapter for support validation and generation of EMV Application Cryptograms ARQC/TC/AAC and ARPC
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
