@@ -19,6 +19,7 @@ d
 * PADChannel now supports ['delay' property](http://jpos.org/blog/2013/06/padchannel-delay-on-send/).
 * Added `org.jpos.util.ConcurrentUtil`
 * [jPOS-102](https://jpos.org/issues/issue/jPOS-102) QMUX use ScheduledThreadPoolExecutor
+* [jPOS-55](https://jpos.org/issues/issue/jPOS-55) QMUX getKey - make sure MTI is padded to 4 positions
 
 ### jPOS 1.9.0 -- released 2013-03-02
 
