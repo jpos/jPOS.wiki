@@ -1,6 +1,10 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 1.9.3
+
+### jPOS 1.9.2 -- released 2013-08-03
+
 ### jPOS 1.9.1
 * TransactionManager sets activity related thread name 
 * TransactionManager `call-selector-on-abort` property now defaults to true
