@@ -3,6 +3,8 @@
 
 ### jPOS 1.9.3
 
+* Added len,description constructor to IF_NOP
+
 ### jPOS 1.9.2 -- released 2013-08-03
 
 ### jPOS 1.9.1
