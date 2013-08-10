@@ -232,7 +232,7 @@ d
 * added ISOPackager.createISOMsg() factory method (r2469)
 * new SpaceTap class (r2475)
 * added IFA_LLLLBINARY (r2480)
-* added Context.resume(), new ISOResponseListener interface (Work in progerss) (r2488)
+* added Context.resume(), new ISOResponseListener interface (Work in progress) (r2488)
 * added ISOServer.getISOChannel(String) method (r2490)
 * added getCountersAsString and resetCounters to QMUX and ChannelAdaptor MBean (r2494)
 * added getCountersAsString(*) to QServer and ISOServer (r2500)
