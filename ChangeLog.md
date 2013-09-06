@@ -4,6 +4,8 @@
 ### jPOS 1.9.3
 
 * Added len,description constructor to IF_NOP
+* Added IFB_LLHEX (can be used to deal with encrypted track2s)
+* Added HexNibblesPrefixer (required by IFB_LLHEX)
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
