@@ -8,6 +8,7 @@
 * Added HexNibblesPrefixer (required by IFB_LLHEX)
 * Added OSGi support
 * Added 'qnode' (OSGi testbed)
+* DirPoll now supports file compression
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
