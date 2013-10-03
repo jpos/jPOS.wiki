@@ -11,6 +11,7 @@
 * DirPoll now supports file compression
 * Profiler can be `reenabled`
 * TransactionManager PAUSED transactions reuse profiler to provide combined elapsed times
+* Added `org.jpos.iso.GenericSSLSocketFactory`
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
