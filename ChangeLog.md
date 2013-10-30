@@ -14,6 +14,7 @@
 * Added `org.jpos.iso.GenericSSLSocketFactory`
 * jPOS-105 QServer should unregister as a space listener
 * jPOS-106 ChannelAdaptor reconnect flag uses non serializable Object
+* jPOS-108 FSDMsg consuming input stream
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
