@@ -16,7 +16,8 @@
 * jPOS-106 ChannelAdaptor reconnect flag uses non serializable Object
 * jPOS-108 FSDMsg consuming input stream
 * `DirPoll.scan` is now protected
-* added `queue` method to `MUX` interface
+* `MUX` interface now extends `ISOSource`
+* `QMUX.send` now checks `isConnected()`
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
