@@ -18,6 +18,7 @@
 * `DirPoll.scan` is now protected
 * `MUX` interface now extends `ISOSource`
 * `QMUX.send` now checks `isConnected()`
+* [73c2f84](https://github.com/jpos/jPOS/commit/73c2f8413f196057b6cde3528b2d3adbde676b7e) `DirPoll` now accepts a `priority.regex` boolean property 
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
