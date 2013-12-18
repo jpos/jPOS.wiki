@@ -21,6 +21,7 @@
 * `DirPoll` now accepts a `priority.regex` boolean property ([73c2f84](https://github.com/jpos/jPOS/commit/73c2f8413f196057b6cde3528b2d3adbde676b7e))
 * [jPOS-110](https://jpos.org/issues/issue/jPOS-110) QMUX major start-up issue ([1526dab](https://github.com/jpos/jPOS/commit/1526dab))
 * DirPoll Retry when archive.timestamp is set to true ([pull/33](https://github.com/jpos/jPOS/pull/33))
+* Generate optional app specific version info [02f739a](https://github.com/jpos/jPOS/commit/02f739a)
 
 ### jPOS 1.9.2 -- released 2013-08-03
 
