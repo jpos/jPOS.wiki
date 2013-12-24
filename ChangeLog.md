@@ -1,6 +1,8 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 1.9.4 -- released 2013-12-24
+
 ### jPOS 1.9.3
 
 * Added len,description constructor to IF_NOP
