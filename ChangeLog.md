@@ -1,6 +1,9 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 1.9.5
+* Added DUKPT support ([dc24d14](https://github.com/jpos/jPOS/commit/dc24d14a6e609718a65d9e20916c9c0fe85b9533))
+
 ### jPOS 1.9.4 -- released 2013-12-24
 
 ### jPOS 1.9.3
