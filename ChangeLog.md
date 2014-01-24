@@ -4,6 +4,15 @@
 ### jPOS 1.9.5
 * Added DUKPT support ([dc24d14](https://github.com/jpos/jPOS/commit/dc24d14a6e609718a65d9e20916c9c0fe85b9533))
 * Added interface TaggedFieldPackager ([568011e](https://github.com/jpos/jPOS/commit/568011e64c637ac0e0af70b1d0d522d77cca1fb8))
+* Upgrade to JE 5.0.73 ([3d49428](https://github.com/jpos/jPOS/commit/3d49428))  
+
+  **WARNING** This upgrade requires running the `DbPreUpgrade_4_1` script using version 4.1.20.   
+  The command is:
+
+    ````
+    java -jar je-4.1.20.jar DbPreUpgrade_4_1 -h directoryName
+    ````
+    on every JE space created with the previous version. See [JE's ChangeLog](http://download.oracle.com/otndocs/products/berkeleydb/html/je/je-5.0.48_changelog.html).
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
