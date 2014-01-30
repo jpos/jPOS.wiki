@@ -14,6 +14,8 @@
     ````
     on every JE space created with the previous version. See [JE's ChangeLog](http://download.oracle.com/otndocs/products/berkeleydb/html/je/je-5.0.48_changelog.html).
 
+* Avoid unpacking fields not required in requests [acfb52c](https://github.com/jpos/jPOS/commit/acfb52c03f004c737c37326ee223bb6916bbb2c3)
+
 ### jPOS 1.9.4 -- released 2013-12-24
 
 ### jPOS 1.9.3
