@@ -16,6 +16,7 @@
 
 * Avoid unpacking fields not required in requests ([acfb52c](https://github.com/jpos/jPOS/commit/acfb52c03f004c737c37326ee223bb6916bbb2c3))
 * Added new Space NRD (not read) operation ([f50169206](https://github.com/jpos/jPOS/commit/f501692060d8003d2ad0636f3747f5e762a739bf))
+* qbean.SystemMonitor now shows default encoding ([26ebd40](https://github.com/jpos/jPOS/commit/26ebd404d9768269d1a53b16947a46c9d6fc169a))
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
