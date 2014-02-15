@@ -19,6 +19,7 @@
 * qbean.SystemMonitor now shows default encoding ([26ebd40](https://github.com/jpos/jPOS/commit/26ebd404d9768269d1a53b16947a46c9d6fc169a))
 * [PR36](https://github.com/jpos/jPOS/pull/36) - Bugfix in MUXPool round-robin ([a64ae215](https://github.com/jpos/jPOS/commit/a64ae215658061cd323dd685fc06ac695272e7bf))
 * [PR37](https://github.com/jpos/jPOS/pull/37) - Remove unpadding of binary fields in FSDMsg.pack method ([112b0a3d](https://github.com/jpos/jPOS/commit/112b0a3dc3d79823f5a54da46ff9417721d23b24))
+* [jPOS-113](https://jpos.org/issues/issue/jPOS-113) SimpleKeyFile.getKeys fails when key names have dots [f552682](https://github.com/jpos/jPOS/commit/f552682f1fe7c755799bf718bd96e4f4b34f804a)
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
