@@ -20,6 +20,9 @@
 * [PR36](https://github.com/jpos/jPOS/pull/36) - Bugfix in MUXPool round-robin ([a64ae215](https://github.com/jpos/jPOS/commit/a64ae215658061cd323dd685fc06ac695272e7bf))
 * [PR37](https://github.com/jpos/jPOS/pull/37) - Remove unpadding of binary fields in FSDMsg.pack method ([112b0a3d](https://github.com/jpos/jPOS/commit/112b0a3dc3d79823f5a54da46ff9417721d23b24))
 * [jPOS-113](https://jpos.org/issues/issue/jPOS-113) SimpleKeyFile.getKeys fails when key names have dots [f552682](https://github.com/jpos/jPOS/commit/f552682f1fe7c755799bf718bd96e4f4b34f804a)
+* [PR38](https://github.com/jpos/jPOS/pull/38) - Clean shutdown of DirPoll when file processing is in progress ([7dd4090](https://github.com/jpos/jPOS/commit/7dd40901ca111100d161f29a4a0d9e6ca0a12b21))
+* [PR39](https://github.com/jpos/jPOS/pull/39) - Allow schema attribute separator to use in new separators  ([12486354](https://github.com/jpos/jPOS/commit/12486354c69ec0beb27d385da29a903b8c53894e))
+
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
