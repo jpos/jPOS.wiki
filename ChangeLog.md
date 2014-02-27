@@ -23,6 +23,9 @@
 * [PR38](https://github.com/jpos/jPOS/pull/38) - Clean shutdown of DirPoll when file processing is in progress ([7dd4090](https://github.com/jpos/jPOS/commit/7dd40901ca111100d161f29a4a0d9e6ca0a12b21))
 * [PR39](https://github.com/jpos/jPOS/pull/39) - Allow schema attribute separator to use in new separators  ([12486354](https://github.com/jpos/jPOS/commit/12486354c69ec0beb27d385da29a903b8c53894e))
 * BaseChannel.closeSocket is now protected ([4caab615](https://github.com/jpos/jPOS/commit/4caab615440a62375cafab74f99e0743a85cccd2))
+* [PR42](https://github.com/jpos/jPOS/pull/42) PIN mailer api
+* [PR43](https://github.com/jpos/jPOS/pull/43) [jPOS-100](https://jpos.org/issues/issue/jPOS-100) Prevent multiple instances from running
+* Indonesian Rupiah (360) will have 2 decimals [ef843b58](https://github.com/jpos/jPOS/commit/ef843b5891406e468085fd60c1428be1813fe99c)
 
 
 ### jPOS 1.9.4 -- released 2013-12-24
