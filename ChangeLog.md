@@ -27,7 +27,7 @@
 * [PR43](https://github.com/jpos/jPOS/pull/43) [jPOS-100](https://jpos.org/issues/issue/jPOS-100) Prevent multiple instances from running
 * Indonesian Rupiah (360) will have 2 decimals [ef843b58](https://github.com/jpos/jPOS/commit/ef843b5891406e468085fd60c1428be1813fe99c)
 * Added ISOCurrency `parseFromISO87String` and `toISO87String` - deprecated `double convertFromISOMsg` [e67d4af](https://github.com/jpos/jPOS/commit/e67d4af)
-
+* [PR45](https://github.com/jpos/jPOS/pull/45) TLVMsg and TLVList improvements
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
