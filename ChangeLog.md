@@ -29,6 +29,7 @@
 * Added ISOCurrency `parseFromISO87String` and `toISO87String` - deprecated `double convertFromISOMsg` [e67d4af](https://github.com/jpos/jPOS/commit/e67d4af)
 * [PR45](https://github.com/jpos/jPOS/pull/45) TLVMsg and TLVList improvements
 * Added `SpaceUtil.outIfEmpty` and `outWhenEmpty` [647ebfe](https://github.com/jpos/jPOS/commit/647ebfe)
+* Bugfix in `IFE_BITMAP` not properly dealing with secondary bitmap [e610f11](https://github.com/jpos/jPOS/commit/e610f11)
 
 
 ### jPOS 1.9.4 -- released 2013-12-24
