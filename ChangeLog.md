@@ -32,6 +32,9 @@
 * Bugfix in `IFE_BITMAP` not properly dealing with secondary bitmap [e610f11](https://github.com/jpos/jPOS/commit/e610f11)
 * [jPOS-116](https://jpos.org/issues/issue/jPOS-116) XML parser behaviour causing field value to be set prematurely [1f8ce54](https://github.com/jpos/jPOS/commit/1f8ce54)
 * Improved TSpace performance by reducing calls to `notifyAll` [e59d679](https://github.com/jpos/jPOS/commit/e59d679)
+* BSH script now expose `cfg` Configuration
+* Added new `QConfig` service [ea9c1a3](https://github.com/jpos/jPOS/commit/ea9c1a3)
+
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
