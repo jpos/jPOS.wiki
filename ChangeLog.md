@@ -34,7 +34,7 @@
 * Improved TSpace performance by reducing calls to `notifyAll` [e59d679](https://github.com/jpos/jPOS/commit/e59d679)
 * BSH script now expose `cfg` Configuration
 * Added new `QConfig` service [ea9c1a3](https://github.com/jpos/jPOS/commit/ea9c1a3)
-
+* Added `merge-configuration` support [35a1a208](https://github.com/jpos/jPOS/commit/35a1a2087d45b6de50f889526695e0e81efca671)
 
 ### jPOS 1.9.4 -- released 2013-12-24
 
