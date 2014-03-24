@@ -2,6 +2,8 @@
 ----
 
 ### jPOS 1.9.7
+* Added OneShotChannelAdaptorMK2 (experimental, will replace OneShotChannelAdaptor) [2784deea](https://github.com/jpos/jPOS/commit/2784deea8f81ef7c8b39118696de5eb45a363b8e)
+
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
