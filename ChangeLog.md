@@ -3,6 +3,7 @@
 
 ### jPOS 1.9.7
 * Added OneShotChannelAdaptorMK2 (experimental, will replace OneShotChannelAdaptor) [2784deea](https://github.com/jpos/jPOS/commit/2784deea8f81ef7c8b39118696de5eb45a363b8e)
+* Bugfix in AsciiHexInterpreter lowercase uninterpret [ab7a9a63](https://github.com/jpos/jPOS/commit/ab7a9a6347cf9fc7e8e2ea97d1a411c2fc4b864e)
 
 
 ### jPOS 1.9.6 -- released 2014-03-22
