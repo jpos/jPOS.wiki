@@ -5,6 +5,7 @@
 * Added OneShotChannelAdaptorMK2 (experimental, will replace OneShotChannelAdaptor) [2784deea](https://github.com/jpos/jPOS/commit/2784deea8f81ef7c8b39118696de5eb45a363b8e)
 * Bugfix in AsciiHexInterpreter lowercase uninterpret [ab7a9a63](https://github.com/jpos/jPOS/commit/ab7a9a6347cf9fc7e8e2ea97d1a411c2fc4b864e)
 * TransactionManager: convert Thread[] to List<Thread>, Use foreach, SpceUtil.wipe and generics (see [PR47](https://github.com/jpos/jPOS/pull/47))
+* Added `org.jpos.iso.PosDataCode` [1fdfd1d](https://github.com/jpos/jPOS/commit/1fdfd1d)
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
