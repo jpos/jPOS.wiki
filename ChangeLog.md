@@ -7,6 +7,8 @@
 * TransactionManager: convert Thread[] to List<Thread>, Use foreach, SpceUtil.wipe and generics (see [PR47](https://github.com/jpos/jPOS/pull/47))
 * Added `org.jpos.iso.PosDataCode` ([1fdfd1d](https://github.com/jpos/jPOS/commit/1fdfd1d))
 * QMUX use internal space, use `reuse-space` property for backward compatibility ([d6194c3](https://github.com/jpos/jPOS/commit/d6194c3))
+* Added Context trace ([cce6a27](https://github.com/jpos/jPOS/commit/cce6a27)
+)
 
 
 ### jPOS 1.9.6 -- released 2014-03-22
