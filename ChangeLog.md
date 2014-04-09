@@ -9,7 +9,7 @@
 * QMUX use internal space, use `reuse-space` property for backward compatibility ([d6194c3](https://github.com/jpos/jPOS/commit/d6194c3))
 * Added Context trace ([cce6a27](https://github.com/jpos/jPOS/commit/cce6a27)
 )
-
+* Fixes javadoc, deprecation and unchecked warnings [PR-50](https://github.com/jpos/jPOS/pull/50)
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
