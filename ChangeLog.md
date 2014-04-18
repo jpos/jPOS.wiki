@@ -11,6 +11,7 @@
 )
 * Fixes javadoc, deprecation and unchecked warnings [PR-50](https://github.com/jpos/jPOS/pull/50)
 * Generalized BaseChannel ([PR-51](https://github.com/jpos/jPOS/pull/51))
+* Added contributed DecimalTagMapper ([PR-53](https://github.com/jpos/jPOS/pull/53))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
