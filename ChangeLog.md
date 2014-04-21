@@ -13,6 +13,8 @@
 * Generalized BaseChannel ([PR-51](https://github.com/jpos/jPOS/pull/51))
 * Added contributed DecimalTagMapper ([PR-53](https://github.com/jpos/jPOS/pull/53))
 * Added contributed TLV and EMV support ([PR-52](https://github.com/jpos/jPOS/pull/52))
+* Protect sensitive data in ISOMsgPanel ([401d820](https://github.com/jpos/jPOS/commit/401d820)
+)
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
