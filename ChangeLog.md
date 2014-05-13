@@ -15,8 +15,8 @@
 * Added contributed TLV and EMV support ([PR-52](https://github.com/jpos/jPOS/pull/52))
 * Protect sensitive data in ISOMsgPanel ([401d820](https://github.com/jpos/jPOS/commit/401d820))
 * [jPOS-65](https://jpos.org/issues/issue/jPOS-65) ISOUtil.hexdump (offset+len) behaviour ([e957d1c](https://github.com/jpos/jPOS/commit/e957d1c))
-* Added support for setting custom trailers. (Also fix long standing typo) ([PR54](https://github.com/jpos/jPOS/commit/2e6e24953a0bb1f6938ac6b280de4779c78ab449)
-)
+* Added support for setting custom trailers. (Also fix long standing typo) ([PR54](https://github.com/jpos/jPOS/commit/2e6e24953a0bb1f6938ac6b280de4779c78ab449))
+* Simplifications and improvements in SimpleMsg [PR55](https://github.com/jpos/jPOS/pull/55)
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
