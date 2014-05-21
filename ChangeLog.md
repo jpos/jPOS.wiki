@@ -18,6 +18,7 @@
 * Added support for setting custom trailers. (Also fix long standing typo) ([PR54](https://github.com/jpos/jPOS/commit/2e6e24953a0bb1f6938ac6b280de4779c78ab449))
 * Simplifications and improvements in SimpleMsg [PR55](https://github.com/jpos/jPOS/pull/55)
 * Replace ISOUtil.ENCODING with ISOUtil.CHARSET [PR56](https://github.com/jpos/jPOS/pull/56)
+* Enable nesting in *TaggedPackager other composite fields [PR57](https://github.com/jpos/jPOS/pull/57)
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
