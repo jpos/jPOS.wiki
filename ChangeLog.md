@@ -1,4 +1,6 @@
-### You may also want to check our list of [Open Issues](https://jpos.org/issues).
+
+
+mv /### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
 ### jPOS 1.9.7
@@ -19,6 +21,8 @@
 * Simplifications and improvements in SimpleMsg [PR55](https://github.com/jpos/jPOS/pull/55)
 * Replace ISOUtil.ENCODING with ISOUtil.CHARSET [PR56](https://github.com/jpos/jPOS/pull/56)
 * Enable nesting in *TaggedPackager other composite fields [PR57](https://github.com/jpos/jPOS/pull/57)
+* TLVList and TLVMsg implement Loggeable [e044c24](https://github.com/jpos/jPOS/commit/e044c24)
+
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
