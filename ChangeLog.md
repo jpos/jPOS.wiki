@@ -23,6 +23,8 @@ mv /### You may also want to check our list of [Open Issues](https://jpos.org/is
 * Enable nesting in *TaggedPackager other composite fields [PR57](https://github.com/jpos/jPOS/pull/57)
 * TLVList and TLVMsg implement Loggeable [e044c24](https://github.com/jpos/jPOS/commit/e044c24) 
 * Remove dependency on platform default encoding for ISOUtil.asciiToEbcdic ([PR60](https://github.com/jpos/jPOS/pull/60))
+* Added `xml-config` ([ae05521](https://github.com/jpos/jPOS/commit/ae05521)
+)
 
 
 ### jPOS 1.9.6 -- released 2014-03-22
