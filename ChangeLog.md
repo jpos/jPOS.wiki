@@ -26,6 +26,7 @@ mv /### You may also want to check our list of [Open Issues](https://jpos.org/is
 * Added `xml-config` ([ae05521](https://github.com/jpos/jPOS/commit/ae05521)
 )
 * Upgrade Gradle to 1.12 ([548a57b](https://github.com/jpos/jPOS/commit/548a57b))
+* ISOPackager interface does not extend LogSource anymore ([ada3f0c](https://github.com/jpos/jPOS/commit/ada3f0c))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
