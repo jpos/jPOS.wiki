@@ -25,7 +25,7 @@ mv /### You may also want to check our list of [Open Issues](https://jpos.org/is
 * Remove dependency on platform default encoding for ISOUtil.asciiToEbcdic ([PR60](https://github.com/jpos/jPOS/pull/60))
 * Added `xml-config` ([ae05521](https://github.com/jpos/jPOS/commit/ae05521)
 )
-
+* Upgrade Gradle to 1.12 ([548a57b](https://github.com/jpos/jPOS/commit/548a57b))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
