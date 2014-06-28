@@ -28,6 +28,7 @@
 * Upgrade Gradle to 1.12 ([548a57b](https://github.com/jpos/jPOS/commit/548a57b))
 * ISOPackager interface does not extend LogSource anymore ([ada3f0c](https://github.com/jpos/jPOS/commit/ada3f0c))
 * Added `ISOComponent.getFieldNumber()` ([b53edc7](https://github.com/jpos/jPOS/commit/b53edc7))
+* Added `JSONPackager` ([9d1a86e](https://github.com/jpos/jPOS/commit/9d1a86e))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
