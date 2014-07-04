@@ -30,6 +30,8 @@
 * Added `ISOComponent.getFieldNumber()` ([b53edc7](https://github.com/jpos/jPOS/commit/b53edc7))
 * Added `JSONPackager` ([9d1a86e](https://github.com/jpos/jPOS/commit/9d1a86e))
 * Added TransactionManager `getSerializable`, `getContext` and `getId` ThreadLocal based statics ([c6da5f3](https://github.com/jpos/jPOS/commit/c6da5f3))
+* OSGi Activator now honors org.jpos.q2.autostart property ([bfdaa4c](https://github.com/jpos/jPOS/commit/bfdaa4c))
+* Upgraded Gradle to 2.0 ([af16f20](https://github.com/jpos/jPOS/commit/af16f20))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
