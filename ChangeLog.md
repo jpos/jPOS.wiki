@@ -32,6 +32,8 @@
 * Added TransactionManager `getSerializable`, `getContext` and `getId` ThreadLocal based statics ([c6da5f3](https://github.com/jpos/jPOS/commit/c6da5f3))
 * OSGi Activator now honors org.jpos.q2.autostart property ([bfdaa4c](https://github.com/jpos/jPOS/commit/bfdaa4c))
 * Upgraded Gradle to 2.0 ([af16f20](https://github.com/jpos/jPOS/commit/af16f20))
+* Added `src/dist/bin/q2.bat` DOS script ([e900fe1](https://github.com/jpos/jPOS/commit/e900fe1))
+* NameRegistrar now internally use TSpace, adds `get(String,timeout)` method ([c5160f2](https://github.com/jpos/jPOS/commit/c5160f2))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
