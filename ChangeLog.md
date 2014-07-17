@@ -34,7 +34,7 @@
 * Added `src/dist/bin/q2.bat` DOS script ([e900fe1](https://github.com/jpos/jPOS/commit/e900fe1))
 * NameRegistrar now internally use TSpace, adds `get(String,timeout)` method ([c5160f2](https://github.com/jpos/jPOS/commit/c5160f2))
 * Added PosDataCode.valueOf(byte[]) ([e1a0c38](https://github.com/jpos/jPOS/commit/e1a0c38))
-* Fixed TM ConcurrentMotificationException in TM stop introduced in [PR47](https://github.com/jpos/jPOS/pull/47) ([3c5439f](https://github.com/jpos/jPOS/commit/3c5439f))
+* Fixed TM ConcurrentMotificationException in TM stop introduced in [PR47](https://github.com/jpos/jPOS/pull/47) ([bd97570](https://github.com/jpos/jPOS/commit/bd97570))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
