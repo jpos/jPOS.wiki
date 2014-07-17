@@ -9,8 +9,7 @@
 * TransactionManager: convert Thread[] to List<Thread>, Use foreach, SpceUtil.wipe and generics (see [PR47](https://github.com/jpos/jPOS/pull/47))
 * Added `org.jpos.iso.PosDataCode` ([1fdfd1d](https://github.com/jpos/jPOS/commit/1fdfd1d))
 * QMUX use internal space, use `reuse-space` property for backward compatibility ([d6194c3](https://github.com/jpos/jPOS/commit/d6194c3))
-* Added Context trace ([cce6a27](https://github.com/jpos/jPOS/commit/cce6a27)
-)
+* Added Context trace ([cce6a27](https://github.com/jpos/jPOS/commit/cce6a27))
 * Fixes javadoc, deprecation and unchecked warnings [PR-50](https://github.com/jpos/jPOS/pull/50)
 * Generalized BaseChannel ([PR-51](https://github.com/jpos/jPOS/pull/51))
 * Added contributed DecimalTagMapper ([PR-53](https://github.com/jpos/jPOS/pull/53))
@@ -35,6 +34,7 @@
 * Added `src/dist/bin/q2.bat` DOS script ([e900fe1](https://github.com/jpos/jPOS/commit/e900fe1))
 * NameRegistrar now internally use TSpace, adds `get(String,timeout)` method ([c5160f2](https://github.com/jpos/jPOS/commit/c5160f2))
 * Added PosDataCode.valueOf(byte[]) ([e1a0c38](https://github.com/jpos/jPOS/commit/e1a0c38))
+* Fixed TM ConcurrentMotificationException in TM stop introduced in [PR47](https://github.com/jpos/jPOS/pull/47) ([3c5439f](https://github.com/jpos/jPOS/commit/3c5439f))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
