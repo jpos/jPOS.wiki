@@ -35,6 +35,7 @@
 * NameRegistrar now internally use TSpace, adds `get(String,timeout)` method ([c5160f2](https://github.com/jpos/jPOS/commit/c5160f2))
 * Added PosDataCode.valueOf(byte[]) ([e1a0c38](https://github.com/jpos/jPOS/commit/e1a0c38))
 * Fixed TM ConcurrentMotificationException in TM stop introduced in [PR47](https://github.com/jpos/jPOS/pull/47) ([bd97570](https://github.com/jpos/jPOS/commit/bd97570))
+* Added TRACK1 and TRACK2 flags to PosDataCode.ReadingMethods according to [jPOS-CMF 1.0.11](http://jpos.org/doc/jPOS-CMF.pdf) ([1335d6a](https://github.com/jpos/jPOS/commit/1335d6a))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
