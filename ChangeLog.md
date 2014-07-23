@@ -39,7 +39,7 @@
 * Prevent ISOMsgFieldPackager.unpack NPE [PR61](https://github.com/jpos/jPOS/pull/61)
 * Initial support for types ZEK, DEK, MK-DAC, MK-DN [PR62](https://github.com/jpos/jPOS/pull/62)
 * SMAdapter: add methods for CAVV/AAV calculation and verification [PR63](https://github.com/jpos/jPOS/pull/63)
-
+* Added preliminary PGP support ([ce66f8d](https://github.com/jpos/jPOS/commit/ce66f8d))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
