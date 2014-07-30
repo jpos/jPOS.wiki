@@ -41,7 +41,7 @@
 * SMAdapter: add methods for CAVV/AAV calculation and verification [PR63](https://github.com/jpos/jPOS/pull/63)
 * Added preliminary PGP support ([ce66f8d](https://github.com/jpos/jPOS/commit/ce66f8d))
 * Support for jar: protocol for FSDMsg schema ([PR64](https://github.com/jpos/jPOS/pull/64))
-* QConfig and QXmlConfig now has get with timeout ([b4d044d](https://github.com/jpos/jPOS/commit/b4d044d))
+* QConfig and QXmlConfig now has get with timeout ([aee43ca](https://github.com/jpos/jPOS/commit/aee43ca))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
