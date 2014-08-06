@@ -42,6 +42,8 @@
 * Added preliminary PGP support ([ce66f8d](https://github.com/jpos/jPOS/commit/ce66f8d))
 * Support for jar: protocol for FSDMsg schema ([PR64](https://github.com/jpos/jPOS/pull/64))
 * QConfig and QXmlConfig now has get with timeout ([aee43ca](https://github.com/jpos/jPOS/commit/aee43ca))
+* Fixed `IFA_BITMAP` issue with small bitmaps ([[42b1f035](https://github.com/jpos/jPOS/commit/42b1f03518fea44c4a8b9d185443cc23a8309b12)])
+
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
