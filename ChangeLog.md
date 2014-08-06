@@ -43,7 +43,7 @@
 * Support for jar: protocol for FSDMsg schema ([PR64](https://github.com/jpos/jPOS/pull/64))
 * QConfig and QXmlConfig now has get with timeout ([aee43ca](https://github.com/jpos/jPOS/commit/aee43ca))
 * Fixed `IFA_BITMAP` issue with small bitmaps ([[42b1f035](https://github.com/jpos/jPOS/commit/42b1f03518fea44c4a8b9d185443cc23a8309b12)])
-
+* `QMUX.isConnected()` check that `QMUX` is in running state ([df69a8c](https://github.com/jpos/jPOS/commit/df69a8c))
 
 ### jPOS 1.9.6 -- released 2014-03-22
 
