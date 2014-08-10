@@ -1,7 +1,9 @@
-
-
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
+
+### jPOS 1.9.9
+
+### jPOS 1.9.8 -- released 2014-08-10
 
 ### jPOS 1.9.7
 * Added OneShotChannelAdaptorMK2 (experimental, will replace OneShotChannelAdaptor) ([2784deea](https://github.com/jpos/jPOS/commit/2784deea8f81ef7c8b39118696de5eb45a363b8e))
