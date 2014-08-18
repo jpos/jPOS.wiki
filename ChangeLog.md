@@ -2,6 +2,7 @@
 ----
 
 ### jPOS 1.9.9
+* Add space to error `DirPoll` message to make more readable [PR66](https://github.com/jpos/jPOS/pull/66)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
