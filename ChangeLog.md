@@ -2,7 +2,8 @@
 ----
 
 ### jPOS 1.9.9
-* Add space to error `DirPoll` message to make more readable [PR66](https://github.com/jpos/jPOS/pull/66)
+* Add space to error `DirPoll` message to make more readable ([PR66](https://github.com/jpos/jPOS/pull/66))
+* Use default logger when no log source logger or listeners ([PR67](https://github.com/jpos/jPOS/pull/67))
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
