@@ -4,6 +4,8 @@
 ### jPOS 1.9.9
 * Add space to error `DirPoll` message to make more readable ([PR66](https://github.com/jpos/jPOS/pull/66))
 * Use default logger when no log source logger or listeners ([PR67](https://github.com/jpos/jPOS/pull/67))
+* `TransactionManager.getOutstandingTransactions` needs to check input-space that can be different than the standard space ([9c83a64](https://github.com/jpos/jPOS/commit/9c83a64)
+)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
