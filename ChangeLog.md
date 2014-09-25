@@ -7,6 +7,7 @@
 * `TransactionManager.getOutstandingTransactions` needs to check input-space that can be different than the standard space ([9c83a64](https://github.com/jpos/jPOS/commit/9c83a64)
 )
 * Q2 checks if ClassLoader has been already registered with the MBeanServer [2dbd8de](https://github.com/jpos/jPOS/commit/2dbd8de)
+* Allow faster shutdown of dir polls [PR70](https://github.com/jpos/jPOS/pull/70)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
