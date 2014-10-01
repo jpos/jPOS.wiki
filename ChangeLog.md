@@ -9,6 +9,7 @@
 * Q2 checks if ClassLoader has been already registered with the MBeanServer [2dbd8de](https://github.com/jpos/jPOS/commit/2dbd8de)
 * Allow faster shutdown of dir polls [PR70](https://github.com/jpos/jPOS/pull/70)
 * `SimpleKeyFile` do not log if logger is null ([7c92d0a](https://github.com/jpos/jPOS/commit/7c92d0a)) - this is a follow-up to [PR67](https://github.com/jpos/jPOS/pull/67)
+* Fix for [PR67](https://github.com/jpos/jPOS/pull/67) backward compatibility ([8d5da6e](https://github.com/jpos/jPOS/commit/8d5da6e))
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
