@@ -12,6 +12,7 @@
 * Fix for [PR67](https://github.com/jpos/jPOS/pull/67) backward compatibility ([8d5da6e](https://github.com/jpos/jPOS/commit/8d5da6e))
 * Added `ISOUtil.hexdump(byte[] buffer, int offset); ([efb6e97](https://github.com/jpos/jPOS/commit/efb6e97))
 * Added TTTLLLV support [e9defcf](https://github.com/jpos/jPOS/commit/e9defcf)
+* Fix padding end issues in TLVList - [PR77](https://github.com/jpos/jPOS/pull/77)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
