@@ -14,6 +14,7 @@
 * Added TTTLLLV support [e9defcf](https://github.com/jpos/jPOS/commit/e9defcf)
 * Fix padding end issues in TLVList - [PR77](https://github.com/jpos/jPOS/pull/77)
 * `PosDataCode` now implements `Loggeable` ([f25c784](https://github.com/jpos/jPOS/commit/f25c784))
+* Added `LogEvent.toString(String indent)` helper method ([0037ed6](https://github.com/jpos/jPOS/commit/0037ed6))
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
