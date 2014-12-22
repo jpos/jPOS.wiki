@@ -16,6 +16,7 @@
 * `PosDataCode` now implements `Loggeable` ([f25c784](https://github.com/jpos/jPOS/commit/f25c784))
 * Added `LogEvent.toString(String indent)` helper method ([0037ed6](https://github.com/jpos/jPOS/commit/0037ed6))
 * `LogChannel` support nested messages and new properties `realm-field` and `realm-timestamp` ([5a11844](https://github.com/jpos/jPOS/commit/5a11844))
+* Added `TPS.setSimulatedNanoTime(long)` ([b411eda](https://github.com/jpos/jPOS/commit/b411eda))
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
