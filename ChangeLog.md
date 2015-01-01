@@ -18,6 +18,7 @@
 * `LogChannel` support nested messages and new properties `realm-field` and `realm-timestamp` ([5a11844](https://github.com/jpos/jPOS/commit/5a11844))
 * Added `TPS.setSimulatedNanoTime(long)` ([b411eda](https://github.com/jpos/jPOS/commit/b411eda))
 * Improved LogEvent timestamp [PR78](https://github.com/jpos/jPOS/pull/78)
+
 ### jPOS 1.9.8 -- released 2014-08-10
 
 ### jPOS 1.9.7
