@@ -19,6 +19,7 @@
 * Added `TPS.setSimulatedNanoTime(long)` ([b411eda](https://github.com/jpos/jPOS/commit/b411eda))
 * Improved LogEvent timestamp [PR78](https://github.com/jpos/jPOS/pull/78)
 * JCESecurityModule maintenance and added calculatePVVImpl [PR80](https://github.com/jpos/jPOS/pull/80)
+* `BSHResquestListener` now honor script's boolean return value [PR81](https://github.com/jpos/jPOS/pull/81)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
