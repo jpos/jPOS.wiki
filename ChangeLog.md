@@ -20,6 +20,7 @@
 * Improved LogEvent timestamp [PR78](https://github.com/jpos/jPOS/pull/78)
 * JCESecurityModule maintenance and added calculatePVVImpl [PR80](https://github.com/jpos/jPOS/pull/80)
 * `BSHResquestListener` now honor script's boolean return value [PR81](https://github.com/jpos/jPOS/pull/81)
+* Fix logging issue in calculatePVVImpl, Split formatPANPSN to separate methods, Add ARQC veryfication and ARPC generation support  [PR82](https://github.com/jpos/jPOS/pull/82)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
