@@ -22,6 +22,7 @@
 * `BSHResquestListener` now honor script's boolean return value [PR81](https://github.com/jpos/jPOS/pull/81)
 * Fix logging issue in calculatePVVImpl, Split formatPANPSN to separate methods, Add ARQC veryfication and ARPC generation support  [PR82](https://github.com/jpos/jPOS/pull/82)
 * BaseChannel now throws `IOException` instead of `ISOException` on non ISOExceptions [6e08532](https://github.com/jpos/jPOS/commit/6e08532281276cc6393cce8a5f84a36af22c2a81) [221196f](https://github.com/jpos/jPOS/commit/221196f37720cd434024559b04df9f2cf5efb09e) [d7a92bd](https://github.com/jpos/jPOS/commit/d7a92bdb5516c93eaa88733dc8c9009a898bcee6)
+* Enhanced DUKPT functionality (exportPIN) [PR83](https://github.com/jpos/jPOS/pull/83)
 
 ### jPOS 1.9.8 -- released 2014-08-10
 
