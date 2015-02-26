@@ -1,6 +1,10 @@
 ### You may also want to check our list of [Open Issues](https://jpos.org/issues).
 ----
 
+### jPOS 2.0.1
+
+### jPOS 2.0.0 -- released 2015-02-25
+
 ### jPOS 1.9.9
 * Add space to error `DirPoll` message to make more readable ([PR66](https://github.com/jpos/jPOS/pull/66))
 * Use default logger when no log source logger or listeners ([PR67](https://github.com/jpos/jPOS/pull/67))
