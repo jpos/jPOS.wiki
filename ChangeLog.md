@@ -7,6 +7,7 @@
 * Resolved memory leak in OneShotChannelAdaptorMK2 [PR85](https://github.com/jpos/jPOS/pull/85)
 * Handle channel-name and socket-info as Strings [7fa77c2](https://github.com/jpos/jPOS/commit/7fa77c2)
 * EuroSubFieldPackager reverted [baae23b](https://github.com/jpos/jPOS/commit/baae23b#commitcomment-10330412) (issue with LL versus LLLL prefecture)
+* Added `IFEP_LLLBINARY`, `IFEP_LLLCHAR`, `GICCSubFieldPackager` and `GICCChannel` [c615a1d](https://github.com/jpos/jPOS/commit/c615a1d)
 
 ### jPOS 2.0.0 -- released 2015-02-25
 
