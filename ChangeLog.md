@@ -9,6 +9,7 @@
 * EuroSubFieldPackager reverted [baae23b](https://github.com/jpos/jPOS/commit/baae23b#commitcomment-10330412) (issue with LL versus LLLL prefecture)
 * Added `IFEP_LLLBINARY`, `IFEP_LLLCHAR`, `GICCSubFieldPackager` and `GICCChannel` [c615a1d](https://github.com/jpos/jPOS/commit/c615a1d)
 * Added `org.jpos.util.StopWatch` [2cc4e6a](https://github.com/jpos/jPOS/commit/2cc4e6a)
+* Added SystemSeed helper [129a187](https://github.com/jpos/jPOS/commit/129a187)
 
 ### jPOS 2.0.0 -- released 2015-02-25
 
