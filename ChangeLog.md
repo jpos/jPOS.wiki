@@ -13,6 +13,9 @@
 * SMAdapter.translateKeyScheme and JCESecurityModule implementation ([PR86](https://github.com/jpos/jPOS/pull/86))
 * Got rid of detecting numeric tags in TLV packager to simplify and guarantee order of tags, 
 MUXPool private methods made protected to allow subclassing ([PR87](https://github.com/jpos/jPOS/pull/87))
+* SunJSSESocketFactory extends GenericSSLSocketFactory in order to avoid repeated code [8f682ad](https://github.com/jpos/jPOS/commit/8f682ad)
+* GenericSSLSocketFactory adds support for `enabledProtocols` required per PCI compliance [e8cf528](https://github.com/jpos/jPOS/commit/e8cf528)
+
 
 
 ### jPOS 2.0.0 -- released 2015-02-25
