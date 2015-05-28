@@ -1,4 +1,8 @@
-### You may also want to check our list of [Open Issues](https://jpos.org/issues).
+### Resources
+
+- [jPOS Open Issues](https://jpos.org/issues) 
+- [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
+
 ----
 
 ### jPOS 2.0.1
