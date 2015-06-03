@@ -20,6 +20,7 @@ MUXPool private methods made protected to allow subclassing ([PR87](https://gith
 * SunJSSESocketFactory extends GenericSSLSocketFactory in order to avoid repeated code [8f682ad](https://github.com/jpos/jPOS/commit/8f682ad)
 * GenericSSLSocketFactory adds support for `enabledProtocols` required per PCI compliance [e8cf528](https://github.com/jpos/jPOS/commit/e8cf528)
 * Fix thread allocation error with race conditions and improve thread naming [PR88](https://github.com/jpos/jPOS/pull/88)
+* TransactionManager more aggressive thread creation [0b41072](https://github.com/jpos/jPOS/commit/0b41072)
 
 ### jPOS 2.0.0 -- released 2015-02-25
 
