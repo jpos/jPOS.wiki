@@ -22,6 +22,7 @@ MUXPool private methods made protected to allow subclassing ([PR87](https://gith
 * Fix thread allocation error with race conditions and improve thread naming [PR88](https://github.com/jpos/jPOS/pull/88)
 * TransactionManager more aggressive thread creation [0b41072](https://github.com/jpos/jPOS/commit/0b41072)
 * TransactionManager warning if in-transit transactions is too high [5603099](https://github.com/jpos/jPOS/commit/5603099)
+* Updated deps: felix.framework to 5.0.0 org.osgi.core:6.0.0 xmlunit:1.6 [c460076](https://github.com/jpos/jPOS/commit/c460076)
 
 ### jPOS 2.0.0 -- released 2015-02-25
 
