@@ -5,6 +5,10 @@
 
 ----
 
+### jPOS 2.0.3
+
+### jPOS 2.0.2 -- released 2015-06-09
+
 ### jPOS 2.0.1
 * `BaseChannel.receive` throws `IOException` instead of `ISOException` if not connected [6d0a883](https://github.com/jpos/jPOS/commit/6d0a883)
 * Added support encryption and decryption in JCEHandler [PR84](https://github.com/jpos/jPOS/pull/84)
