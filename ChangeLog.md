@@ -7,6 +7,8 @@
 
 ### jPOS 2.0.3
 
+* Do not throw ISOException for a field not present in fpath  [PR91](https://github.com/jpos/jPOS/pull/91)
+
 ### jPOS 2.0.2 -- released 2015-06-09
 
 ### jPOS 2.0.1
@@ -28,6 +30,7 @@ MUXPool private methods made protected to allow subclassing ([PR87](https://gith
 * TransactionManager warning if in-transit transactions is too high [5603099](https://github.com/jpos/jPOS/commit/5603099)
 * Updated deps: felix.framework to 5.0.0 org.osgi.core:6.0.0 xmlunit:1.6 [c460076](https://github.com/jpos/jPOS/commit/c460076)
 * JSONPackager temporarily on hold [42f8ad6](https://github.com/jpos/jPOS/commit/42f8ad6)
+* MUXPool now has ROUND_ROBIN_WITH_OVERRIDE and SPLIT_BY_DIVISO [f14b4e2](https://github.com/jpos/jPOS/commit/f14b4e2)
 
 ### jPOS 2.0.0 -- released 2015-02-25
 
