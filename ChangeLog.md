@@ -8,6 +8,7 @@
 ### jPOS 2.0.3
 
 * Do not throw ISOException for a field not present in fpath  [PR91](https://github.com/jpos/jPOS/pull/91)
+* TransactionManager resume checkpoints in profiler [e9355878](https://github.com/jpos/jPOS/commit/e9355878572afb4b18fedb86c6b2342de0b8a2cd)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
