@@ -11,6 +11,7 @@
 * TransactionManager resume checkpoints in profiler [e9355878](https://github.com/jpos/jPOS/commit/e9355878572afb4b18fedb86c6b2342de0b8a2cd)
 * Upgraded Gradle wrapper to 2.4 [d4295d2](https://github.com/jpos/jPOS/commit/d4295d2)
 * Added viewTests task [d5e8bc2](https://github.com/jpos/jPOS/commit/d5e8bc2)
+* BaseHeader and BASE1Header now operates on cloned copies of byte[] [6a4f430](https://github.com/jpos/jPOS/commit/6a4f430)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
