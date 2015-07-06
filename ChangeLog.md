@@ -13,6 +13,7 @@
 * Added viewTests task [d5e8bc2](https://github.com/jpos/jPOS/commit/d5e8bc2)
 * BaseHeader and BASE1Header now operates on cloned copies of byte[] [6a4f430](https://github.com/jpos/jPOS/commit/6a4f430)
 * TransactionManager: Reduce memory footprint of processed transactions [37f5f62b](https://github.com/jpos/jPOS/commit/37f5f62bd5dd6c80182f974899a278381cb71ff7)
+* Q2 do not force new classloader on first iteration [d77dd3f2](https://github.com/jpos/jPOS/commit/d77dd3f2dea616fa292a72788498bbf2339af8fe)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
