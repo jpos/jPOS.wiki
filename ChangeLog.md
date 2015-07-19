@@ -16,6 +16,8 @@
 * Q2 do not force new classloader on first iteration [d77dd3f2](https://github.com/jpos/jPOS/commit/d77dd3f2dea616fa292a72788498bbf2339af8fe)
 * Multiple minor improvements (PMD complains)
 * add ability to shutdown SystemMonitor [38173f6](https://github.com/jpos/jPOS/commit/38173f6)
+* commons-cli upgraded to 1.3.1 [ce5ceb3](https://github.com/jpos/jPOS/commit/ce5ceb3)
+* xerces upgraded to 2.11.0 [888ec12](https://github.com/jpos/jPOS/commit/888ec12)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
