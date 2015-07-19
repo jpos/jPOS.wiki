@@ -18,6 +18,7 @@
 * add ability to shutdown SystemMonitor [38173f6](https://github.com/jpos/jPOS/commit/38173f6)
 * commons-cli upgraded to 1.3.1 [ce5ceb3](https://github.com/jpos/jPOS/commit/ce5ceb3)
 * xerces upgraded to 2.11.0 [888ec12](https://github.com/jpos/jPOS/commit/888ec12)
+* Upgrade to BC 1.52 [d14b811](https://github.com/jpos/jPOS/commit/d14b811)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
