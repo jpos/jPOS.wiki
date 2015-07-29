@@ -21,6 +21,7 @@
 * Upgrade to BC 1.52 [d14b811](https://github.com/jpos/jPOS/commit/d14b811)
 * Added BaseChannel round-robin property [f93d986](https://github.com/jpos/jPOS/commit/f93d986)
 * Added QBeanSupport.close(Closeable ...) helper [ecb3f95](https://github.com/jpos/jPOS/commit/ecb3f95)
+* ChannelAdaptor reduced verbosity on failed connections [2e4bbc8](https://github.com/jpos/jPOS/commit/2e4bbc8)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
