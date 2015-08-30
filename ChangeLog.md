@@ -24,6 +24,7 @@
 * ChannelAdaptor reduced verbosity on failed connections [2e4bbc8](https://github.com/jpos/jPOS/commit/2e4bbc8)
 * TransactionManager call profiler.checkPoint on prepareForAbort [9d4f40d](https://github.com/jpos/jPOS/commit/9d4f40d)
 * Logger.log catches LogListener Throwables [1646073c](https://github.com/jpos/jPOS/commit/1646073c4deda332af09dd481777b165d499f35c)
+* Baseline is now Java 8 [c6b996c](https://github.com/jpos/jPOS/commit/c6b996c)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
