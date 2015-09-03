@@ -27,6 +27,7 @@
 * Baseline is now Java 8 [c6b996c](https://github.com/jpos/jPOS/commit/c6b996c)
 * Better alignment of Context.log output [6e2a8bc](https://github.com/jpos/jPOS/commit/6e2a8bc)
 * Added JSParticipant [28ba07f](https://github.com/jpos/jPOS/commit/28ba07f)
+* Fixed issue with JBoss classloader [5d1d2f99](https://github.com/jpos/jPOS/commit/5d1d2f9922a446672e7769abdb0f34589ecc3fd8)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
