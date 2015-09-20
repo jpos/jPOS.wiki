@@ -30,6 +30,7 @@
 * Fixed issue with JBoss classloader [5d1d2f99](https://github.com/jpos/jPOS/commit/5d1d2f9922a446672e7769abdb0f34589ecc3fd8)
 * Fixed [jPOS-118](https://jpos.org/issues/issue/jPOS-118) DailyLogListener - OutOfMemory on compress [PR-92](https://github.com/jpos/jPOS/pull/92)
 * [jPOS-115](https://jpos.org/issues/issue/jPOS-115) add deny to iso server [PR-94](https://github.com/jpos/jPOS/pull/94)
+* Add process name and peak threads to SystemMonitor [f47b6e8](https://github.com/jpos/jPOS/commit/f47b6e8)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
