@@ -31,6 +31,7 @@
 * Fixed [jPOS-118](https://jpos.org/issues/issue/jPOS-118) DailyLogListener - OutOfMemory on compress [PR-92](https://github.com/jpos/jPOS/pull/92)
 * [jPOS-115](https://jpos.org/issues/issue/jPOS-115) add deny to iso server [PR-94](https://github.com/jpos/jPOS/pull/94)
 * Add process name and peak threads to SystemMonitor [f47b6e8](https://github.com/jpos/jPOS/commit/f47b6e8)
+* Upgrade to Gradle wrapper 2.6 [b3360be](https://github.com/jpos/jPOS/commit/b3360be)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
