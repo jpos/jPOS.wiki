@@ -32,6 +32,7 @@
 * [jPOS-115](https://jpos.org/issues/issue/jPOS-115) add deny to iso server [PR-94](https://github.com/jpos/jPOS/pull/94)
 * Add process name and peak threads to SystemMonitor [f47b6e8](https://github.com/jpos/jPOS/commit/f47b6e8)
 * Upgrade to Gradle wrapper 2.6 [b3360be](https://github.com/jpos/jPOS/commit/b3360be)
+* Fixed [jPOS-77](https://jpos.org/issues/issue/jPOS-77) SimpleConfiguration.get fails when multiple entries are used [PR97](https://github.com/jpos/jPOS/pull/96)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
