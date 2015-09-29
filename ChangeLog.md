@@ -35,6 +35,7 @@
 * Fixed [jPOS-77](https://jpos.org/issues/issue/jPOS-77) SimpleConfiguration.get fails when multiple entries are used [PR97](https://github.com/jpos/jPOS/pull/96)
 * Add TZCHECK cli command [34e5adc4](https://github.com/jpos/jPOS/commit/34e5adc491d05d515c6a5883104d361291970745)
 * Add TimeZone info to SystemMonitor [9a84b00](https://github.com/jpos/jPOS/commit/9a84b00)
+* Show Log timestamp in ISO-8601 format (UTC) [cd5aafd4](https://github.com/jpos/jPOS/commit/cd5aafd424864c25b3ab8b07f3f4d8a78a641a6a)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
