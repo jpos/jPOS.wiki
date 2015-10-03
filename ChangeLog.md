@@ -39,6 +39,7 @@
 * Add Q2 --pid-file optional switch [8523b9ab](https://github.com/jpos/jPOS/commit/8523b9ab51c74241485d666c229c902be8f4c03b)
 * Add ISOUtil.readableFileSize method [618a2a5](https://github.com/jpos/jPOS/commit/618a2a5)
 * Add free and usable diskspace on CWD FS [3febd1b](https://github.com/jpos/jPOS/commit/3febd1b)
+* Add a timestamp to the transaction manager thread name [PR98](https://github.com/jpos/jPOS/pull/98)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
