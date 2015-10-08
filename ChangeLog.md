@@ -40,6 +40,7 @@
 * Add ISOUtil.readableFileSize method [618a2a5](https://github.com/jpos/jPOS/commit/618a2a5)
 * Add free and usable diskspace on CWD FS [3febd1b](https://github.com/jpos/jPOS/commit/3febd1b)
 * Add a timestamp to the transaction manager thread name [PR98](https://github.com/jpos/jPOS/pull/98)
+* Add SpaceLogListener [d29efb1c](https://github.com/jpos/jPOS/commit/d29efb1c5c37805bd4cf634b0ede95131b4d76ac)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
