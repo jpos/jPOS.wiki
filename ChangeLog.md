@@ -4,6 +4,9 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
+### jPOS 2.0.5
+
+### jPOS 2.0.4 -- released 2015-10-19
 
 ### jPOS 2.0.3
 
@@ -41,6 +44,7 @@
 * Add free and usable diskspace on CWD FS [3febd1b](https://github.com/jpos/jPOS/commit/3febd1b)
 * Add a timestamp to the transaction manager thread name [PR98](https://github.com/jpos/jPOS/pull/98)
 * Add SpaceLogListener [d29efb1c](https://github.com/jpos/jPOS/commit/d29efb1c5c37805bd4cf634b0ede95131b4d76ac)
+* FrozenLogEvent implements Serializable [06d3401](https://github.com/jpos/jPOS/commit/06d3401)
 
 ### jPOS 2.0.2 -- released 2015-06-09
 
