@@ -5,6 +5,7 @@
 
 ----
 ### jPOS 2.0.5
+* Upgrade to Gradle 2.8 [ad26f77](https://github.com/jpos/jPOS/commit/ad26f77)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
