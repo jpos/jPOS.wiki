@@ -6,6 +6,7 @@
 ----
 ### jPOS 2.0.5
 * Upgrade to Gradle 2.8 [ad26f77](https://github.com/jpos/jPOS/commit/ad26f77)
+* Added org.jpos.util.Tags helper class [c50fb0b](https://github.com/jpos/jPOS/commit/c50fb0b)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
