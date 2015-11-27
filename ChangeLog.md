@@ -8,6 +8,7 @@
 * Upgrade to Gradle 2.8 [ad26f77](https://github.com/jpos/jPOS/commit/ad26f77)
 * Add org.jpos.util.Tags helper class [c50fb0b](https://github.com/jpos/jPOS/commit/c50fb0b)
 * Add Tags hasAll, hasAny and hasNone methods [95db3dd](https://github.com/jpos/jPOS/commit/95db3dd)
+* Reduced `Context.dump` verbosity [2e93815](https://github.com/jpos/jPOS/commit/2e93815)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
