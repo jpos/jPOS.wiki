@@ -10,6 +10,7 @@
 * Add Tags hasAll, hasAny and hasNone methods [95db3dd](https://github.com/jpos/jPOS/commit/95db3dd)
 * Reduced `Context.dump` verbosity [2e93815](https://github.com/jpos/jPOS/commit/2e93815)
 * SystemMonitor: Added OS version and load average [a461b9f](https://github.com/jpos/jPOS/commit/a461b9f)
+* MUXPool adds 'enabled' support [a52b088](https://github.com/jpos/jPOS/commit/a52b088)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
