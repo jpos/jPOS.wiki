@@ -12,6 +12,7 @@
 * SystemMonitor: Added OS version and load average [a461b9f](https://github.com/jpos/jPOS/commit/a461b9f)
 * MUXPool adds 'enabled' support [a52b088](https://github.com/jpos/jPOS/commit/a52b088)
 * Enable PKI (RSA) cryptosystem in SMAdaptor [PR99](https://github.com/jpos/jPOS/pull/99)
+* Add support for IFB_HEX [f9c83e4](https://github.com/jpos/jPOS/commit/f9c83e4)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
