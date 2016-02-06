@@ -13,6 +13,7 @@
 * MUXPool adds 'enabled' support [a52b088](https://github.com/jpos/jPOS/commit/a52b088)
 * Enable PKI (RSA) cryptosystem in SMAdaptor [PR99](https://github.com/jpos/jPOS/pull/99)
 * Add support for IFB_HEX [f9c83e4](https://github.com/jpos/jPOS/commit/f9c83e4)
+* Added `reply-keepalive` property to CSChannel and VAPChannel. Defaults to `true` [f9c83e4f3a25...8028e07c47c1](https://github.com/jpos/jPOS/compare/f9c83e4f3a25...8028e07c47c1)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
