@@ -15,6 +15,7 @@
 * Add support for IFB_HEX [f9c83e4](https://github.com/jpos/jPOS/commit/f9c83e4)
 * Added `reply-keepalive` property to CSChannel and VAPChannel. Defaults to `true` [f9c83e4f3a25...8028e07c47c1](https://github.com/jpos/jPOS/compare/f9c83e4f3a25...8028e07c47c1)
 * Upgraded Gradle wrapper to 2.11 [fc3e953](https://github.com/jpos/jPOS/commit/fc3e953)
+* Update ISO-4217 currencies [PR100](https://github.com/jpos/jPOS/pull/100)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
