@@ -18,6 +18,7 @@
 * Update ISO-4217 currencies [PR100](https://github.com/jpos/jPOS/pull/100)
 * ISOCurrency now uses currencies from jvm [PR101](https://github.com/jpos/jPOS/pull/101)
 * Q2 uses WatchService to speedup deploy dir changes detection [44a9f54](https://github.com/jpos/jPOS/commit/44a9f54)
+* Transition to org.jdom2 [PR102](https://github.com/jpos/jPOS/pull/102)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
