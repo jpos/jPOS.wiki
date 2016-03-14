@@ -23,6 +23,7 @@
 * Q2 registers itself with the NameRegistrar [bc7be43](https://github.com/jpos/jPOS/commit/bc7be43)
 * Add Card, Track1, Track2, CardValidator, LUHNValidator [7ceb158](https://github.com/jpos/jPOS/commit/7ceb158)
 * Possibility to use dCVV/CVC3 calculation [PR105](https://github.com/jpos/jPOS/pull/105)
+* Add IFEPE_LLLCHAR support for mastercard DE112 [PR104](https://github.com/jpos/jPOS/pull/104)
 
 ### jPOS 2.0.4 -- released 2015-10-19
 
