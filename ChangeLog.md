@@ -4,6 +4,11 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
+
+### jPOS 2.0.7
+
+### jPOS 2.0.6 -- released 2016-04-02
+
 ### jPOS 2.0.5
 * Upgrade to Gradle 2.8 [ad26f77](https://github.com/jpos/jPOS/commit/ad26f77)
 * Add org.jpos.util.Tags helper class [c50fb0b](https://github.com/jpos/jPOS/commit/c50fb0b)
