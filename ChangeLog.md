@@ -6,6 +6,7 @@
 ----
 
 ### jPOS 2.0.7
+* ISOMsg, no reason to declare never thrown ISOException [PR107](https://github.com/jpos/jPOS/pull/107)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
