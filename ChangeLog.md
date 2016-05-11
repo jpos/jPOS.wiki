@@ -7,6 +7,7 @@
 
 ### jPOS 2.0.7
 * ISOMsg, no reason to declare never thrown ISOException [PR107](https://github.com/jpos/jPOS/pull/107)
+* Upgrade to Gradle wrapper 2.13 [af1797c](https://github.com/jpos/jPOS/commit/af1797c)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
