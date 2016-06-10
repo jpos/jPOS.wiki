@@ -10,6 +10,7 @@
 * Upgrade to Gradle wrapper 2.13 [af1797c](https://github.com/jpos/jPOS/commit/af1797c)
 * Remove verbosity of common peer-disconnect event [1404032](https://github.com/jpos/jPOS/commit/1404032)
 * QFactory.properties expands 'groovy' to `org.jpos.q2.qbean.Groovy` [f663653](https://github.com/jpos/jPOS/commit/f663653)
+* Fixed ISOUtil.byte2BitSet (3rd bitmap support) [PR108](https://github.com/jpos/jPOS/pull/108)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
