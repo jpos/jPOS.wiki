@@ -12,6 +12,7 @@
 * QFactory.properties expands 'groovy' to `org.jpos.q2.qbean.Groovy` [f663653](https://github.com/jpos/jPOS/commit/f663653)
 * Fixed ISOUtil.byte2BitSet (3rd bitmap support) [PR108](https://github.com/jpos/jPOS/pull/108)
 * multiple dependency upgrades [1d3127c](https://github.com/jpos/jPOS/commit/1d3127c)
+* small fixes, comments, and tiny performance improv [PR109](https://github.com/jpos/jPOS/pull/109)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
