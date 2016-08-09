@@ -15,6 +15,7 @@
 * small fixes, comments, and tiny performance improv [PR109](https://github.com/jpos/jPOS/pull/109)
 * Added jPOS default ISOCurrency overrides [5037153](https://github.com/jpos/jPOS/commit/5037153)
 * ISOCurrency sorts JRE currencies by currencyCode [04ae697](https://github.com/jpos/jPOS/commit/04ae697)
+* Got rid of Xerces and JUnit addons deps [04ae697.](https://github.com/jpos/jPOS/commit/04ae697..bdcac3f)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
