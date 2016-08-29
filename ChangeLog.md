@@ -17,6 +17,7 @@
 * ISOCurrency sorts JRE currencies by currencyCode [04ae697](https://github.com/jpos/jPOS/commit/04ae697)
 * Got rid of Xerces and JUnit addons deps [04ae697.](https://github.com/jpos/jPOS/commit/04ae697..bdcac3f)
 * q2 --cli now defaults to `deploy/cli` directory [86e3450](https://github.com/jpos/jPOS/commit/86e3450)
+* ISOResponseListener converted into functional interface [PR112](https://github.com/jpos/jPOS/pull/112)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
