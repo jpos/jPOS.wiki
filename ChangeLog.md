@@ -18,6 +18,7 @@
 * Got rid of Xerces and JUnit addons deps [04ae697.](https://github.com/jpos/jPOS/commit/04ae697..bdcac3f)
 * q2 --cli now defaults to `deploy/cli` directory [86e3450](https://github.com/jpos/jPOS/commit/86e3450)
 * ISOResponseListener converted into functional interface [PR112](https://github.com/jpos/jPOS/pull/112)
+* Bugfix in ISOUtil.asciiToEbcdic(byte[], int, int) [8a12c18](https://github.com/jpos/jPOS/commit/8a12c18)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
