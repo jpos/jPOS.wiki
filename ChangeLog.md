@@ -19,6 +19,8 @@
 * q2 --cli now defaults to `deploy/cli` directory [86e3450](https://github.com/jpos/jPOS/commit/86e3450)
 * ISOResponseListener converted into functional interface [PR112](https://github.com/jpos/jPOS/pull/112)
 * Bugfix in ISOUtil.asciiToEbcdic(byte[], int, int) [8a12c18](https://github.com/jpos/jPOS/commit/8a12c18)
+* Implementation of pin block format 05 in JCESecurityModule [PR114](https://github.com/jpos/jPOS/pull/114)
+* Prevention against locking of deploy directory scanning [PR115](https://github.com/jpos/jPOS/pull/115)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
