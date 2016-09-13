@@ -21,6 +21,7 @@
 * Bugfix in ISOUtil.asciiToEbcdic(byte[], int, int) [8a12c18](https://github.com/jpos/jPOS/commit/8a12c18)
 * Implementation of pin block format 05 in JCESecurityModule [PR114](https://github.com/jpos/jPOS/pull/114)
 * Prevention against locking of deploy directory scanning [PR115](https://github.com/jpos/jPOS/pull/115)
+* ISOUtil now use Charset IBM1047 for EBCDIC conversions [6e2d3d3](https://github.com/jpos/jPOS/commit/6e2d3d3)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
