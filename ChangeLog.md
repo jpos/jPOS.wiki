@@ -22,6 +22,7 @@
 * Implementation of pin block format 05 in JCESecurityModule [PR114](https://github.com/jpos/jPOS/pull/114)
 * Prevention against locking of deploy directory scanning [PR115](https://github.com/jpos/jPOS/pull/115)
 * ISOUtil now use Charset IBM1047 for EBCDIC conversions [6e2d3d3](https://github.com/jpos/jPOS/commit/6e2d3d3)
+* Add `--ssh` et al, migrated to jline3 [c6cc6024](https://github.com/jpos/jPOS/commit/c6cc60245d6d1c2a7cff54c6fc0e14a2ee47e1ee)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
