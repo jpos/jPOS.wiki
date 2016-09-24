@@ -26,6 +26,7 @@
 * Upgrade Gradle to 3.1 [c3dbc3a](https://github.com/jpos/jPOS-EE/commit/c3dbc3a)
 * ISOField.dump dumps JSON data as field content [2326752](https://github.com/jpos/jPOS/commit/2326752)
 * Added CLI 'deploy' subsystem [PR116](https://github.com/jpos/jPOS/pull/116)
+* Upgrade JE to 7.0.6 [1d8c330](https://github.com/jpos/jPOS/commit/1d8c330)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
