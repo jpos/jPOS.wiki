@@ -28,6 +28,7 @@
 * Added CLI 'deploy' subsystem [PR116](https://github.com/jpos/jPOS/pull/116)
 * Upgrade JE to 7.0.6 [1d8c330](https://github.com/jpos/jPOS/commit/1d8c330)
 * Upgrade BC to 1.55 [ed5b64dc](https://github.com/jpos/jPOS/commit/ed5b64d)
+* Added CLI.exec methods [d66511b](https://github.com/jpos/jPOS/commit/d66511b)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
