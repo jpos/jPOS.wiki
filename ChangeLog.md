@@ -30,6 +30,7 @@
 * Upgrade BC to 1.55 [ed5b64dc](https://github.com/jpos/jPOS/commit/ed5b64d)
 * Added CLI.exec methods [d66511b](https://github.com/jpos/jPOS/commit/d66511b)
 * Correct 3rd bitmap handling for cases of contiguous or split bitmaps (3rd bm in a data element) [PR118](https://github.com/jpos/jPOS/pull/118)
+* BaseChannel add ability to override pack [79f31a8](https://github.com/jpos/jPOS/commit/79f31a8)
 
 ### jPOS 2.0.6 -- released 2016-04-02
 
