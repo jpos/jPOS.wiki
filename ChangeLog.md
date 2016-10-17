@@ -5,6 +5,10 @@
 
 ----
 
+## jPOS 2.0.9
+
+* Upgrade JLine to 3.0.0 [f915457](https://github.com/jpos/jPOS/commit/f915457)
+
 ## jPOS 2.0.8 -- released 2016-10-16 
 
 ### jPOS 2.0.7
