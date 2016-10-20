@@ -8,6 +8,7 @@
 ## jPOS 2.0.9
 
 * Upgrade JLine to 3.0.0 [f915457](https://github.com/jpos/jPOS/commit/f915457)
+* CLI Builtin commands, colon to run subsystems, semicolon now escaped [2a285ac](https://github.com/jpos/jPOS/commit/2a285ac)
 
 ## jPOS 2.0.8 -- released 2016-10-16 
 
