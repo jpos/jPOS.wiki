@@ -12,6 +12,7 @@
 * CLISubSystem has access to CLIContext [04b8aaa](https://github.com/jpos/jPOS/commit/04b8aaa)
 * Upgrade to Jline 3.1.0 [fac4811](https://github.com/jpos/jPOS/commit/fac4811)
 * INFO_NOT_FROM_CARD renamed to CONTACTLESS [d6d9061](https://github.com/jpos/jPOS/commit/d6d9061)
+* Upgrade to Gradle 3.2.1 [a6ba5cf](https://github.com/jpos/jPOS/commit/a6ba5cf)
 
 ## jPOS 2.0.8 -- released 2016-10-16 
 
