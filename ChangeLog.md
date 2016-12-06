@@ -14,6 +14,7 @@
 * INFO_NOT_FROM_CARD renamed to CONTACTLESS [d6d9061](https://github.com/jpos/jPOS/commit/d6d9061)
 * Upgrade to Gradle 3.2.1 [a6ba5cf](https://github.com/jpos/jPOS/commit/a6ba5cf)
 * optionally read license file from external file [c893bf2d](https://github.com/jpos/jPOS/commit/c893bf2)
+* Upgrade to JLine 3.1.1 [43bf7e6](https://github.com/jpos/jPOS/commit/43bf7e6)
 
 ## jPOS 2.0.8 -- released 2016-10-16 
 
