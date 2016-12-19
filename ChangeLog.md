@@ -15,6 +15,7 @@
 * Upgrade to Gradle 3.2.1 [a6ba5cf](https://github.com/jpos/jPOS/commit/a6ba5cf)
 * optionally read license file from external file [c893bf2d](https://github.com/jpos/jPOS/commit/c893bf2)
 * Upgrade to JLine 3.1.1 [43bf7e6](https://github.com/jpos/jPOS/commit/43bf7e6)
+* Removed double-logging in PADChannel [05da7cfa](https://github.com/jpos/jPOS/commit/05da7cfad144651e17c88d0c51f64e0881928e8b)
 
 ## jPOS 2.0.8 -- released 2016-10-16 
 
