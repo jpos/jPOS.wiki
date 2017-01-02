@@ -5,6 +5,12 @@
 
 ----
 
+## jPOS 2.1.0
+
+* Moved to semantic versioning
+
+## jPOS 2.0.10 -- released 2017-01-01
+
 ## jPOS 2.0.9
 
 * Upgrade JLine to 3.0.0 [f915457](https://github.com/jpos/jPOS/commit/f915457)
