@@ -8,6 +8,7 @@
 ## jPOS 2.1.0
 
 * Moved to semantic versioning
+* TransactionManager unified debug and trace [d04e77c2](https://github.com/jpos/jPOS/commit/d04e77c298284e084dfc71c67093e8e0d8e97f54)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
