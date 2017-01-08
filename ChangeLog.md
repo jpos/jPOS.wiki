@@ -10,6 +10,10 @@
 * Moved to semantic versioning
 * TransactionManager unified debug and trace [d04e77c2](https://github.com/jpos/jPOS/commit/d04e77c298284e084dfc71c67093e8e0d8e97f54)
 * Upgrade Gradle to 3.3 [04094a0](https://github.com/jpos/jPOS/commit/04094a0)
+* Upgrade JLine to 3.1.2 [4394eef](https://github.com/jpos/jPOS/commit/4394eef)
+* Upgrade BouncyCastle to 1.56 [6e864b0](https://github.com/jpos/jPOS/commit/6e864b0)
+* Upgrade SSHD to 1.3.0 [6780c94](https://github.com/jpos/jPOS/commit/6780c94)
+* Upgrade SLF4J to 1.7.22 [ab85f61](https://github.com/jpos/jPOS/commit/ab85f61)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
