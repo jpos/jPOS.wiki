@@ -15,6 +15,7 @@
 * Upgrade SSHD to 1.3.0 [6780c94](https://github.com/jpos/jPOS/commit/6780c94)
 * Upgrade SLF4J to 1.7.22 [ab85f61](https://github.com/jpos/jPOS/commit/ab85f61)
 * SimpleConfiguration implements Serializable [a5b1049](https://github.com/jpos/jPOS/commit/a5b1049)
+* Prevention against locking of deploy directory scanning [PR115](https://github.com/jpos/jPOS/pull/115)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
