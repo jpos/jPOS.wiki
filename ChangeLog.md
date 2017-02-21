@@ -21,7 +21,7 @@
 * Add jPOS custom SLF4J provider dynamically [PR123](https://github.com/jpos/jPOS/pull/123)
 * QMUX supports per-MTI key override [73ace32](https://github.com/jpos/jPOS/commit/73ace32)
 * QMUX validate responses [aac64d3](https://github.com/jpos/jPOS/commit/aac64d3)
-* Added QMUX return-rejects property (default to false) [13b7991](https://github.com/jpos/jPOS/commit/13b7991)
+* **Added QMUX return-rejects property (default to false)** [13b7991](https://github.com/jpos/jPOS/commit/13b7991)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
