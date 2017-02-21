@@ -20,6 +20,7 @@
 * Removed SLF4J-NOP dependency [598d73f7](https://github.com/jpos/jPOS/commit/598d73f7f)
 * Add jPOS custom SLF4J provider dynamically [PR123](https://github.com/jpos/jPOS/pull/123)
 * QMUX supports per-MTI key override [73ace32](https://github.com/jpos/jPOS/commit/73ace32)
+* QMUX validate responses [aac64d3](https://github.com/jpos/jPOS/commit/aac64d3)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
