@@ -24,6 +24,7 @@
 * **Added QMUX return-rejects property (default to false)** [13b7991](https://github.com/jpos/jPOS/commit/13b7991)
 * Upgrade JLine to 3.2.0 [1645444](https://github.com/jpos/jPOS/commit/1645444)
 * Add metrics to TM [413ddbe4](https://github.com/jpos/jPOS/commit/413ddbe4b99e9fc91a4526cdae7bbb430478c580)
+* Debug participant use FrozenLogEvent [669275d5](https://github.com/jpos/jPOS/commit/669275d5c597bdcbc4cf32b6e58e1a29aa01bdd5)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
