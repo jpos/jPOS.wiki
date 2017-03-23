@@ -27,6 +27,7 @@
 * Debug participant use FrozenLogEvent [669275d5](https://github.com/jpos/jPOS/commit/669275d5c597bdcbc4cf32b6e58e1a29aa01bdd5)
 * Avoid possible NPE when throwing ISOExceptions [PR124](https://github.com/jpos/jPOS/pull/124)
 * Provide default implementaion of TM.commit, abort and prepareForAbort [3f93807](https://github.com/jpos/jPOS/commit/3f93807)
+* Added general purpose IncomingListener [06dbce9](https://github.com/jpos/jPOS/commit/06dbce9)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
