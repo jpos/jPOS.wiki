@@ -30,6 +30,7 @@
 * Added general purpose IncomingListener [06dbce9](https://github.com/jpos/jPOS/commit/06dbce9)
 * Added ContextConstants enum [090be9a](https://github.com/jpos/jPOS/commit/090be9a)
 * Added SendResponse participant [5ee0e52](https://github.com/jpos/jPOS/commit/5ee0e52)
+* Added Switch participant [33cdf7b](https://github.com/jpos/jPOS/commit/33cdf7b)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
