@@ -29,6 +29,7 @@
 * Provide default implementaion of TM.commit, abort and prepareForAbort [3f93807](https://github.com/jpos/jPOS/commit/3f93807)
 * Added general purpose IncomingListener [06dbce9](https://github.com/jpos/jPOS/commit/06dbce9)
 * Added ContextConstants enum [090be9a](https://github.com/jpos/jPOS/commit/090be9a)
+* Added SendResponse participant [5ee0e52](https://github.com/jpos/jPOS/commit/5ee0e52)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
