@@ -31,6 +31,7 @@
 * Added ContextConstants enum [090be9a](https://github.com/jpos/jPOS/commit/090be9a)
 * Added SendResponse participant [5ee0e52](https://github.com/jpos/jPOS/commit/5ee0e52)
 * Added Switch participant [33cdf7b](https://github.com/jpos/jPOS/commit/33cdf7b)
+* Added Caller.info helper class  [1429584](https://github.com/jpos/jPOS/commit/1429584)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
