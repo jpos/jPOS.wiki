@@ -33,6 +33,8 @@
 * Added Switch participant [33cdf7b](https://github.com/jpos/jPOS/commit/33cdf7b)
 * Added Caller.info helper class  [1429584](https://github.com/jpos/jPOS/commit/1429584)
 * Added org.jpos.rc package (RC, IRC, IRCConverter, CMF, CMFConverter, Result) [247ef72](https://github.com/jpos/jPOS/commit/247ef72)
+* Make sure Context key is a String [16b5737](https://github.com/jpos/jPOS/commit/16b5737)
+* Added ISOMsg.hasAny methods [9006fba](https://github.com/jpos/jPOS/commit/9006fba)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
