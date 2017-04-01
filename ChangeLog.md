@@ -36,6 +36,7 @@
 * Make sure Context key is a String [16b5737](https://github.com/jpos/jPOS/commit/16b5737)
 * Added ISOMsg.hasAny methods [9006fba](https://github.com/jpos/jPOS/commit/9006fba)
 * Added ISOAmount toString, hashCode, equals [2489e9d](https://github.com/jpos/jPOS/commit/2489e9d)
+* Added jPOS CMF packager (cmf.xml) [b2a9bce0](https://github.com/jpos/jPOS/commit/b2a9bce07a2d9d259e2aa93f9257a31f6afa44c8)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
