@@ -39,6 +39,7 @@
 * Added jPOS CMF packager (cmf.xml) [b2a9bce0](https://github.com/jpos/jPOS/commit/b2a9bce07a2d9d259e2aa93f9257a31f6afa44c8)
 * Added CheckFields participant [e8813a3](https://github.com/jpos/jPOS/commit/e8813a3)
 * Corrected `TPS.peakWhen` [PR125](https://github.com/jpos/jPOS/pull/125)
+* Handle debug on TMs without participants [bb546013](https://github.com/jpos/jPOS/commit/bb5460137780507bcd9774b01d5608d3ac56ce76)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
