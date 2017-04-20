@@ -40,6 +40,7 @@
 * Added CheckFields participant [e8813a3](https://github.com/jpos/jPOS/commit/e8813a3)
 * Corrected `TPS.peakWhen` [PR125](https://github.com/jpos/jPOS/pull/125)
 * Handle debug on TMs without participants [bb546013](https://github.com/jpos/jPOS/commit/bb5460137780507bcd9774b01d5608d3ac56ce76)
+* Added `TransactionConstants.FAIL` (equals to `ABORTED | READONLY | NO_JOIN`) [e6d3cfa](https://github.com/jpos/jPOS/commit/e6d3cfa)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
