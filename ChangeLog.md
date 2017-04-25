@@ -43,6 +43,7 @@
 * Added `TransactionConstants.FAIL` (equals to `ABORTED | READONLY | NO_JOIN`) [e6d3cfa](https://github.com/jpos/jPOS/commit/e6d3cfa)
 * Added QueryHost participant [2cc2349](https://github.com/jpos/jPOS/commit/2cc2349)
 * Upgrade to Gradle 3.5 [6d2de3f](https://github.com/jpos/jPOS/commit/6d2de3f)
+* Fixed QMUX counters on async requests [903f1a2](https://github.com/jpos/jPOS/commit/903f1a2)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
