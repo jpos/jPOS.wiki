@@ -46,6 +46,7 @@
 * Fixed QMUX counters on async requests [903f1a2](https://github.com/jpos/jPOS/commit/903f1a2)
 * Added metrics to QMUX [3157363](https://github.com/jpos/jPOS/commit/3157363)
 * Removed 01_single.xml (use `--pid=xxx` instead) [9377319](https://github.com/jpos/jPOS/commit/9377319)
+* ASCIIChannel, add `length-digits` property... [PR127](https://github.com/jpos/jPOS/pull/127)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
