@@ -47,6 +47,7 @@
 * Added metrics to QMUX [3157363](https://github.com/jpos/jPOS/commit/3157363)
 * Removed 01_single.xml (use `--pid=xxx` instead) [9377319](https://github.com/jpos/jPOS/commit/9377319)
 * ASCIIChannel, add `length-digits` property... [PR127](https://github.com/jpos/jPOS/pull/127)
+* Synchronize LogEvent.payLoad in toString [eeed89f](https://github.com/jpos/jPOS/commit/eeed89f)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
