@@ -48,6 +48,8 @@
 * Removed 01_single.xml (use `--pid=xxx` instead) [9377319](https://github.com/jpos/jPOS/commit/9377319)
 * ASCIIChannel, add `length-digits` property... [PR127](https://github.com/jpos/jPOS/pull/127)
 * Synchronize LogEvent.payLoad in toString [eeed89f](https://github.com/jpos/jPOS/commit/eeed89f)
+* Major issue with TM debug output [783e68a1](https://github.com/jpos/jPOS/commit/783e68a134143f7d99d686d1e8fb5c3eb726e0a9)
+* QMUX race condition detecting duplicate STAN [07c4c145](https://github.com/jpos/jPOS/commit/07c4c14549354f51089674a4ca793d5c300dd71b)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
