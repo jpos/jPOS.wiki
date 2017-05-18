@@ -50,6 +50,8 @@
 * Synchronize LogEvent.payLoad in toString [eeed89f](https://github.com/jpos/jPOS/commit/eeed89f)
 * Major issue with TM debug output [783e68a1](https://github.com/jpos/jPOS/commit/783e68a134143f7d99d686d1e8fb5c3eb726e0a9)
 * QMUX race condition detecting duplicate STAN [07c4c145](https://github.com/jpos/jPOS/commit/07c4c14549354f51089674a4ca793d5c300dd71b)
+* Added `Profiler.getPartialInMillis()` method [4d70f65](https://github.com/jpos/jPOS/commit/4d70f65)
+* Added TransactionManager resumed metrics and `metrics-highest-trackable-value` property [b57faf2](https://github.com/jpos/jPOS/commit/b57faf2)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
