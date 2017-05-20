@@ -52,6 +52,7 @@
 * QMUX race condition detecting duplicate STAN [07c4c145](https://github.com/jpos/jPOS/commit/07c4c14549354f51089674a4ca793d5c300dd71b)
 * Added `Profiler.getPartialInMillis()` method [4d70f65](https://github.com/jpos/jPOS/commit/4d70f65)
 * Added TransactionManager resumed metrics and `metrics-highest-trackable-value` property [b57faf2](https://github.com/jpos/jPOS/commit/b57faf2)
+* Log paused transaction counters in TransactionManager [1ce69fe](https://github.com/jpos/jPOS/commit/1ce69fe)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
