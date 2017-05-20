@@ -53,6 +53,7 @@
 * Added `Profiler.getPartialInMillis()` method [4d70f65](https://github.com/jpos/jPOS/commit/4d70f65)
 * Added TransactionManager resumed metrics and `metrics-highest-trackable-value` property [b57faf2](https://github.com/jpos/jPOS/commit/b57faf2)
 * Log paused transaction counters in TransactionManager [1ce69fe](https://github.com/jpos/jPOS/commit/1ce69fe)
+* Removed shutdownQ2 operation from MBean [5f4c0a5](https://github.com/jpos/jPOS/commit/5f4c0a5)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
