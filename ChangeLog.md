@@ -57,6 +57,7 @@
 * Added QBeanSupport.getDump [297f250](https://github.com/jpos/jPOS/commit/297f250)
 * TM now uses loadMonitorExecutor [e4ed756](https://github.com/jpos/jPOS/commit/e4ed756)
 * Added a getter method for `TransactionManager.pausedCounter` [PR131](https://github.com/jpos/jPOS/pull/131)
+* Improved logic to calculate average TPS [PR132](https://github.com/jpos/jPOS/pull/132)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
