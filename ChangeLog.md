@@ -58,6 +58,7 @@
 * TM now uses loadMonitorExecutor [e4ed756](https://github.com/jpos/jPOS/commit/e4ed756)
 * Added a getter method for `TransactionManager.pausedCounter` [PR131](https://github.com/jpos/jPOS/pull/131)
 * Improved logic to calculate average TPS [PR132](https://github.com/jpos/jPOS/pull/132)
+* Added inhibit() indicator to IRC [2ad73e0](https://github.com/jpos/jPOS/commit/2ad73e0)
 
 ## jPOS 2.0.10 -- released 2017-01-01
 
