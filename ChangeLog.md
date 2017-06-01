@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 2.1.1
+* Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
