@@ -10,6 +10,7 @@
 * Corrected error message in QueryHost when mux is not connected [f46ed5cf](https://github.com/jpos/jPOS/commit/f46ed5cfc68577d41ce9f8c39d66e9d44df5a666)
 * Added `IgnoreLuhnCardValidator` [0408ac5](https://github.com/jpos/jPOS/commit/0408ac5)
 * Added `SelectDestination` participant [1ef57b2](https://github.com/jpos/jPOS/commit/1ef57b2)
+* Added Context `persist, evict, clone, equals, hashCode` methods [7c8b7fa](https://github.com/jpos/jPOS/commit/7c8b7fa)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
