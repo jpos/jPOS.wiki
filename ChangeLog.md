@@ -11,6 +11,7 @@
 * Added `IgnoreLuhnCardValidator` [0408ac5](https://github.com/jpos/jPOS/commit/0408ac5)
 * Added `SelectDestination` participant [1ef57b2](https://github.com/jpos/jPOS/commit/1ef57b2)
 * Added Context `persist, evict, clone, equals, hashCode` methods [7c8b7fa](https://github.com/jpos/jPOS/commit/7c8b7fa)
+* Logger adaptor honors 'redirect' property [bec01ea](https://github.com/jpos/jPOS/commit/bec01ea)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
