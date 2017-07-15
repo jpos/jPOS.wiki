@@ -14,6 +14,7 @@
 * Logger adaptor honors 'redirect' property [bec01ea](https://github.com/jpos/jPOS/commit/bec01ea)
 * Added IRCConverter RC to IRC [8ea4184](https://github.com/jpos/jPOS/commit/8ea4184)
 * BaseChannel now honors local-port if timeout is set [a9c66f1](https://github.com/jpos/jPOS/commit/a9c66f1)
+* extract QBeans from META-INF/q2/deploy [1dc8a15](https://github.com/jpos/jPOS/commit/1dc8a15)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
