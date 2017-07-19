@@ -15,6 +15,7 @@
 * Added IRCConverter RC to IRC [8ea4184](https://github.com/jpos/jPOS/commit/8ea4184)
 * BaseChannel now honors local-port if timeout is set [a9c66f1](https://github.com/jpos/jPOS/commit/a9c66f1)
 * extract QBeans from META-INF/q2/deploy [1dc8a15](https://github.com/jpos/jPOS/commit/1dc8a15)
+* Bugfix in ISOUtil.bcd2str(String,boolean,byte) [4ca1c5b1](https://github.com/jpos/jPOS/commit/4ca1c5b18)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
