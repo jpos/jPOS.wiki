@@ -18,6 +18,7 @@
 * Bugfix in ISOUtil.bcd2str(String,boolean,byte) [4ca1c5b1](https://github.com/jpos/jPOS/commit/4ca1c5b18)
 * ChannelAdaptor and QMUX check in/out queues at config time [154cb021](https://github.com/jpos/jPOS/commit/154cb021f)
 * SelectDestination support regexp [eaf0a57c](https://github.com/jpos/jPOS/commit/eaf0a57c2)
+* iso87binary.xml DE55 now binary [4b4baa99](https://github.com/jpos/jPOS/commit/4b4baa992)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
