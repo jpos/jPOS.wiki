@@ -19,6 +19,10 @@
 * ChannelAdaptor and QMUX check in/out queues at config time [154cb021](https://github.com/jpos/jPOS/commit/154cb021f)
 * SelectDestination support regexp [eaf0a57c](https://github.com/jpos/jPOS/commit/eaf0a57c2)
 * iso87binary.xml DE55 now binary [4b4baa99](https://github.com/jpos/jPOS/commit/4b4baa992)
+* TSpace handle race condition with templates and expirables [31dd37e5](https://github.com/jpos/jPOS/commit/31dd37e59)
+* Added SpaceSource with IncomingListener support for remote spaces [1ab5d8f5](https://github.com/jpos/jPOS/commit/1ab5d8f50)
+* SendResponse now handle SpaceSource [436e2d06](https://github.com/jpos/jPOS/commit/436e2d067)
+* Fine tune TransactionManager InputQueueMonitor [5cca039d](https://github.com/jpos/jPOS/commit/5cca039df)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
