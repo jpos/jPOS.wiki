@@ -23,6 +23,8 @@
 * Added SpaceSource with IncomingListener support for remote spaces [1ab5d8f5](https://github.com/jpos/jPOS/commit/1ab5d8f50)
 * SendResponse now handle SpaceSource [436e2d06](https://github.com/jpos/jPOS/commit/436e2d067)
 * Fine tune TransactionManager InputQueueMonitor [5cca039d](https://github.com/jpos/jPOS/commit/5cca039df)
+* TransactionManager new `abort-on-pause-timeout` property (defaults to true) [1ad478f1](https://github.com/jpos/jPOS/commit/1ad478f11)
+
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
