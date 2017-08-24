@@ -25,6 +25,7 @@
 * Fine tune TransactionManager InputQueueMonitor [5cca039d](https://github.com/jpos/jPOS/commit/5cca039df)
 * TransactionManager new `abort-on-pause-timeout` property (defaults to true) [1ad478f1](https://github.com/jpos/jPOS/commit/1ad478f11)
 * Added CALCLUHN command [dcd75442](https://github.com/jpos/jPOS/commit/dcd75442c)
+* SendResponse adds support for `header-strategy` [a0d0a4d2](https://github.com/jpos/jPOS/commit/a0d0a4d26)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
