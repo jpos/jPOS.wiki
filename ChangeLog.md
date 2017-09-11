@@ -27,6 +27,7 @@
 * Added CALCLUHN command [dcd75442](https://github.com/jpos/jPOS/commit/dcd75442c)
 * SendResponse adds support for `header-strategy` [a0d0a4d2](https://github.com/jpos/jPOS/commit/a0d0a4d26)
 * Card now gets and validates service code from track1/track2 [c9fdbf39](https://github.com/jpos/jPOS/commit/c9fdbf399)
+* Temporary fix to unsorted tags in GenericTaggedFieldsPackager [686be859](https://github.com/jpos/jPOS/commit/686be8599)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
