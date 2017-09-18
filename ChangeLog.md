@@ -28,6 +28,7 @@
 * SendResponse adds support for `header-strategy` [a0d0a4d2](https://github.com/jpos/jPOS/commit/a0d0a4d26)
 * Card now gets and validates service code from track1/track2 [c9fdbf39](https://github.com/jpos/jPOS/commit/c9fdbf399)
 * Temporary fix to unsorted tags in GenericTaggedFieldsPackager [686be859](https://github.com/jpos/jPOS/commit/686be8599)
+* TransactionManager getInTransit now users activeTransation counter [8dfe8d33](https://github.com/jpos/jPOS/commit/8dfe8d330)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
