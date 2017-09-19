@@ -31,6 +31,7 @@
 * TransactionManager getInTransit now users activeTransation counter [8dfe8d33](https://github.com/jpos/jPOS/commit/8dfe8d330)
 * Added `boolean ISOMsg.hasMTI()` method [PR140](https://github.com/jpos/jPOS/pull/140)
 * `org.jpos.util.Tags` properly deal with empty tags [df24aa52](https://github.com/jpos/jPOS/commit/df24aa525)
+* `org.jpos.rc.Result` protect against null 'format' [545e8802](https://github.com/jpos/jPOS/commit/545e88029)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
