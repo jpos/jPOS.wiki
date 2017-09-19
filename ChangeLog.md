@@ -30,6 +30,7 @@
 * Temporary fix to unsorted tags in GenericTaggedFieldsPackager [686be859](https://github.com/jpos/jPOS/commit/686be8599)
 * TransactionManager getInTransit now users activeTransation counter [8dfe8d33](https://github.com/jpos/jPOS/commit/8dfe8d330)
 * Added `boolean ISOMsg.hasMTI()` method [PR140](https://github.com/jpos/jPOS/pull/140)
+* `org.jpos.util.Tags` properly deal with empty tags [df24aa52](https://github.com/jpos/jPOS/commit/df24aa525)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
