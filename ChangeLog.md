@@ -33,6 +33,8 @@
 * `org.jpos.util.Tags` properly deal with empty tags [df24aa52](https://github.com/jpos/jPOS/commit/df24aa525)
 * `org.jpos.rc.Result` protect against null 'format' [545e8802](https://github.com/jpos/jPOS/commit/545e88029)
 * Allow in-memory LMKs in JCESecurityModule [4ad06b1e](https://github.com/jpos/jPOS/commit/4ad06b1e1)
+* added Serializer compact Map<String,String serializer [7a670e64](https://github.com/jpos/jPOS/commit/7a670e646)
+* Added JCESecurityModule DUKPT Data Encrypt/Decrypt [b4aabfbc](https://github.com/jpos/jPOS/commit/b4aabfbc7)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
