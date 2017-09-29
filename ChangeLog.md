@@ -36,6 +36,7 @@
 * added Serializer compact Map<String,String serializer [7a670e64](https://github.com/jpos/jPOS/commit/7a670e646)
 * Added JCESecurityModule DUKPT Data Encrypt/Decrypt [b4aabfbc](https://github.com/jpos/jPOS/commit/b4aabfbc7)
 * SystemMonitor show Java version/vendor/AES info [51edcc96](https://github.com/jpos/jPOS/commit/51edcc969)
+* Added PGPHelper.encrypt/decrypt [3a7dd6b7](https://github.com/jpos/jPOS/commit/3a7dd6b75)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
