@@ -37,6 +37,8 @@
 * Added JCESecurityModule DUKPT Data Encrypt/Decrypt [b4aabfbc](https://github.com/jpos/jPOS/commit/b4aabfbc7)
 * SystemMonitor show Java version/vendor/AES info [51edcc96](https://github.com/jpos/jPOS/commit/51edcc969)
 * Added PGPHelper.encrypt/decrypt [3a7dd6b7](https://github.com/jpos/jPOS/commit/3a7dd6b75)
+* SystemSeed handle dual seed (system/custom) [c6165d34](https://github.com/jpos/jPOS/commit/c6165d34b424c7b92ad22414770435abac6aadd0)
+* Context now back to `<Object,Object>` [05234c63](https://github.com/jpos/jPOS/commit/05234c637)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
