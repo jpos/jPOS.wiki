@@ -41,6 +41,7 @@
 * Context now back to `<Object,Object>` [05234c63](https://github.com/jpos/jPOS/commit/05234c637)
 * QMUX.notify add debug info [cf8859e3](https://github.com/jpos/jPOS/commit/cf8859e3f)
 * TM Debug and Trace now shows abbreviated package names and optional realm [ad4a6fef](https://github.com/jpos/jPOS/commit/ad4a6fefaf6b0f1e539b7b9b4259d279629ca160)
+* Context now tells apart String versus non-String keys [8eda685d](https://github.com/jpos/jPOS/commit/8eda685d3)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
