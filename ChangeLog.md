@@ -44,6 +44,8 @@
 * Context now tells apart String versus non-String keys [8eda685d](https://github.com/jpos/jPOS/commit/8eda685d3)
 * Added NativePackager [918023a6](https://github.com/jpos/jPOS/commit/918023a622508030f3b1674d1474ca94a93fac1e)
 * ISOUtil.normalize now use unicode-like escaping [f75807de](https://github.com/jpos/jPOS/commit/f75807de8)
+* Upgraded HdrHistogram dependency [07ec0290](https://github.com/jpos/jPOS/commit/07ec0290c)
+* Dump metrics [a4d66c5b](https://github.com/jpos/jPOS/commit/a4d66c5b2)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
