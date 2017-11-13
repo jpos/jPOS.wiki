@@ -46,6 +46,7 @@
 * ISOUtil.normalize now use unicode-like escaping [f75807de](https://github.com/jpos/jPOS/commit/f75807de8)
 * Upgraded HdrHistogram dependency [07ec0290](https://github.com/jpos/jPOS/commit/07ec0290c)
 * Dump metrics [a4d66c5b](https://github.com/jpos/jPOS/commit/a4d66c5b2)
+* ISOUtil.hexdump with CharSet support [PR146](https://github.com/jpos/jPOS/pull/146)
 
 ## jPOS 2.1.0 -- released 2017-05-27
 
