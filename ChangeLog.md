@@ -5,7 +5,9 @@
 
 ----
 
-## jPOS 2.1.1
+## jPOS 2.1.2
+
+## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
 * Corrected error message in QueryHost when mux is not connected [f46ed5cf](https://github.com/jpos/jPOS/commit/f46ed5cfc68577d41ce9f8c39d66e9d44df5a666)
 * Added `IgnoreLuhnCardValidator` [0408ac5](https://github.com/jpos/jPOS/commit/0408ac5)
