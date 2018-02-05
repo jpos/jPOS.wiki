@@ -8,6 +8,7 @@
 ## jPOS 2.1.2-SNAPSHOT
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
 * Upgrade Gradle to 4.5 [e096ad9b](https://github.com/jpos/jPOS/commit/e096ad9b7)
+* Upgrade JLine to 3.6.0 [ee831e30](https://github.com/jpos/jPOS/commit/ee831e301)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
