@@ -10,6 +10,7 @@
 * Upgrade Gradle to 4.5 [e096ad9b](https://github.com/jpos/jPOS/commit/e096ad9b7)
 * Upgrade JLine to 3.6.0 [ee831e30](https://github.com/jpos/jPOS/commit/ee831e301)
 * Added IFE_L* set of field packagers [PR151](https://github.com/jpos/jPOS/pull/151)
+* Issue 155: metrics related NPE when debug=false [eb5c1f60](https://github.com/jpos/jPOS/commit/eb5c1f608f8)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
