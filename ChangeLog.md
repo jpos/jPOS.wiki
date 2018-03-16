@@ -12,6 +12,7 @@
 * Added IFE_L* set of field packagers [PR151](https://github.com/jpos/jPOS/pull/151)
 * Issue 155: metrics related NPE when debug=false [eb5c1f60](https://github.com/jpos/jPOS/commit/eb5c1f608f8)
 * Upgrade to JLine 3.6.2 [93bebe86](https://github.com/jpos/jPOS/commit/93bebe864)
+* Adds CDATA tag to strings on log when needed [PR155](https://github.com/jpos/jPOS/pull/155)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
