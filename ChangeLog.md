@@ -14,6 +14,7 @@
 * Upgrade to JLine 3.6.2 [93bebe86](https://github.com/jpos/jPOS/commit/93bebe864)
 * Adds CDATA tag to strings on log when needed [PR155](https://github.com/jpos/jPOS/pull/155)
 * Upgrade Gradle to 4.6 [77ee81ae](https://github.com/jpos/jPOS/commit/77ee81aed)
+* Protect against log event exceptions [PR162](https://github.com/jpos/jPOS/pull/162)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
