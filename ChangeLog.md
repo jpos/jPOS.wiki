@@ -15,6 +15,7 @@
 * Protect against log event exceptions [PR162](https://github.com/jpos/jPOS/pull/162)
 * Added Profiler accessor for events field so that external systems can process [PR163](https://github.com/jpos/jPOS/pull/163)
 * Upgrade JLine to 3.7.0 [21703eee](https://github.com/jpos/jPOS/commit/21703eee6)
+* LoggerAdaptor now honors XmlConfigurable interface [b27e8c0f](https://github.com/jpos/jPOS/commit/b27e8c0fa)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
