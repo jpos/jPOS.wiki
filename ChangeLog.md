@@ -19,6 +19,7 @@
 * Upgrade BouncyCastle to 1.57 [f0e76d33](https://github.com/jpos/jPOS/commit/f0e76d338)
 * Added RealmLogFilter to filter log events by their realm [914c220](https://github.com/jpos/jPOS/commit/914c22044b3b49f5fb69afae87b6a56cc03dc084)
 * Upgrade sshd to 1.7.0 [ba48b9b3](https://github.com/jpos/jPOS/commit/ba48b9b38)
+* Replaced sensitive data in CardHolder generated exceptions with safe [PR167](https://github.com/jpos/jPOS/pull/167)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
