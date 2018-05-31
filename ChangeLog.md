@@ -21,6 +21,7 @@
 * Upgrade sshd to 1.7.0 [ba48b9b3](https://github.com/jpos/jPOS/commit/ba48b9b38)
 * Replaced sensitive data in CardHolder generated exceptions with safe [PR167](https://github.com/jpos/jPOS/pull/167)
 * Added IFAE_LLCHAR [PR168](https://github.com/jpos/jPOS/pull/168)
+* Maven artifact now do not include Main-Class nor Class-path (Issue #169)[https://github.com/jpos/jPOS/issues/169]
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
