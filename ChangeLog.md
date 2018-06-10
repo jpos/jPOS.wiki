@@ -23,6 +23,7 @@
 * Added IFAE_LLCHAR [PR168](https://github.com/jpos/jPOS/pull/168)
 * Maven artifact now do not include Main-Class nor Class-path [Issue 169](https://github.com/jpos/jPOS/issues/169)
 * Custom Exception Handler Pipelines [PR170](https://github.com/jpos/jPOS/pull/170)
+* ISOUtil.protect: Provide a protect method with a char to protect with.  [PR172](https://github.com/jpos/jPOS/pull/172)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
