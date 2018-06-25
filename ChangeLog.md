@@ -25,6 +25,7 @@
 * Custom Exception Handler Pipelines [PR170](https://github.com/jpos/jPOS/pull/170)
 * ISOUtil.protect: Provide a protect method with a char to protect with.  [PR172](https://github.com/jpos/jPOS/pull/172)
 * Added static `StopWatch.get` [befa21f7](https://github.com/jpos/jPOS/commit/befa21f74)
+* Added Automatic-Module-Name to MANIFEST.MF [a83fee50](https://github.com/jpos/jPOS/commit/a83fee509)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
