@@ -14,7 +14,6 @@
 * Upgrade Gradle to 4.6 [77ee81ae](https://github.com/jpos/jPOS/commit/77ee81aed)
 * Protect against log event exceptions [PR162](https://github.com/jpos/jPOS/pull/162)
 * Added Profiler accessor for events field so that external systems can process [PR163](https://github.com/jpos/jPOS/pull/163)
-* Upgrade JLine to 3.7.0 [21703eee](https://github.com/jpos/jPOS/commit/21703eee6)
 * LoggerAdaptor now honors XmlConfigurable interface [b27e8c0f](https://github.com/jpos/jPOS/commit/b27e8c0fa)
 * Upgrade BouncyCastle to 1.57 [f0e76d33](https://github.com/jpos/jPOS/commit/f0e76d338)
 * Added RealmLogFilter to filter log events by their realm [914c220](https://github.com/jpos/jPOS/commit/914c22044b3b49f5fb69afae87b6a56cc03dc084)
@@ -26,6 +25,7 @@
 * ISOUtil.protect: Provide a protect method with a char to protect with.  [PR172](https://github.com/jpos/jPOS/pull/172)
 * Added static `StopWatch.get` [befa21f7](https://github.com/jpos/jPOS/commit/befa21f74)
 * Added Automatic-Module-Name to MANIFEST.MF [a83fee50](https://github.com/jpos/jPOS/commit/a83fee509)
+* Upgrade JLine to 3.9.0 [3408309a](https://github.com/jpos/jPOS/commit/3408309ac)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
