@@ -27,6 +27,7 @@
 * Added Automatic-Module-Name to MANIFEST.MF [a83fee50](https://github.com/jpos/jPOS/commit/a83fee509)
 * Upgrade JLine to 3.9.0 [3408309a](https://github.com/jpos/jPOS/commit/3408309ac)
 * `IF_TCHAR` pass encoding to getBytes method [PR177](https://github.com/jpos/jPOS/pull/177)
+* Added `Pause` participant [bee3825e](https://github.com/jpos/jPOS/commit/bee3825e6)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
