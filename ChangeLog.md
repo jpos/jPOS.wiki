@@ -7,7 +7,6 @@
 
 ## jPOS 2.1.2-SNAPSHOT
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
-* Upgrade Gradle to 4.5 [e096ad9b](https://github.com/jpos/jPOS/commit/e096ad9b7)
 * Added IFE_L* set of field packagers [PR151](https://github.com/jpos/jPOS/pull/151)
 * Issue 155: metrics related NPE when debug=false [eb5c1f60](https://github.com/jpos/jPOS/commit/eb5c1f608f8)
 * Adds CDATA tag to strings on log when needed [PR155](https://github.com/jpos/jPOS/pull/155)
@@ -28,6 +27,7 @@
 * Upgrade JLine to 3.9.0 [3408309a](https://github.com/jpos/jPOS/commit/3408309ac)
 * `IF_TCHAR` pass encoding to getBytes method [PR177](https://github.com/jpos/jPOS/pull/177)
 * Added `Pause` participant [bee3825e](https://github.com/jpos/jPOS/commit/bee3825e6)
+* Upgrade Gradle to 4.9 [023d7030](https://github.com/jpos/jPOS/commit/023d70304)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
