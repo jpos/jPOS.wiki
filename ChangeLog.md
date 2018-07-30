@@ -29,6 +29,7 @@
 * Added `Pause` participant [bee3825e](https://github.com/jpos/jPOS/commit/bee3825e6)
 * Upgrade Gradle to 4.9 [023d7030](https://github.com/jpos/jPOS/commit/023d70304)
 * New NACChnanel `include-header-length` property [3b5f9d60](https://github.com/jpos/jPOS/commit/3b5f9d60d)
+* FrozenLogEvent now honors log-source [3c1df1c9](https://github.com/jpos/jPOS/commit/3c1df1c9a112b28db8823a0494066df1ed365df0)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
