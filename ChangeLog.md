@@ -32,6 +32,7 @@
 * FrozenLogEvent now honors log-source [3c1df1c9](https://github.com/jpos/jPOS/commit/3c1df1c9a112b28db8823a0494066df1ed365df0)
 * DailyLogListener changes for support maxage property were added [PR181](https://github.com/jpos/jPOS/pull/181)
 * Added support for Venezuelan Bolivar Soberano [1d652a4d](https://github.com/jpos/jPOS/commit/1d652a4d7)
+* Protect against ISOServer side effects by bad end user code [PR185](https://github.com/jpos/jPOS/pull/185) 
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
