@@ -5,7 +5,9 @@
 
 ----
 
-## jPOS 2.1.2-SNAPSHOT
+## jPOS 2.1.3-SNAPSHOT
+
+## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
 * Added IFE_L* set of field packagers [PR151](https://github.com/jpos/jPOS/pull/151)
 * Issue 155: metrics related NPE when debug=false [eb5c1f60](https://github.com/jpos/jPOS/commit/eb5c1f608f8)
