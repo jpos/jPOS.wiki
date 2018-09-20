@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 2.1.3-SNAPSHOT
+* NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
