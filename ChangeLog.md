@@ -9,6 +9,7 @@
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
 * Add "RR" (round-robin) option to QServer [PR187](https://github.com/jpos/jPOS/pull/187)
 * CMFConverter protect against null cfg [ddd9ee0a](https://github.com/jpos/jPOS/commit/ddd9ee0ae)
+* Protect against NPE in ResultCode.warns [85f63b59](https://github.com/jpos/jPOS/commit/85f63b592)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
