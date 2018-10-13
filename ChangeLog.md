@@ -13,6 +13,7 @@
 * Upgrade javassist to 3.23-1-GA [647f8fe9](https://github.com/jpos/jPOS/commit/647f8fe9a)
 * NPE in SystemMonitor metrics dump [#189](https://github.com/jpos/jPOS/issues/189)
 * QueryHost new property 'ignore-host-unreachable' [ab045cc7](https://github.com/jpos/jPOS/commit/ab045cc71)
+* CheckFields Return CMF error on INVALID_CARD_NUMBER [37a418d0](https://github.com/jpos/jPOS/commit/37a418d09)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
