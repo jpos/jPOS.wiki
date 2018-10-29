@@ -15,6 +15,7 @@
 * QueryHost new property 'ignore-host-unreachable' [ab045cc7](https://github.com/jpos/jPOS/commit/ab045cc71)
 * CheckFields Return CMF error on INVALID_CARD_NUMBER [37a418d0](https://github.com/jpos/jPOS/commit/37a418d09)
 * Fixed DirPoll performance issue - high CPU/memory consumption [Issue 190](https://github.com/jpos/jPOS/issues/190)
+* CheckFields: if card is optional, but present, it has to be a good one [ee4eeb28](https://github.com/jpos/jPOS/commit/ee4eeb28c)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
