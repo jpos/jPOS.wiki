@@ -20,6 +20,8 @@
 * Added boolean rotate-on-startup configuration to RotateLogListener  [PR192](https://github.com/jpos/jPOS/pull/192)
 * CMF changes (see issue [193](https://github.com/jpos/jPOS/issues/193) [a0ef52b3](https://github.com/jpos/jPOS/commit/a0ef52b35)
 * RotateLogListener log file name token replacement [PR194](https://github.com/jpos/jPOS/pull/194)
+* ThreadPool race condition - active count lost synchronicity [Issue 196](https://github.com/jpos/jPOS/issues/196) [2cd1537a](https://github.com/jpos/jPOS/commit/2cd1537a91151928db89968fe679f97313269bc1)
+
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
