@@ -24,6 +24,7 @@
 * Remove deprecated Gradle 'osgi' plugin [46f40b91](https://github.com/jpos/jPOS/commit/46f40b91c)
 * ISOUtil's commaEncode now accepts variable arguments [PR197](https://github.com/jpos/jPOS/pull/197)
 * Upgrade to Gradle 5.0 [d684c1fc](https://github.com/jpos/jPOS/commit/d684c1fc5)
+* New functional supplier `org.jpos.util.Recyclable` [1ac1ad95](https://github.com/jpos/jPOS/commit/1ac1ad95feb337506832b4f87f892114f60a39b3)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
