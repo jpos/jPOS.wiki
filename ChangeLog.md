@@ -29,6 +29,7 @@
 * Use type inference in Context.get(key,timeout) [94e6e834](https://github.com/jpos/jPOS/commit/94e6e8348)
 * Upgrade commons-cli to 1.4 [737213c3](https://github.com/jpos/jPOS/commit/737213c33)
 * Add SMAdapter.formKEYfromThreeClearComponents as public method [2416289b](https://github.com/jpos/jPOS/commit/2416289b8)
+* Added functionality and bug fix to PosDatCode. [PR199](https://github.com/jpos/jPOS/pull/197)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
