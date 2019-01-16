@@ -30,6 +30,7 @@
 * Upgrade commons-cli to 1.4 [737213c3](https://github.com/jpos/jPOS/commit/737213c33)
 * Add SMAdapter.formKEYfromThreeClearComponents as public method [2416289b](https://github.com/jpos/jPOS/commit/2416289b8)
 * Added functionality and bug fix to PosDatCode. [PR199](https://github.com/jpos/jPOS/pull/197)
+* ISOServer accept/disconnect events now hold weak reference to channel [bc04e404](https://github.com/jpos/jPOS/commit/bc04e40427292bfb791d302f1c3cf03cf07a07b8)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
