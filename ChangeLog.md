@@ -33,6 +33,7 @@
 * ISOServer accept/disconnect events now hold weak reference to channel [bc04e404](https://github.com/jpos/jPOS/commit/bc04e40427292bfb791d302f1c3cf03cf07a07b8)
 * Add field max length initialization for IFEP_LLLBINARY [PR202](https://github.com/jpos/jPOS/pull/202)
 * Prevent XXE in XMLPackager [6d2a7b10](https://github.com/jpos/jPOS/commit/6d2a7b107)
+* Optimize ISOMsg.dump [430e093d](https://github.com/jpos/jPOS/commit/430e093d7)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
