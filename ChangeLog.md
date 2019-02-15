@@ -38,6 +38,7 @@
 * Add format configuration to field packagers [PR203](https://github.com/jpos/jPOS/pull/203)
 * Add LLLTTvvvvv Ebcdic encoded header and value, length left zero padded. [PR204](https://github.com/jpos/jPOS/pull/204)
 * Add suuport for trimmed last field in variable length fields [9212cbaf](https://github.com/jpos/jPOS/commit/9212cbafd)
+* Add TLVList builder pattern [PR205](https://github.com/jpos/jPOS/pull/205)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
