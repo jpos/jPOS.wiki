@@ -39,6 +39,7 @@
 * Add LLLTTvvvvv Ebcdic encoded header and value, length left zero padded. [PR204](https://github.com/jpos/jPOS/pull/204)
 * Add suuport for trimmed last field in variable length fields [9212cbaf](https://github.com/jpos/jPOS/commit/9212cbafd)
 * Add TLVList builder pattern [PR205](https://github.com/jpos/jPOS/pull/205)
+* Upgrade SLF4J to 1.7.25 [c18c116c](https://github.com/jpos/jPOS/commit/c18c116ce7d9495cff1342750505c10c0f1d2a60)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
