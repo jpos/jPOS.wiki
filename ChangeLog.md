@@ -40,6 +40,7 @@
 * Add suuport for trimmed last field in variable length fields [9212cbaf](https://github.com/jpos/jPOS/commit/9212cbafd)
 * Add TLVList builder pattern [PR205](https://github.com/jpos/jPOS/pull/205)
 * Upgrade SLF4J to 1.7.26 [10719729](https://github.com/jpos/jPOS/commit/107197294)
+* ISOMsg allow hex notation in fpath [fd475019](https://github.com/jpos/jPOS/commit/fd4750199)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
