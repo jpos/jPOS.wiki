@@ -42,6 +42,7 @@
 * Upgrade SLF4J to 1.7.26 [10719729](https://github.com/jpos/jPOS/commit/107197294)
 * ISOMsg allow hex notation in fpath [fd475019](https://github.com/jpos/jPOS/commit/fd4750199)
 * Update com.sleepycat:je to 18.3.12 [PR208](https://github.com/jpos/jPOS/pull/208)
+* Added modules/uuids support [4d35a7f1](https://github.com/jpos/jPOS/commit/4d35a7f1e)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
