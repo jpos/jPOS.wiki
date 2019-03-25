@@ -48,6 +48,7 @@
 * Add OWASP dependency check [3a5aa92f](https://github.com/jpos/jPOS/commit/3a5aa92f626a01ceeafe77f3936bf09af7bb7a02)
 * Upgrade BouncyCastle to 1.61 [1e6843d8](https://github.com/jpos/jPOS/commit/1e6843d86704f0e64c754c6e8e4f083c4a6b6d02)
 * SimpleConfiguration supports 'sys:' and 'env:' prefix [95e7e690](https://github.com/jpos/jPOS/commit/95e7e6908)
+* Add Environment support [03a13d42](https://github.com/jpos/jPOS/commit/03a13d42d)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
