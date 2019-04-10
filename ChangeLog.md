@@ -51,6 +51,7 @@
 * Add Environment support [03a13d42](https://github.com/jpos/jPOS/commit/03a13d42d)
 * Set of small fixes for QMUX, SimpleMsg and SecurePrivateKey [PR209](https://github.com/jpos/jPOS/pull/209)
 * Use generics inferred return type in QFactory.newInstance and TransactionManager.getContext [PR210](https://github.com/jpos/jPOS/pull/210)
+* ChannelAdaptor disconnects on VetoException [#211](https://github.com/jpos/jPOS/issues/211)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
