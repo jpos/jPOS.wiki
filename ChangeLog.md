@@ -81,6 +81,7 @@
 * DailyLogListener changes for support maxage property were added [PR181](https://github.com/jpos/jPOS/pull/181)
 * Added support for Venezuelan Bolivar Soberano [1d652a4d](https://github.com/jpos/jPOS/commit/1d652a4d7)
 * Protect against ISOServer side effects by bad end user code [PR185](https://github.com/jpos/jPOS/pull/185) 
+* Fix for Context.dumpMap is throwing ConcurrentModificationException [#212](https://github.com/jpos/jPOS/issues/212)
 
 ## jPOS 2.1.1 - released 2017-11-13
 * Added activeTransactions counter in TransactionManager [PR133](https://github.com/jpos/jPOS/pull/133)
