@@ -53,6 +53,7 @@
 * Use generics inferred return type in QFactory.newInstance and TransactionManager.getContext [PR210](https://github.com/jpos/jPOS/pull/210)
 * ChannelAdaptor disconnects on VetoException [#211](https://github.com/jpos/jPOS/issues/211)
 * Maintenance changes to SMAdapter [PR213](https://github.com/jpos/jPOS/pull/213)
+* SMAdapter keyblock handling extension [PR215](https://github.com/jpos/jPOS/pull/215)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
