@@ -54,6 +54,7 @@
 * ChannelAdaptor disconnects on VetoException [#211](https://github.com/jpos/jPOS/issues/211)
 * Maintenance changes to SMAdapter [PR213](https://github.com/jpos/jPOS/pull/213)
 * SMAdapter keyblock handling extension [PR215](https://github.com/jpos/jPOS/pull/215)
+* Add IFB_LLLLCHAR field packager [61c4a16b](https://github.com/jpos/jPOS/commit/61c4a16b9)
 
 ## jPOS 2.1.2 - released 2018-09-19
 * Added `Q2.ready()` and `Q2.ready(timeout)` [fbe61555](https://github.com/jpos/jPOS/commit/fbe61555c)
