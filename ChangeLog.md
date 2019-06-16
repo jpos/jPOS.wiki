@@ -5,7 +5,9 @@
 
 ----
 
-## jPOS 2.1.3-SNAPSHOT
+## jPOS 2.1.4-SNAPSHOT
+
+## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
 * Add "RR" (round-robin) option to QServer [PR187](https://github.com/jpos/jPOS/pull/187)
 * CMFConverter protect against null cfg [ddd9ee0a](https://github.com/jpos/jPOS/commit/ddd9ee0ae)
