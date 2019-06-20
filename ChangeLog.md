@@ -7,6 +7,8 @@
 
 ## jPOS 2.1.4-SNAPSHOT
 
+*  New `ISOUtil.decodeHexDump` method [c3131b5c](https://github.com/jpos/jPOS/commit/c3131b5ca6d81cfcabf40c6ffa3c167dde21d44c)
+
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
 * Add "RR" (round-robin) option to QServer [PR187](https://github.com/jpos/jPOS/pull/187)
