@@ -11,7 +11,7 @@
 * New property allow-extra-fields for CheckFields [PR224](https://github.com/jpos/jPOS/pull/224)
 * Optimize Context.dumpMap to avoid locking during dumpEntry [PR222](https://github.com/jpos/jPOS/pull/222)
 * Run tests against all recent jdk versions. [PR223](https://github.com/jpos/jPOS/pull/223)
-* Migrate junit4 tests to junit5 [PR228](https://github.com/jpos/jPOS/pull/228)
+* Migrate junit4 tests to junit5 [PR228](https://github.com/jpos/jPOS/pull/228) [PR229](https://github.com/jpos/jPOS/pull/229)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
