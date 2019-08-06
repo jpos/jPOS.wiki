@@ -12,6 +12,7 @@
 * Run tests against all recent jdk versions. [PR223](https://github.com/jpos/jPOS/pull/223)
 * Migrate junit4 tests to junit5 [PR228](https://github.com/jpos/jPOS/pull/228) [PR229](https://github.com/jpos/jPOS/pull/229)
 * Prevent recursive call to `Context.dump` [b868d1d9](https://github.com/jpos/jPOS/commit/b868d1d91)
+* QFactory should unregister MBean on initiallization errors [Issue 236](https://github.com/jpos/jPOS/issues/236)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
