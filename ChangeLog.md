@@ -14,6 +14,7 @@
 * Prevent recursive call to `Context.dump` [b868d1d9](https://github.com/jpos/jPOS/commit/b868d1d91)
 * QFactory should unregister MBean on initiallization errors [Issue 236](https://github.com/jpos/jPOS/issues/236)
 * Fixed CheckFields regex pattern for local transaction date [PR240](https://github.com/jpos/jPOS/pull/240)
+* Allow varargs in ISOMsg.clone [PR241](https://github.com/jpos/jPOS/pull/241)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
