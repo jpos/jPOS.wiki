@@ -17,6 +17,7 @@
 * Allow varargs in ISOMsg.clone [PR241](https://github.com/jpos/jPOS/pull/241)
 * Break on ConcurrentModificationException when logging in Logger.log [PR244](https://github.com/jpos/jPOS/pull/244)
 * XMLPackager and XML2003Packager refactoring [PR246](https://github.com/jpos/jPOS/pull/246)
+* JCESecurityModule: expose more entry points for simulator systems [PR247](https://github.com/jpos/jPOS/pull/247)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
