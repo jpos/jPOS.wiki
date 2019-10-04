@@ -22,7 +22,7 @@
 * Upgrade jLine to 3.12.1, javassist to 3.25.0-GA, SLF4J to 1.7.28, SnakeYaml to 1.25, SSHD to 2.3.0 [PR249](https://github.com/jpos/jPOS/pull/249)
 * Add utility methods to interface IRC and enum CMF [PR250](https://github.com/jpos/jPOS/pull/250)
 * Set of minor fixes releted to TLV packagers, added Jacoco test report [PR251](https://github.com/jpos/jPOS/pull/251)
-
+* Handle undefined tags and prevention against an infinite loop [PR252](https://github.com/jpos/jPOS/pull/252)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
