@@ -23,6 +23,7 @@
 * Add utility methods to interface IRC and enum CMF [PR250](https://github.com/jpos/jPOS/pull/250)
 * Set of minor fixes releted to TLV packagers, added Jacoco test report [PR251](https://github.com/jpos/jPOS/pull/251)
 * Handle undefined tags and prevention against an infinite loop [PR252](https://github.com/jpos/jPOS/pull/252)
+* Improved handling undefined tags by GenericTaggedFieldsPackager, added CharTagMap support [PR253](https://github.com/jpos/jPOS/pull/253)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
