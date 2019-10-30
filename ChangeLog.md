@@ -26,6 +26,7 @@
 * Improved handling undefined tags by GenericTaggedFieldsPackager, added CharTagMap support [PR253](https://github.com/jpos/jPOS/pull/253)
 * Upgrade JLine to 3.13.0 [4ae09d51](https://github.com/jpos/jPOS/commit/4ae09d513)
 * Add shortcut methods to PosDataCode [PR256](https://github.com/jpos/jPOS/pull/256)
+* Add new handy `org.jpos.util.ServiceCode` class [PR259](https://github.com/jpos/jPOS/pull/259)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
