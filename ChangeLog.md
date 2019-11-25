@@ -29,6 +29,7 @@
 * Add new handy `org.jpos.util.ServiceCode` class [PR259](https://github.com/jpos/jPOS/pull/259)
 * Context.dump properly dumps arrays [831917ed](https://github.com/jpos/jPOS/commit/831917ed3)
 * Upgrade to Gradle 6 [PR262](https://github.com/jpos/jPOS/pull/262)
+* Fix X509Certificate and gradle classifier deprecation warnings [PR263](https://github.com/jpos/jPOS/pull/263)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
