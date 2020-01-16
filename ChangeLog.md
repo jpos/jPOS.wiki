@@ -33,6 +33,7 @@
 * CVR parser based on the Mastercard format [PR265](https://github.com/jpos/jPOS/pull/265)
 * Q2 honor Environment when checking 'enabled' attribute [1a9fec97](https://github.com/jpos/jPOS/commit/1a9fec9777)
 * Parser class for Issuer Application Data (IAD, 0x9F10) [PR266](https://github.com/jpos/jPOS/pull/266)
+* Support for LogEventWriters [PR268](https://github.com/jpos/jPOS/pull/268)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
