@@ -36,6 +36,7 @@
 * Support for LogEventWriters [PR268](https://github.com/jpos/jPOS/pull/268)
 * PosDataCode: safety length/null checks & safety copy [PR271](https://github.com/jpos/jPOS/pull/271)
 * Added FlatLogListener and mappers [PR273](https://github.com/jpos/jPOS/pull/273)
+* MacroField process field paths, not only ints [PR282](https://github.com/jpos/jPOS/pull/282)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
