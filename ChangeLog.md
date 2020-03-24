@@ -40,6 +40,8 @@
 * Added QServer.getISOServer() [8e2d6f1a](https://github.com/jpos/jPOS/commit/8e2d6f1a7)
 * Moved DateUtil class from jposee-syslog to jpos core [PR283](https://github.com/jpos/jPOS/pull/283)
 * Handle Q2 renameTo failure [Issue #289](https://github.com/jpos/jPOS/issues/289)
+* TM honors 'enabled' attribute [2a9b3f65](https://github.com/jpos/jPOS/commit/2a9b3f652)
+
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
