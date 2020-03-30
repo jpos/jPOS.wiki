@@ -43,6 +43,7 @@
 * TM honors 'enabled' attribute [2a9b3f65](https://github.com/jpos/jPOS/commit/2a9b3f652)
 * Use non-blocking SecureRandom for SensitiveString. [PR146](https://github.com/jpos/jPOS-EE/pull/146)
 * Deprecate SunJSSESocketFactory [PR294](https://github.com/jpos/jPOS/pull/294)
+* Add haveged to travis to ensure it always has enough entropy [PR293](https://github.com/jpos/jPOS/pull/293)
 
 ## jPOS 2.1.3 released 2019-06-16
 * NACChannel Minus length of length from the 2 byte msg length [PR186](https://github.com/jpos/jPOS/pull/186)
