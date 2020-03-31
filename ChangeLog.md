@@ -4,7 +4,9 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 ----
 
-## jPOS 2.1.4-SNAPSHOT
+## jPOS 2.1.5-SNAPSHOT
+
+## jPOS 2.1.4 released 2020-03-31 
 
 * New `ISOUtil.decodeHexDump` method [c3131b5c](https://github.com/jpos/jPOS/commit/c3131b5ca6d81cfcabf40c6ffa3c167dde21d44c)
 * New property allow-extra-fields for CheckFields [PR224](https://github.com/jpos/jPOS/pull/224)
