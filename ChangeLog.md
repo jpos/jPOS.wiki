@@ -5,6 +5,7 @@
 ----
 
 ## jPOS 2.1.5-SNAPSHOT
+* Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
