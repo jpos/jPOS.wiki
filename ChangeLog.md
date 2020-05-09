@@ -9,6 +9,7 @@
 * Upgrade Gradle to 6.3 [773215f6](https://github.com/jpos/jPOS/commit/773215f6e)
 * TM alerts if group is not configured [9aa86842](https://github.com/jpos/jPOS/commit/9aa868426)
 * Run tests under openjdk 14 [PR288](https://github.com/jpos/jPOS/pull/288)
+* Upgrade JLine to 3.14.1 [fd852e2c](https://github.com/jpos/jPOS/commit/fd852e2c4)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
