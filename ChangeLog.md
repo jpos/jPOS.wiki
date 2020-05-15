@@ -11,6 +11,7 @@
 * Run tests under openjdk 14 [PR288](https://github.com/jpos/jPOS/pull/288)
 * Upgrade JLine to 3.14.1 [fd852e2c](https://github.com/jpos/jPOS/commit/fd852e2c4)
 * Upgrade Javassist to 3.27.0 [PR303](https://github.com/jpos/jPOS/pull/303)
+* LoggerAdaptor honors LogListener's `enabled` attribute [b638f1e2](https://github.com/jpos/jPOS/commit/b638f1e2e)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
