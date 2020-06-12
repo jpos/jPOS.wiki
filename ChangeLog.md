@@ -13,6 +13,7 @@
 * Upgrade Javassist to 3.27.0 [PR303](https://github.com/jpos/jPOS/pull/303)
 * LoggerAdaptor honors LogListener's `enabled` attribute [b638f1e2](https://github.com/jpos/jPOS/commit/b638f1e2e)
 * Allow empty (conditional NOP) SE 0 in EuroSubFieldPackager [PR310](https://github.com/jpos/jPOS/pull/310)
+* BERTLVPackager throws a java.lang.ArithmeticException: divide by zero [PR315](https://github.com/jpos/jPOS/issues/315)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
