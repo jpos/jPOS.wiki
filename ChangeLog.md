@@ -14,6 +14,8 @@
 * LoggerAdaptor honors LogListener's `enabled` attribute [b638f1e2](https://github.com/jpos/jPOS/commit/b638f1e2e)
 * Allow empty (conditional NOP) SE 0 in EuroSubFieldPackager [PR310](https://github.com/jpos/jPOS/pull/310)
 * BERTLVPackager throws a java.lang.ArithmeticException: divide by zero [PR315](https://github.com/jpos/jPOS/issues/315)
+* Relax ssh authorized_keys permissions check [PR321](https://github.com/jpos/jPOS/pull/321)
+* Add support for additional ssh key types  [PR322](https://github.com/jpos/jPOS/pull/322)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
