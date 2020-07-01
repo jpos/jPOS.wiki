@@ -16,6 +16,7 @@
 * BERTLVPackager throws a java.lang.ArithmeticException: divide by zero [PR315](https://github.com/jpos/jPOS/issues/315)
 * Relax ssh authorized_keys permissions check [PR321](https://github.com/jpos/jPOS/pull/321)
 * Add support for additional ssh key types  [PR322](https://github.com/jpos/jPOS/pull/322)
+* Fix BERTLVPackager padding in `PACKED_NUMERIC`, `PACKED_NUMERIC_DATE_YYMMDD` and `PACKED_NUMERIC_TIME_HHMMSS` fields [Issue #314](https://github.com/jpos/jPOS/issues/314)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
