@@ -9,7 +9,6 @@
 * Upgrade Gradle to 6.3 [773215f6](https://github.com/jpos/jPOS/commit/773215f6e)
 * TM alerts if group is not configured [9aa86842](https://github.com/jpos/jPOS/commit/9aa868426)
 * Run tests under openjdk 14 [PR288](https://github.com/jpos/jPOS/pull/288)
-* Upgrade JLine to 3.14.1 [fd852e2c](https://github.com/jpos/jPOS/commit/fd852e2c4)
 * Upgrade Javassist to 3.27.0 [PR303](https://github.com/jpos/jPOS/pull/303)
 * LoggerAdaptor honors LogListener's `enabled` attribute [b638f1e2](https://github.com/jpos/jPOS/commit/b638f1e2e)
 * Allow empty (conditional NOP) SE 0 in EuroSubFieldPackager [PR310](https://github.com/jpos/jPOS/pull/310)
@@ -18,6 +17,8 @@
 * Add support for additional ssh key types  [PR322](https://github.com/jpos/jPOS/pull/322)
 * Fix BERTLVPackager padding in `PACKED_NUMERIC`, `PACKED_NUMERIC_DATE_YYMMDD` and `PACKED_NUMERIC_TIME_HHMMSS` fields [Issue #314](https://github.com/jpos/jPOS/issues/314)
 * Add TransactionManager.prepareForLog(LogEvent) [b5e1c009](https://github.com/jpos/jPOS/commit/b5e1c009f8ed6f9c7c4e553e8e1a4d673e2dd93d)
+* Upgrade JLine to 3.16.0 [8e11fa88](https://github.com/jpos/jPOS/commit/8e11fa880)
+* Card.Builder allows override of track1/2 pattern [5b65fede](https://github.com/jpos/jPOS/commit/5b65fedef)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
