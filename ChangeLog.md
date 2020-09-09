@@ -19,6 +19,7 @@
 * Add TransactionManager.prepareForLog(LogEvent) [b5e1c009](https://github.com/jpos/jPOS/commit/b5e1c009f8ed6f9c7c4e553e8e1a4d673e2dd93d)
 * Upgrade JLine to 3.16.0 [8e11fa88](https://github.com/jpos/jPOS/commit/8e11fa880)
 * Card.Builder allows override of track1/2 pattern [5b65fede](https://github.com/jpos/jPOS/commit/5b65fedef)
+* Adding default values to ${} property expressions [PR331](https://github.com/jpos/jPOS/pull/331)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
