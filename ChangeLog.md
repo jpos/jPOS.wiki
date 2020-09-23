@@ -22,6 +22,7 @@
 * Adding default values to ${} property expressions [PR331](https://github.com/jpos/jPOS/pull/331)
 * Run tests on OpenJDK 15. [PR332](https://github.com/jpos/jPOS/pull/332)
 * Update bouncycastle to version 1.66 [PR305](https://github.com/jpos/jPOS/pull/305)
+* Add support for variable length fields (LLVAR, LLLVAR) in FSDMsg [PR340](https://github.com/jpos/jPOS/pull/340)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
