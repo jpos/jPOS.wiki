@@ -23,6 +23,7 @@
 * Run tests on OpenJDK 15. [PR332](https://github.com/jpos/jPOS/pull/332)
 * Update bouncycastle to version 1.66 [PR305](https://github.com/jpos/jPOS/pull/305)
 * Add support for variable length fields (LLVAR, LLLVAR) in FSDMsg [PR340](https://github.com/jpos/jPOS/pull/340)
+* Add cfg option packager-log-fieldname to GenericPackager when running in debug mode (defaults to true) [PR348](https://github.com/jpos/jPOS/pull/348)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
