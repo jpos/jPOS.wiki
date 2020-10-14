@@ -25,6 +25,7 @@
 * Add support for variable length fields (LLVAR, LLLVAR) in FSDMsg [PR340](https://github.com/jpos/jPOS/pull/340)
 * Add cfg option packager-log-fieldname to GenericPackager when running in debug mode (defaults to true) [PR348](https://github.com/jpos/jPOS/pull/348)
 * Add check-connected flag to QueryHost [PR351](https://github.com/jpos/jPOS/pull/351)
+* Add EnvironmentProvider support [92cbcdb3](https://github.com/jpos/jPOS/commit/92cbcdb3c)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
