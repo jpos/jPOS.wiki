@@ -26,7 +26,6 @@
 * Add cfg option packager-log-fieldname to GenericPackager when running in debug mode (defaults to true) [PR348](https://github.com/jpos/jPOS/pull/348)
 * Add check-connected flag to QueryHost [PR351](https://github.com/jpos/jPOS/pull/351)
 * Add EnvironmentProvider support [92cbcdb3](https://github.com/jpos/jPOS/commit/92cbcdb3c)
-* Refactor Q2 to use NIO API for file operations without changing existing public interfaces. [PR356](https://github.com/jpos/jPOS/pull/356)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
