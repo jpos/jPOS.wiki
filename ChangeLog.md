@@ -27,6 +27,7 @@
 * Add check-connected flag to QueryHost [PR351](https://github.com/jpos/jPOS/pull/351)
 * Add EnvironmentProvider support [92cbcdb3](https://github.com/jpos/jPOS/commit/92cbcdb3c)
 * Upgrade JLine to 3.17.1 [7844a383](https://github.com/jpos/jPOS/commit/7844a3839)
+* new 'CVV' CLI command [eb8cdaf7](https://github.com/jpos/jPOS/commit/eb8cdaf79)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
