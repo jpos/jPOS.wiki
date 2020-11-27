@@ -30,6 +30,7 @@
 * new 'CVV' CLI command [eb8cdaf7](https://github.com/jpos/jPOS/commit/eb8cdaf79)
 * BufferedLogListener uses its own ScheduledExecutor [c1034b0d](https://github.com/jpos/jPOS/commit/c1034b0dd)
 * Allow default environment override with uppercase version of property [eb9687bc](https://github.com/jpos/jPOS/commit/eb9687bc3)
+* Handle track2 without expiration [PR361](https://github.com/jpos/jPOS/pull/361)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
