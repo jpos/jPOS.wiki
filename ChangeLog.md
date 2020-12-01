@@ -32,6 +32,7 @@
 * Allow default environment override with uppercase version of property [eb9687bc](https://github.com/jpos/jPOS/commit/eb9687bc3)
 * Handle track2 without expiration [PR361](https://github.com/jpos/jPOS/pull/361)
 * handle [default] charset in ISOUtil.hex2byte [PR364](https://github.com/jpos/jPOS/pull/364)
+* Upgrade BouncyCastle to 1.67 [bae04018](https://github.com/jpos/jPOS/commit/bae040180)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
