@@ -34,6 +34,7 @@
 * handle [default] charset in ISOUtil.hex2byte [PR364](https://github.com/jpos/jPOS/pull/364)
 * Upgrade BouncyCastle to 1.67 [bae04018](https://github.com/jpos/jPOS/commit/bae040180)
 * Improve JDBMSpace gc() SpaceError handling [PR367](https://github.com/jpos/jPOS/pull/367)
+* TM.getInTransit goes back to report head-tail [624485de](https://github.com/jpos/jPOS/commit/624485de5)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
