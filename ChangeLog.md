@@ -36,6 +36,7 @@
 * Improve JDBMSpace gc() SpaceError handling [PR367](https://github.com/jpos/jPOS/pull/367)
 * TM.getInTransit goes back to report head-tail [624485de](https://github.com/jpos/jPOS/commit/624485de5)
 * Upgrade Gradle to 6.7 [PR354](https://github.com/jpos/jPOS/pull/354)
+* Add ACL based permission support to LogRotationTestDirectory [PR370](https://github.com/jpos/jPOS/pull/370)
 
 ## jPOS 2.1.4 released 2020-03-31 
 
