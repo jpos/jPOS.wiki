@@ -4,7 +4,9 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 ----
 
-## jPOS 2.1.5-SNAPSHOT
+## jPOS 2.1.6-SNAPSHOT
+
+## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
 * Upgrade Gradle to 6.3 [773215f6](https://github.com/jpos/jPOS/commit/773215f6e)
 * TM alerts if group is not configured [9aa86842](https://github.com/jpos/jPOS/commit/9aa868426)
