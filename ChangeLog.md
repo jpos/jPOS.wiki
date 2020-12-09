@@ -10,6 +10,7 @@
 * TPS: Replace System.currentTimeMillis() with Instant.now(). [PR374](https://github.com/jpos/jPOS/pull/374)
 * ThroughputControl: Replace System.currentTimeMillis() with Instant.now() [PR375](https://github.com/jpos/jPOS/pull/375)
 * Space Tests: Replace System.currentTimeMillis() with Instant.now() [PR376](https://github.com/jpos/jPOS/pull/376)
+* ThroughputControlTestCase: Replace System.currentTimeMillis() with Instant.now()  [PR378](https://github.com/jpos/jPOS/pull/378)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
