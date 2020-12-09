@@ -6,6 +6,10 @@
 
 ## jPOS 2.1.6-SNAPSHOT
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
+* Make RotateLogListener AutoCloseable so that we can clean up the test directory properly. [PR373](https://github.com/jpos/jPOS/pull/373)
+* TPS: Replace System.currentTimeMillis() with Instant.now(). [PR374](https://github.com/jpos/jPOS/pull/374)
+* ThroughputControl: Replace System.currentTimeMillis() with Instant.now() [PR375](https://github.com/jpos/jPOS/pull/375)
+* Space Tests: Replace System.currentTimeMillis() with Instant.now() [PR376](https://github.com/jpos/jPOS/pull/376)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
