@@ -13,6 +13,7 @@
 * ThroughputControlTestCase: Replace System.currentTimeMillis() with Instant.now()  [PR378](https://github.com/jpos/jPOS/pull/378)
 * Add github workflow and fix some unreliable tests [PR379](https://github.com/jpos/jPOS/pull/379)
 * QMUXTestCase: Improve deploy directory isolation.  [PR380](https://github.com/jpos/jPOS/pull/380)
+* Upgrade JLine to 3.18.0 [dd4218a8](https://github.com/jpos/jPOS/commit/dd4218a8c)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
