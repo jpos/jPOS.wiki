@@ -18,6 +18,7 @@
 * QClassLoader: Classloader creation is a privileged operation [3e1ccf6d](https://github.com/jpos/jPOS/commit/3e1ccf6de4df1a41689e9c64411fb7ba067c6c33)
 * Allow empty defaults in environment references [PR390](https://github.com/jpos/jPOS/pull/390)
 * Improved EBCDIC handling of DE-48.0 (TCC) [PR392](https://github.com/jpos/jPOS/pull/392)
+* Upgrade JLine to 3.19.0 [aba4b6b9](https://github.com/jpos/jPOS/commit/aba4b6b92)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
