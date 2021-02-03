@@ -19,6 +19,7 @@
 * Allow empty defaults in environment references [PR390](https://github.com/jpos/jPOS/pull/390)
 * Improved EBCDIC handling of DE-48.0 (TCC) [PR392](https://github.com/jpos/jPOS/pull/392)
 * Upgrade JLine to 3.19.0 [aba4b6b9](https://github.com/jpos/jPOS/commit/aba4b6b92)
+* ChannelAdaptor honor 'enabled' on filters config [PR396](https://github.com/jpos/jPOS/pull/396)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
