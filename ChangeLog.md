@@ -22,6 +22,7 @@
 * ChannelAdaptor honor 'enabled' on filters config [PR396](https://github.com/jpos/jPOS/pull/396)
 * TransactionManager to expose session increase/decrease logic [PR398](https://github.com/jpos/jPOS/pull/398)
 * Graduated SensitiveString from jPOS-EE [400eb89a](https://github.com/jpos/jPOS/commit/400eb89aa)
+* Upgrade OWASP dependency check to 6.1.1 [718910c0](https://github.com/jpos/jPOS/commit/718910c0b41791d8fea055cc7f9f74a09efad13e)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
