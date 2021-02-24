@@ -23,6 +23,7 @@
 * TransactionManager to expose session increase/decrease logic [PR398](https://github.com/jpos/jPOS/pull/398)
 * Graduated SensitiveString from jPOS-EE [400eb89a](https://github.com/jpos/jPOS/commit/400eb89aa)
 * Upgrade OWASP dependency check to 6.1.1 [718910c0](https://github.com/jpos/jPOS/commit/718910c0b41791d8fea055cc7f9f74a09efad13e)
+* Upgrade Mockito to 3.8.0 [071c467d](https://github.com/jpos/jPOS/commit/071c467d2)
 
 ## jPOS 2.1.5 released 2020-12-06
 * Security Module subsystem for the CLI [PR296](https://github.com/jpos/jPOS/pull/296)
