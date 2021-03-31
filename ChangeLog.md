@@ -4,7 +4,9 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 ----
 
-## jPOS 2.1.6-SNAPSHOT
+## jPOS 2.1.7-SNAPSHOT
+
+## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
 * Make RotateLogListener AutoCloseable so that we can clean up the test directory properly. [PR373](https://github.com/jpos/jPOS/pull/373)
 * TPS: Replace System.currentTimeMillis() with Instant.now(). [PR374](https://github.com/jpos/jPOS/pull/374)
