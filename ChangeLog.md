@@ -6,6 +6,8 @@
 
 ## jPOS 2.1.7-SNAPSHOT
 
+* Upgrade JLINE to 3.20.0 [02447f6b](https://github.com/jpos/jPOS/commit/02447f6bf)
+
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
 * Make RotateLogListener AutoCloseable so that we can clean up the test directory properly. [PR373](https://github.com/jpos/jPOS/pull/373)
