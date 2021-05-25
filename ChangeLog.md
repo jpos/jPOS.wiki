@@ -9,6 +9,7 @@
 * Upgrade JLINE to 3.20.0 [02447f6b](https://github.com/jpos/jPOS/commit/02447f6bf)
 * Connection confirmation message for BaseChannel in client mode [PR412](https://github.com/jpos/jPOS/pull/412)
 * Upgrade to Gradle 7.0.2 [fbf3a78f](https://github.com/jpos/jPOS/commit/fbf3a78fd)
+* Add PosDataCode::isCardNotPresent [PR413](https://github.com/jpos/jPOS/pull/413)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
