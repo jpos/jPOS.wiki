@@ -11,6 +11,7 @@
 * Upgrade to Gradle 7.0.2 [fbf3a78f](https://github.com/jpos/jPOS/commit/fbf3a78fd)
 * Add PosDataCode::isCardNotPresent [PR413](https://github.com/jpos/jPOS/pull/413)
 * MuxPool not honoring a timeout of 0 [issue-414](https://github.com/jpos/jPOS/issues/414)
+* Added CODE\_OF\_CONDUCT [PR429](https://github.com/jpos/jPOS/pull/429)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
