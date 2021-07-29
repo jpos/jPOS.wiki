@@ -13,6 +13,7 @@
 * MuxPool not honoring a timeout of 0 [issue-414](https://github.com/jpos/jPOS/issues/414)
 * Added CODE\_OF\_CONDUCT [PR429](https://github.com/jpos/jPOS/pull/429)
 * Bump SLF4J to 1.7.32 [d23d09ee](https://github.com/jpos/jPOS/commit/d23d09ee6)
+* Add `IgnoreLogListener` [0e36304b](https://github.com/jpos/jPOS/commit/0e36304be)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
