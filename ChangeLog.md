@@ -14,6 +14,7 @@
 * Added CODE\_OF\_CONDUCT [PR429](https://github.com/jpos/jPOS/pull/429)
 * Bump SLF4J to 1.7.32 [d23d09ee](https://github.com/jpos/jPOS/commit/d23d09ee6)
 * Add `IgnoreLogListener` [0e36304b](https://github.com/jpos/jPOS/commit/0e36304be)
+* NameRegister TxnMgr at end of startService [issue-439](https://github.com/jpos/jPOS/issues/439)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
