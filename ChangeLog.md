@@ -18,6 +18,7 @@
 * Add `$cfg{...}` syntax to Environment [PR440](https://github.com/jpos/jPOS/pull/440)
 * Fixed NPE as the check value is never set in the SecureKeyBlockBuilder [issue-437](https://github.com/jpos/jPOS/issues/437)
 * Add Q2 cmd line option to set the jpos.envdir [PR441](https://github.com/jpos/jPOS/pull/441)
+* CryptographicServiceMessage add removeField(s) methods [d44004aa](https://github.com/jpos/jPOS/commit/d44004aa9)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
