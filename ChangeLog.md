@@ -22,6 +22,7 @@
 * Implement TVR parser [PR444](https://github.com/jpos/jPOS/pull/444)
 * Support for QBean start / stop in a non-blocking way [PR446](https://github.com/jpos/jPOS/pull/446)
 * Fixed race condition in Context resume [aef3de5f](https://github.com/jpos/jPOS/commit/aef3de5f90fa63016f6ceafb3df9d6a4ccaf9d94)
+* `org.jpos.rc.Result` add add hasFailure, hasWarning, hasInfo, hasIRC helpers [a2d7eaed](https://github.com/jpos/jPOS/commit/a2d7eaed4)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
