@@ -24,6 +24,7 @@
 * Fixed race condition in Context resume [aef3de5f](https://github.com/jpos/jPOS/commit/aef3de5f90fa63016f6ceafb3df9d6a4ccaf9d94)
 * `org.jpos.rc.Result` add add hasFailure, hasWarning, hasInfo, hasIRC helpers [a2d7eaed](https://github.com/jpos/jPOS/commit/a2d7eaed4)
 * ISOUtil new charEncode and charDecode [PR448](https://github.com/jpos/jPOS/pull/448)
+* Card.Track2 now handle short PANs [issue-449](https://github.com/jpos/jPOS/issues/449)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
