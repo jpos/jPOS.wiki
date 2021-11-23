@@ -26,7 +26,7 @@
 * ISOUtil new charEncode and charDecode [PR448](https://github.com/jpos/jPOS/pull/448)
 * Card.Track2 now handle short PANs [issue-449](https://github.com/jpos/jPOS/issues/449)
 * honor multiple EnviromentProviders in single property [fc38c2ca](https://github.com/jpos/jPOS/commit/fc38c2caa)
-
+* Add autoconfig support [PR455](https://github.com/jpos/jPOS/pull/455)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
