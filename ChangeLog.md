@@ -29,6 +29,7 @@
 * Add autoconfig support [PR455](https://github.com/jpos/jPOS/pull/455)
 * FSDProtectedLogListener protects FSDMsg [PR456](https://github.com/jpos/jPOS/pull/456)
 * Upgrade BouncyCastle to 1.69 [475a0cef](https://github.com/jpos/jPOS/commit/475a0cef9)
+* Add support for multiple environments [PR459](https://github.com/jpos/jPOS/pull/459)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
