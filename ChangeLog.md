@@ -30,6 +30,9 @@
 * FSDProtectedLogListener protects FSDMsg [PR456](https://github.com/jpos/jPOS/pull/456)
 * Upgrade BouncyCastle to 1.69 [475a0cef](https://github.com/jpos/jPOS/commit/475a0cef9)
 * Add support for multiple environments [PR459](https://github.com/jpos/jPOS/pull/459)
+* SECURITY: log4shell prevention [d615199a](https://github.com/jpos/jPOS/commit/d615199a1)
+  jPOS doesn't use log4j, but in order to prevent jPOS based applications that do use log4j, we disable lookups
+  at Q2 start.
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
