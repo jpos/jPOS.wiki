@@ -33,6 +33,7 @@
 * SECURITY: log4shell prevention [d615199a](https://github.com/jpos/jPOS/commit/d615199a1)
   jPOS doesn't use log4j, but in order to prevent jPOS based applications that do use log4j, we disable lookups
   at Q2 start.
+* Added Context.move and hasKey [67e4ee4b](https://github.com/jpos/jPOS/commit/67e4ee4bd)
 
 ## jPOS 2.1.6 released 2021-03-31
 * Replace System.currentTimeMillis() with Instant.now() in Space implementations [PR369](https://github.com/jpos/jPOS/pull/369)
