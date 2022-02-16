@@ -6,6 +6,8 @@
 
 ## jPOS 2.1.8-SNAPSHOT
 
+* Initialize ServiceConfig prior to calling readCongig [PR472](https://github.com/jpos/jPOS/pull/472)
+
 ## jPOS 2.1.7 released 2022-01-22
 
 * Upgrade JLINE to 3.20.0 [02447f6b](https://github.com/jpos/jPOS/commit/02447f6bf)
