@@ -7,6 +7,7 @@
 ## jPOS 2.1.8-SNAPSHOT
 
 * Initialize ServiceConfig prior to calling readCongig [PR472](https://github.com/jpos/jPOS/pull/472)
+* TransactionManager: abort on misconfigured groups [PR474](https://github.com/jpos/jPOS/pull/474)
 
 ## jPOS 2.1.7 released 2022-01-22
 
