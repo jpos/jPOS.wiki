@@ -8,6 +8,7 @@
 
 * Initialize ServiceConfig prior to calling readCongig [PR472](https://github.com/jpos/jPOS/pull/472)
 * TransactionManager: abort on misconfigured groups [PR474](https://github.com/jpos/jPOS/pull/474)
+* Adding getBin(len) to Card and CardHolder (support 8-digit-bin) [PR476](https://github.com/jpos/jPOS/pull/476)
 
 ## jPOS 2.1.7 released 2022-01-22
 
