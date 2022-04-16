@@ -4,11 +4,18 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 ----
 
+## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next)
+
+- removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
+- Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
+* Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
+
 ## jPOS 2.1.8-SNAPSHOT
 
 * Initialize ServiceConfig prior to calling readCongig [PR472](https://github.com/jpos/jPOS/pull/472)
 * TransactionManager: abort on misconfigured groups [PR474](https://github.com/jpos/jPOS/pull/474)
 * Adding getBin(len) to Card and CardHolder (support 8-digit-bin) [PR476](https://github.com/jpos/jPOS/pull/476)
+* Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
 
 ## jPOS 2.1.7 released 2022-01-22
 
