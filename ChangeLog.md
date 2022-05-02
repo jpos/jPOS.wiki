@@ -10,6 +10,7 @@
 - Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
 * Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
 * Use Duration in org.jpos.util.Chronometer [8cf9382b](https://github.com/jpos/jPOS/commit/8cf9382b4)
+* Add TM managed timeout and max-timeout on participants [100644](https://github.com/jpos/jPOS/commit/100644)
 
 ## jPOS 2.1.8-SNAPSHOT
 
