@@ -11,6 +11,7 @@
 * Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
 * Use Duration in org.jpos.util.Chronometer [8cf9382b](https://github.com/jpos/jPOS/commit/8cf9382b4)
 * Add TM managed timeout and max-timeout on participants [100644](https://github.com/jpos/jPOS/commit/100644)
+* IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -18,6 +19,7 @@
 * TransactionManager: abort on misconfigured groups [PR474](https://github.com/jpos/jPOS/pull/474)
 * Adding getBin(len) to Card and CardHolder (support 8-digit-bin) [PR476](https://github.com/jpos/jPOS/pull/476)
 * Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
+* IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 
 ## jPOS 2.1.7 released 2022-01-22
 
