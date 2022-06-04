@@ -13,6 +13,7 @@
 * Add TM managed timeout and max-timeout on participants [100644](https://github.com/jpos/jPOS/commit/100644)
 * IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
+* Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -22,6 +23,7 @@
 * Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
 * IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
+* Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
 
 ## jPOS 2.1.7 released 2022-01-22
 
