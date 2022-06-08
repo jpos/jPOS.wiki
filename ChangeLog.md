@@ -14,6 +14,7 @@
 * IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
 * Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
+* MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -24,6 +25,7 @@
 * IFEMC_LLCHAR the LL part of the field is defined as ASCII [480](https://github.com/jpos/jPOS/issues/480)
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
 * Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
+* MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
 
 ## jPOS 2.1.7 released 2022-01-22
 
