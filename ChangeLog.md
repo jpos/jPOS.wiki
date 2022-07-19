@@ -15,6 +15,7 @@
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
 * Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
 * MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
+* Upgrade to Gradle 7.5 [37c14676](https://github.com/jpos/jPOS/commit/37c14676c)
 
 ## jPOS 2.1.8-SNAPSHOT
 
