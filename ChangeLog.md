@@ -17,6 +17,7 @@
 * MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
 * Upgrade to Gradle 7.5 [37c14676](https://github.com/jpos/jPOS/commit/37c14676c)
 * Bump JLine to 3.21.0 [12215687](https://github.com/jpos/jPOS/commit/122156874)
+* Bump Mockito to 4.6.1 [a6b4cb22](https://github.com/jpos/jPOS/commit/a6b4cb22b)
 
 ## jPOS 2.1.8-SNAPSHOT
 
