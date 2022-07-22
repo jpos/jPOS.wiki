@@ -19,6 +19,7 @@
 * Bump JLine to 3.21.0 [12215687](https://github.com/jpos/jPOS/commit/122156874)
 * Bump Mockito to 4.6.1 [a6b4cb22](https://github.com/jpos/jPOS/commit/a6b4cb22b)
 * Bump JUnit to 5.8.2 [e1a43b14](https://github.com/jpos/jPOS/commit/e1a43b149)
+* Bump BouncyCastle to 1.71 [34eafb0e](https://github.com/jpos/jPOS/commit/34eafb0e5)
 
 ## jPOS 2.1.8-SNAPSHOT
 
