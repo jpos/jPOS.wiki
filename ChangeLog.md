@@ -21,6 +21,7 @@
 * Bump JUnit to 5.8.2 [e1a43b14](https://github.com/jpos/jPOS/commit/e1a43b149)
 * Bump BouncyCastle to 1.71 [34eafb0e](https://github.com/jpos/jPOS/commit/34eafb0e5)
 * Bump SLF4J to 1.7.36 [1ee44273](https://github.com/jpos/jPOS/commit/1ee442731)
+* Bump SnakeYAML to 1.30 [3638dbd5](https://github.com/jpos/jPOS/commit/3638dbd51)
 
 ## jPOS 2.1.8-SNAPSHOT
 
