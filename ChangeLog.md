@@ -22,6 +22,7 @@
 * Bump BouncyCastle to 1.71 [34eafb0e](https://github.com/jpos/jPOS/commit/34eafb0e5)
 * Bump SLF4J to 1.7.36 [1ee44273](https://github.com/jpos/jPOS/commit/1ee442731)
 * Bump SnakeYAML to 1.30 [3638dbd5](https://github.com/jpos/jPOS/commit/3638dbd51)
+* Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -33,6 +34,7 @@
 * QueryHost force abort when expired in continuations mode [481](https://github.com/jpos/jPOS/pull/481)
 * Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
 * MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
+* Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
 
 ## jPOS 2.1.7 released 2022-01-22
 
