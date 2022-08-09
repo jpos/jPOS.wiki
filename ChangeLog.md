@@ -23,6 +23,7 @@
 * Bump SLF4J to 1.7.36 [1ee44273](https://github.com/jpos/jPOS/commit/1ee442731)
 * Bump SnakeYAML to 1.30 [3638dbd5](https://github.com/jpos/jPOS/commit/3638dbd51)
 * Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
+* Add templates support [PR494](https://github.com/jpos/jPOS/pull/494)
 
 ## jPOS 2.1.8-SNAPSHOT
 
