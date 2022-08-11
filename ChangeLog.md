@@ -24,6 +24,7 @@
 * Bump SnakeYAML to 1.30 [3638dbd5](https://github.com/jpos/jPOS/commit/3638dbd51)
 * Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
 * Add templates support [PR494](https://github.com/jpos/jPOS/pull/494)
+* Honor Q2 SHUTDOWN_TIMEOUT [3fd41d74](https://github.com/jpos/jPOS/commit/3fd41d74e)
 
 ## jPOS 2.1.8-SNAPSHOT
 
