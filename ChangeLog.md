@@ -25,6 +25,7 @@
 * Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
 * Add templates support [PR494](https://github.com/jpos/jPOS/pull/494)
 * Honor Q2 SHUTDOWN_TIMEOUT [3fd41d74](https://github.com/jpos/jPOS/commit/3fd41d74e)
+* Add IFB_LLLHEX [b684bb5f](https://github.com/jpos/jPOS/commit/b684bb5f4)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -37,6 +38,7 @@
 * Add support for CMF DE 027 - POS Capability [PR486](https://github.com/jpos/jPOS/pull/486)
 * MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
 * Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
+* Add IFB_LLLHEX [b684bb5f](https://github.com/jpos/jPOS/commit/b684bb5f4)
 
 ## jPOS 2.1.7 released 2022-01-22
 
