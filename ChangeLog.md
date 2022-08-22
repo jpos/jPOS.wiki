@@ -26,6 +26,8 @@
 * Add templates support [PR494](https://github.com/jpos/jPOS/pull/494)
 * Honor Q2 SHUTDOWN_TIMEOUT [3fd41d74](https://github.com/jpos/jPOS/commit/3fd41d74e)
 * Add IFB_LLLHEX [b684bb5f](https://github.com/jpos/jPOS/commit/b684bb5f4)
+* Bump commons-cli to 1.5.0 [3644a10e](https://github.com/jpos/jPOS/commit/3644a10ee)
+* Bump commons-lang3 to 3.12.0 [57e7fb8d](https://github.com/jpos/jPOS/commit/57e7fb8db)
 
 ## jPOS 2.1.8-SNAPSHOT
 
