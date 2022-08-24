@@ -29,6 +29,7 @@
 * Bump commons-cli to 1.5.0 [3644a10e](https://github.com/jpos/jPOS/commit/3644a10ee)
 * Bump commons-lang3 to 3.12.0 [57e7fb8d](https://github.com/jpos/jPOS/commit/57e7fb8db)
 * Bump Mockito to 4.7.0 [ffc2fbef](https://github.com/jpos/jPOS/commit/ffc2fbef9)
+* Remove org.easytesting:fest-assert dependency [17926711](https://github.com/jpos/jPOS/commit/179267117)
 
 ## jPOS 2.1.8-SNAPSHOT
 
