@@ -30,6 +30,7 @@
 * Bump commons-lang3 to 3.12.0 [57e7fb8d](https://github.com/jpos/jPOS/commit/57e7fb8db)
 * Bump Mockito to 4.7.0 [ffc2fbef](https://github.com/jpos/jPOS/commit/ffc2fbef9)
 * Remove org.easytesting:fest-assert dependency [17926711](https://github.com/jpos/jPOS/commit/179267117)
+* Upgrade SnakeYAML to 1.33 [e22edee5](https://github.com/jpos/jPOS/commit/e22edee57f0200c48438beabf454d4a99939fbb4)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -43,6 +44,7 @@
 * MUXPool.send may block if no connected MUXes [487](https://github.com/jpos/jPOS/issues/487)
 * Add IFB_LLLLLLCHAR [PR493](https://github.com/jpos/jPOS/pull/493)
 * Add IFB_LLLHEX [b684bb5f](https://github.com/jpos/jPOS/commit/b684bb5f4)
+* Upgrade SnakeYAML to 1.33  [cba2fc61](https://github.com/jpos/jPOS/commit/cba2fc618a3f664b12a90a64fffef3d58d456bde)
 
 ## jPOS 2.1.7 released 2022-01-22
 
