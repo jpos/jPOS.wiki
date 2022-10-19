@@ -32,6 +32,7 @@
 * Remove org.easytesting:fest-assert dependency [17926711](https://github.com/jpos/jPOS/commit/179267117)
 * Upgrade SnakeYAML to 1.33 [e22edee5](https://github.com/jpos/jPOS/commit/e22edee57f0200c48438beabf454d4a99939fbb4)
 * Add SLE Currency [d417dd35](https://github.com/jpos/jPOS/commit/d417dd359708cacf14fb350c2288fad1ca657fe3)
+* Add Application Cryptogram Spec [PR500](https://github.com/jpos/jPOS/pull/500)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -47,7 +48,7 @@
 * Add IFB_LLLHEX [b684bb5f](https://github.com/jpos/jPOS/commit/b684bb5f4)
 * Upgrade SnakeYAML to 1.33  [cba2fc61](https://github.com/jpos/jPOS/commit/cba2fc618a3f664b12a90a64fffef3d58d456bde)
 * Add SLE Currency [942720fd](https://github.com/jpos/jPOS/commit/942720fd6f6f3a720664cfdd072a01355c2972ad)
-
+* Add Application Cryptogram Spec [PR499](https://github.com/jpos/jPOS/pull/499)
 
 ## jPOS 2.1.7 released 2022-01-22
 
