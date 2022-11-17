@@ -34,6 +34,9 @@
 * Add SLE Currency [d417dd35](https://github.com/jpos/jPOS/commit/d417dd359708cacf14fb350c2288fad1ca657fe3)
 * Add Application Cryptogram Spec [PR500](https://github.com/jpos/jPOS/pull/500)
 * Properly recognize subsequent bytes in BER/TLV fields [26d08c12](https://github.com/jpos/jPOS/commit/26d08c12f04850a4e560616326f7e2a10742c8a5)
+* add QBean.getStateAsString default impl [12831cf6](https://github.com/jpos/jPOS/commit/12831cf6cd2c88d247990fbc7e03c2be5635f27a)
+* BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
+
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -51,6 +54,8 @@
 * Add SLE Currency [942720fd](https://github.com/jpos/jPOS/commit/942720fd6f6f3a720664cfdd072a01355c2972ad)
 * Add Application Cryptogram Spec [PR499](https://github.com/jpos/jPOS/pull/499)
 * Properly recognize subsequent bytes in BER/TLV fields [PR502](https://github.com/jpos/jPOS/pull/502)
+* add QBean.getStateAsString default impl [12831cf6](https://github.com/jpos/jPOS/commit/12831cf6cd2c88d247990fbc7e03c2be5635f27a)
+* BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
 
 ## jPOS 2.1.7 released 2022-01-22
 
