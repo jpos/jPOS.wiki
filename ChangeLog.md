@@ -4,7 +4,7 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 ----
 
-## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next)
+## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next) - Baseline is Java 19
 
 - removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
 - Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
@@ -37,6 +37,7 @@
 * add QBean.getStateAsString default impl [12831cf6](https://github.com/jpos/jPOS/commit/12831cf6cd2c88d247990fbc7e03c2be5635f27a)
 * BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
 * Upgrade Gradle to 7.6 [b08ddd88](https://github.com/jpos/jPOS/commit/b08ddd880)
+* Baseline is now Java 19 [7d38c2ac](https://github.com/jpos/jPOS/commit/7d38c2ac9)
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -57,6 +58,7 @@
 * add QBean.getStateAsString default impl [12831cf6](https://github.com/jpos/jPOS/commit/12831cf6cd2c88d247990fbc7e03c2be5635f27a)
 * BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
 * Upgrade Gradle to 7.6 [208188d6](https://github.com/jpos/jPOS/commit/208188d6e)
+* Upgrade SSH to 2.9.2 - Fixes CVE-2022-45047 [82349cee](https://github.com/jpos/jPOS/commit/82349cee0)
 
 ## jPOS 2.1.7 released 2022-01-22
 
