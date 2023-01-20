@@ -38,6 +38,7 @@
 * BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
 * Upgrade Gradle to 7.6 [b08ddd88](https://github.com/jpos/jPOS/commit/b08ddd880)
 * Baseline is now Java 19 [7d38c2ac](https://github.com/jpos/jPOS/commit/7d38c2ac9)
+* Upgrade JLine to 3.22.0
 
 ## jPOS 2.1.8-SNAPSHOT
 
@@ -59,6 +60,7 @@
 * BSH provide access to Q2 server [b044f71f](https://github.com/jpos/jPOS/commit/b044f71f76576a848fa9d3640f2a6ab8ddba190c)
 * Upgrade Gradle to 7.6 [208188d6](https://github.com/jpos/jPOS/commit/208188d6e)
 * Upgrade SSH to 2.9.2 - Fixes CVE-2022-45047 [82349cee](https://github.com/jpos/jPOS/commit/82349cee0)
+* Upgrade JLine to 3.22.0 [968af747](https://github.com/jpos/jPOS/commit/968af747f)
 
 ## jPOS 2.1.7 released 2022-01-22
 
