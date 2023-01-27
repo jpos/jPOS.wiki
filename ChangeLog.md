@@ -61,6 +61,7 @@
 * Upgrade Gradle to 7.6 [208188d6](https://github.com/jpos/jPOS/commit/208188d6e)
 * Upgrade SSH to 2.9.2 - Fixes CVE-2022-45047 [82349cee](https://github.com/jpos/jPOS/commit/82349cee0)
 * Upgrade JLine to 3.22.0 [968af747](https://github.com/jpos/jPOS/commit/968af747f)
+* Remove JavaAssist dependency [82eef68b](https://github.com/jpos/jPOS/commit/82eef68bc)
 
 ## jPOS 2.1.7 released 2022-01-22
 
