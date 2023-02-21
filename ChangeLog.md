@@ -41,7 +41,9 @@
 * Upgrade JLine to 3.22.0
 * DailyLogListener defaultDeleteRegex depends on compressedSuffix [PR511](https://github.com/jpos/jPOS/pull/511)
 
-## jPOS 2.1.8-SNAPSHOT
+## jPOS 2.1.9-SNAPSHOT
+
+## jPOS 2.1.8 released 2023-02-21 
 
 * Initialize ServiceConfig prior to calling readCongig [PR472](https://github.com/jpos/jPOS/pull/472)
 * TransactionManager: abort on misconfigured groups [PR474](https://github.com/jpos/jPOS/pull/474)
