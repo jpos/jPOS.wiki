@@ -42,6 +42,7 @@
 * DailyLogListener defaultDeleteRegex depends on compressedSuffix [PR511](https://github.com/jpos/jPOS/pull/511)
 
 ## jPOS 2.1.9-SNAPSHOT
+* Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
