@@ -39,6 +39,7 @@
 * Upgrade Gradle to 7.6 [b08ddd88](https://github.com/jpos/jPOS/commit/b08ddd880)
 * Baseline is now Java 19 [7d38c2ac](https://github.com/jpos/jPOS/commit/7d38c2ac9)
 * Upgrade JLine to 3.22.0
+* DailyLogListener defaultDeleteRegex depends on compressedSuffix [PR511](https://github.com/jpos/jPOS/pull/511)
 
 ## jPOS 2.1.8-SNAPSHOT
 
