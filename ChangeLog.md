@@ -40,9 +40,11 @@
 * Baseline is now Java 19 [7d38c2ac](https://github.com/jpos/jPOS/commit/7d38c2ac9)
 * Upgrade JLine to 3.22.0
 * DailyLogListener defaultDeleteRegex depends on compressedSuffix [PR511](https://github.com/jpos/jPOS/pull/511)
+* rc.CMF: add CONFIGURATION_ERROR, plus fixing typos and enum conflicts  (PR512)[https://github.com/jpos/jPOS/pull/512]
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
+* rc.CMF: add CONFIGURATION_ERROR, plus fixing typos and enum conflicts  (PR512)[https://github.com/jpos/jPOS/pull/512]
 
 ## jPOS 2.1.8 released 2023-02-21 
 
