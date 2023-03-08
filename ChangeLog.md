@@ -44,6 +44,7 @@
 * Fix/isomsg set isocomponent [PR513](https://github.com/jpos/jPOS/pull/513)
 * BREAKING CHANGE - Remove TM Continuations [87b687a8](https://github.com/jpos/jPOS/commit/87b687a85)
 * make CMF SYSTEM_ERROR_DB and SYSTEM_ERROR_TXN response inhibitors [f717ad12](https://github.com/jpos/jPOS/commit/f717ad12f)
+* Dump GC stats to SystemMonitor [5099c683](https://github.com/jpos/jPOS/commit/5099c6830)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
