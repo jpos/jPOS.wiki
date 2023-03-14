@@ -51,6 +51,7 @@
 * rc.CMF: add CONFIGURATION_ERROR, plus fixing typos and enum conflicts  (PR512)[https://github.com/jpos/jPOS/pull/512]
 * Fix/isomsg set isocomponent [PR513](https://github.com/jpos/jPOS/pull/513)
 * make CMF SYSTEM_ERROR_DB and SYSTEM_ERROR_TXN response inhibitors [PR514](https://github.com/jpos/jPOS/pull/514)
+* TxnMgr: Handle race condition where txn gets early resumed [a929f244](https://github.com/jpos/jPOS/commit/a929f2448)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
