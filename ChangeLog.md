@@ -46,7 +46,7 @@
 * make CMF SYSTEM_ERROR_DB and SYSTEM_ERROR_TXN response inhibitors [f717ad12](https://github.com/jpos/jPOS/commit/f717ad12f)
 * Dump GC stats to SystemMonitor [5099c683](https://github.com/jpos/jPOS/commit/5099c6830)
 * Metrics: Set start timestamp to metrics histograms. [4cbcf42c](https://github.com/jpos/jPOS/commit/4cbcf42cd0ca6ebd1b1362bba9c07dab19f50a35)
-* Upgrade JLine to 3.23.0 [6c9d6b7d](https://github.com/jpos/jPOS/commit/6c9d6b7dd)
+* Upgrade JLine to 3.23.0 [be165faf](https://github.com/jpos/jPOS/commit/be165faf5)
 
 
 ## jPOS 2.1.9-SNAPSHOT
