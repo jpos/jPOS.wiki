@@ -46,6 +46,8 @@
 * make CMF SYSTEM_ERROR_DB and SYSTEM_ERROR_TXN response inhibitors [f717ad12](https://github.com/jpos/jPOS/commit/f717ad12f)
 * Dump GC stats to SystemMonitor [5099c683](https://github.com/jpos/jPOS/commit/5099c6830)
 * Metrics: Set start timestamp to metrics histograms. [4cbcf42c](https://github.com/jpos/jPOS/commit/4cbcf42cd0ca6ebd1b1362bba9c07dab19f50a35)
+* Upgrade JLine to 3.23.0 [6c9d6b7d](https://github.com/jpos/jPOS/commit/6c9d6b7dd)
+
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -54,6 +56,7 @@
 * make CMF SYSTEM_ERROR_DB and SYSTEM_ERROR_TXN response inhibitors [PR514](https://github.com/jpos/jPOS/pull/514)
 * TxnMgr: Handle race condition where txn gets early resumed [a929f244](https://github.com/jpos/jPOS/commit/a929f2448)
 * Metrics: Set start timestamp to metrics histograms. [PR516](https://github.com/jpos/jPOS/pull/516)
+* Upgrade JLine to 3.23.0 [6c9d6b7d](https://github.com/jpos/jPOS/commit/6c9d6b7dd)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
