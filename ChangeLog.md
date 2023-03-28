@@ -47,7 +47,7 @@
 * Dump GC stats to SystemMonitor [5099c683](https://github.com/jpos/jPOS/commit/5099c6830)
 * Metrics: Set start timestamp to metrics histograms. [4cbcf42c](https://github.com/jpos/jPOS/commit/4cbcf42cd0ca6ebd1b1362bba9c07dab19f50a35)
 * Upgrade JLine to 3.23.0 [be165faf](https://github.com/jpos/jPOS/commit/be165faf5)
-
+* Better ThreadDump in SystemMonitor (dump-stacktrace) [230df126](https://github.com/jpos/jPOS/commit/230df1262)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
