@@ -49,6 +49,7 @@
 * Upgrade JLine to 3.23.0 [be165faf](https://github.com/jpos/jPOS/commit/be165faf5)
 * Better ThreadDump in SystemMonitor (dump-stacktrace) [230df126](https://github.com/jpos/jPOS/commit/230df1262)
 * Negate expressions in Environment [PR519](https://github.com/jpos/jPOS/pull/519)
+* Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -59,6 +60,7 @@
 * Metrics: Set start timestamp to metrics histograms. [PR516](https://github.com/jpos/jPOS/pull/516)
 * Upgrade JLine to 3.23.0 [6c9d6b7d](https://github.com/jpos/jPOS/commit/6c9d6b7dd)
 * Negate expressions in Environment [PR518](https://github.com/jpos/jPOS/pull/518)
+* Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
 
 ## jPOS 2.1.8 released 2023-02-21 
 
