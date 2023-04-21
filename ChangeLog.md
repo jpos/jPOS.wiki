@@ -61,6 +61,7 @@
 * Upgrade JLine to 3.23.0 [6c9d6b7d](https://github.com/jpos/jPOS/commit/6c9d6b7dd)
 * Negate expressions in Environment [PR518](https://github.com/jpos/jPOS/pull/518)
 * Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
+* MUXPool strategy handler [PR524 forward port](https://github.com/jpos/jPOS/pull/524)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
@@ -84,6 +85,7 @@
 * Upgrade SSH to 2.9.2 - Fixes CVE-2022-45047 [82349cee](https://github.com/jpos/jPOS/commit/82349cee0)
 * Upgrade JLine to 3.22.0 [968af747](https://github.com/jpos/jPOS/commit/968af747f)
 * Remove JavaAssist dependency [82eef68b](https://github.com/jpos/jPOS/commit/82eef68bc)
+* MUXPool strategy handler [PR524](https://github.com/jpos/jPOS/pull/524)
 
 ## jPOS 2.1.7 released 2022-01-22
 
