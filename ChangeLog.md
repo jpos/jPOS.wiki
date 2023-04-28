@@ -50,6 +50,8 @@
 * Better ThreadDump in SystemMonitor (dump-stacktrace) [230df126](https://github.com/jpos/jPOS/commit/230df1262)
 * Negate expressions in Environment [PR519](https://github.com/jpos/jPOS/pull/519)
 * Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
+* BASE1Header.formatHeader now shows reject data [54c5fd03](https://github.com/jpos/jPOS/commit/54c5fd033)
+
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -62,6 +64,7 @@
 * Negate expressions in Environment [PR518](https://github.com/jpos/jPOS/pull/518)
 * Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
 * MUXPool strategy handler [PR524 forward port](https://github.com/jpos/jPOS/pull/524)
+* BASE1Header.formatHeader now shows reject data [a3e64f30](https://github.com/jpos/jPOS/commit/a3e64f30f06712d33152499a252daa2ba44d116e)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
