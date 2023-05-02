@@ -52,6 +52,7 @@
 * Basic support for string array auto-configuration (PR520)[https://github.com/jpos/jPOS/pull/520]
 * BASE1Header.formatHeader now shows reject data [54c5fd03](https://github.com/jpos/jPOS/commit/54c5fd033)
 * Add Context clone(Object...), hasKeys(Object...) ad keysNotPresent(Object...) [6dc55224](https://github.com/jpos/jPOS/commit/6dc552245)
+* Add Context.merge(Context) [8591300c](https://github.com/jpos/jPOS/commit/8591300c9)
 
 
 ## jPOS 2.1.9-SNAPSHOT
