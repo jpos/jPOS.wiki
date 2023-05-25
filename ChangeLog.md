@@ -54,7 +54,7 @@
 * Add Context clone(Object...), hasKeys(Object...) ad keysNotPresent(Object...) [6dc55224](https://github.com/jpos/jPOS/commit/6dc552245)
 * Add Context.merge(Context) [8591300c](https://github.com/jpos/jPOS/commit/8591300c9)
 * KeySerialNumber overhaul [7a9468a7](https://github.com/jpos/jPOS/commit/7a9468a7fb065ffe7e1d626f4364f052f412e584)
-
+* Better logging for EuroSubFieldPackager unpack [PR540](https://github.com/jpos/jPOS/pull/540)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -69,6 +69,7 @@
 * MUXPool strategy handler [PR524 forward port](https://github.com/jpos/jPOS/pull/524)
 * BASE1Header.formatHeader now shows reject data [a3e64f30](https://github.com/jpos/jPOS/commit/a3e64f30f06712d33152499a252daa2ba44d116e)
 * Add LogEvent.getCreatedAt() [PR538](https://github.com/jpos/jPOS/pull/538)
+* Better logging for EuroSubFieldPackager unpack [PR540](https://github.com/jpos/jPOS/pull/540)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
