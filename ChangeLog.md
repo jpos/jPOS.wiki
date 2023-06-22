@@ -74,6 +74,7 @@
 * Add LogEvent.getCreatedAt() [PR538](https://github.com/jpos/jPOS/pull/538)
 * Better logging for EuroSubFieldPackager unpack [PR540](https://github.com/jpos/jPOS/pull/540)
 * Better handling of multi-level nested isomsgs in non-bitmapped tagged sequences [PR542](https://github.com/jpos/jPOS/pull/542)
+* Upgrade SnakeYaml to 2.0 - CVE-2022-1471 [748aa3ba](https://github.com/jpos/jPOS/commit/748aa3ba7)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
