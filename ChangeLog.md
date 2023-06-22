@@ -56,6 +56,8 @@
 * KeySerialNumber overhaul [7a9468a7](https://github.com/jpos/jPOS/commit/7a9468a7fb065ffe7e1d626f4364f052f412e584)
 * Better logging for EuroSubFieldPackager unpack [PR540](https://github.com/jpos/jPOS/pull/540)
 * Better handling of multi-level nested isomsgs in non-bitmapped tagged sequences [PR542](https://github.com/jpos/jPOS/pull/542)
+* [8be658f7](https://github.com/jpos/jPOS/commit/8be658f78)
+* Upgrade SnakeYaml to 2.0 - CVE-2022-1471 [8be658f7](https://github.com/jpos/jPOS/commit/8be658f78)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
