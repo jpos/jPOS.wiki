@@ -58,6 +58,7 @@
 * Better handling of multi-level nested isomsgs in non-bitmapped tagged sequences [PR542](https://github.com/jpos/jPOS/pull/542)
 * [8be658f7](https://github.com/jpos/jPOS/commit/8be658f78)
 * Upgrade SnakeYaml to 2.0 - CVE-2022-1471 [8be658f7](https://github.com/jpos/jPOS/commit/8be658f78)
+* CMF add add result codes 1820, 1821, 1822, 1823 Add [d82313ac](https://github.com/jpos/jPOS/commit/d82313ac9608456d56deb20db2f8efd418afcfa6)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -75,6 +76,7 @@
 * Better logging for EuroSubFieldPackager unpack [PR540](https://github.com/jpos/jPOS/pull/540)
 * Better handling of multi-level nested isomsgs in non-bitmapped tagged sequences [PR542](https://github.com/jpos/jPOS/pull/542)
 * Upgrade SnakeYaml to 2.0 - CVE-2022-1471 [748aa3ba](https://github.com/jpos/jPOS/commit/748aa3ba7)
+* CMF add add result codes 1820, 1821, 1822, 1823 Add [081263c6](https://github.com/jpos/jPOS/commit/081263c6f)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
