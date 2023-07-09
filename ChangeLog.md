@@ -62,6 +62,7 @@
 * ASCIIChannel Only reply keep-alive if expecting it [9e9c1107](https://github.com/jpos/jPOS/commit/9e9c11076c66632a07ed9c04bbf27d1a792b0d42)
 * Remove OSGi support - Upgrade Gradle to 8.2 [dba1e0cc](https://github.com/jpos/jPOS/commit/dba1e0cc3)
 * Remove QNode module [b55b6c21](https://github.com/jpos/jPOS/commit/b55b6c216)
+* Upgrade BC to 2.73.2 [e30c9449](https://github.com/jpos/jPOS/commit/e30c94496)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
