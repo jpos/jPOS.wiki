@@ -82,6 +82,7 @@
 * Upgrade SnakeYaml to 2.0 - CVE-2022-1471 [748aa3ba](https://github.com/jpos/jPOS/commit/748aa3ba7)
 * CMF add add result codes 1820, 1821, 1822, 1823 Add [081263c6](https://github.com/jpos/jPOS/commit/081263c6f)
 * ASCIIChannel Only reply keep-alive if expecting it [9e9c1107](https://github.com/jpos/jPOS/commit/9e9c11076)
+* QueryHost: timeout override through ctx entry [PR550](https://github.com/jpos/jPOS/pull/550)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
