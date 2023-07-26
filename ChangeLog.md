@@ -64,6 +64,8 @@
 * Remove QNode module [b55b6c21](https://github.com/jpos/jPOS/commit/b55b6c216)
 * Upgrade BC to 2.73.2 [e30c9449](https://github.com/jpos/jPOS/commit/e30c94496)
 * Add IFEPE_LLBINARY [PR556](https://github.com/jpos/jPOS/pull/556)
+* ISOMsg: add helper methods to identify the message class (PR557) [c396c405](https://github.com/jpos/jPOS/commit/c396c4052373f8d44adb5d4f9faf8a6b0fdfa13f)
+
 
 
 ## jPOS 2.1.9-SNAPSHOT
@@ -86,6 +88,7 @@
 * ASCIIChannel Only reply keep-alive if expecting it [9e9c1107](https://github.com/jpos/jPOS/commit/9e9c11076)
 * QueryHost: timeout override through ctx entry [PR550](https://github.com/jpos/jPOS/pull/550)
 * Add IFEPE_LLBINARY [PR554](https://github.com/jpos/jPOS/pull/554)
+* ISOMsg: add helper methods to identify the message class [PR557](https://github.com/jpos/jPOS/pull/557)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
