@@ -62,11 +62,9 @@
 * ASCIIChannel Only reply keep-alive if expecting it [9e9c1107](https://github.com/jpos/jPOS/commit/9e9c11076c66632a07ed9c04bbf27d1a792b0d42)
 * Remove OSGi support - Upgrade Gradle to 8.2 [dba1e0cc](https://github.com/jpos/jPOS/commit/dba1e0cc3)
 * Remove QNode module [b55b6c21](https://github.com/jpos/jPOS/commit/b55b6c216)
-* Upgrade BC to 2.73.2 [e30c9449](https://github.com/jpos/jPOS/commit/e30c94496)
+* Upgrade BC to 2.73.2 - CVE-2023-33201 [e30c9449](https://github.com/jpos/jPOS/commit/e30c94496)
 * Add IFEPE_LLBINARY [PR556](https://github.com/jpos/jPOS/pull/556)
 * ISOMsg: add helper methods to identify the message class (PR557) [c396c405](https://github.com/jpos/jPOS/commit/c396c4052373f8d44adb5d4f9faf8a6b0fdfa13f)
-
-
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -89,6 +87,7 @@
 * QueryHost: timeout override through ctx entry [PR550](https://github.com/jpos/jPOS/pull/550)
 * Add IFEPE_LLBINARY [PR554](https://github.com/jpos/jPOS/pull/554)
 * ISOMsg: add helper methods to identify the message class [PR557](https://github.com/jpos/jPOS/pull/557)
+* Upgrade BC to 2.73.2 - CVE-2023-33201 [65999725](https://github.com/jpos/jPOS/commit/659997256)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
