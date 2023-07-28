@@ -66,6 +66,7 @@
 * Add IFEPE_LLBINARY [PR556](https://github.com/jpos/jPOS/pull/556)
 * ISOMsg: add helper methods to identify the message class (PR557) [c396c405](https://github.com/jpos/jPOS/commit/c396c4052373f8d44adb5d4f9faf8a6b0fdfa13f)
 * Q2 Enable environment property replacement anywhere [PR554](https://github.com/jpos/jPOS/pull/554)
+* SMAdapter: add new operation to encrypt clear PIN under PEK. [PR558](https://github.com/jpos/jPOS/pull/558)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -89,6 +90,7 @@
 * Add IFEPE_LLBINARY [PR554](https://github.com/jpos/jPOS/pull/554)
 * ISOMsg: add helper methods to identify the message class [PR557](https://github.com/jpos/jPOS/pull/557)
 * Upgrade BC to 2.73.2 - CVE-2023-33201 [65999725](https://github.com/jpos/jPOS/commit/659997256)
+* SMAdapter: add new operation to encrypt clear PIN under PEK. [PR558](https://github.com/jpos/jPOS/pull/558)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
