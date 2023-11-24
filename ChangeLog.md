@@ -67,6 +67,7 @@
 * ISOMsg: add helper methods to identify the message class (PR557) [c396c405](https://github.com/jpos/jPOS/commit/c396c4052373f8d44adb5d4f9faf8a6b0fdfa13f)
 * Q2 Enable environment property replacement anywhere [PR554](https://github.com/jpos/jPOS/pull/554)
 * SMAdapter: add new operation to encrypt clear PIN under PEK. [PR558](https://github.com/jpos/jPOS/pull/558)
+* Fixed BERTLVAsciiHexPackager getUninterpretLength always returns 0 with AsciiHex interpreter [PR570](https://github.com/jpos/jPOS/pull/570)
 
 ## jPOS 2.1.9-SNAPSHOT
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
@@ -93,6 +94,7 @@
 * SMAdapter: add new operation to encrypt clear PIN under PEK. [PR558](https://github.com/jpos/jPOS/pull/558)
 * QBeanSupport: Allow setting of a higher corePoolSize while creating new ScheduledThreadPoolExecutor [PR559](https://github.com/jpos/jPOS/pull/559)
 * Fixed leak in TransactionManager.names optimization (not required in jPOS 3) [86950d6e](https://github.com/jpos/jPOS/commit/86950d6e2c238efe454abb251b54fca1854e33cd)
+* Fixed BERTLVAsciiHexPackager getUninterpretLength always returns 0 with AsciiHex interpreter [PR570](https://github.com/jpos/jPOS/pull/570)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
