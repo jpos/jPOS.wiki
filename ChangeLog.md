@@ -70,6 +70,7 @@
 * Fixed BERTLVAsciiHexPackager getUninterpretLength always returns 0 with AsciiHex interpreter [PR570](https://github.com/jpos/jPOS/pull/570)
 * TSpace: simplifying usage of monotonic nanoTime() [5aaa2490](https://github.com/jpos/jPOS/commit/5aaa24908)
 * Protect against NTP sending clock backward [b202cc1b](https://github.com/jpos/jPOS/commit/b202cc1b8)
+* ISODate.parseISODate protect against Y2.1K [d57a5436](https://github.com/jpos/jPOS/commit/d57a5436e)
 
 
 ## jPOS 2.1.9-SNAPSHOT
@@ -100,6 +101,7 @@
 * Fixed BERTLVAsciiHexPackager getUninterpretLength always returns 0 with AsciiHex interpreter [PR570](https://github.com/jpos/jPOS/pull/570)
 * TSpace: simplifying usage of monotonic nanoTime() [PR571(https://github.com/jpos/jPOS/pull/571)]
 * Protect against NTP sending clock backward [b202cc1b](https://github.com/jpos/jPOS/commit/b202cc1b8)
+* ISODate.parseISODate protect against Y2.1K [d57a5436](https://github.com/jpos/jPOS/commit/d57a5436e)
 
 ## jPOS 2.1.8 released 2023-02-21 
 
