@@ -73,7 +73,10 @@
 * ISODate.parseISODate protect against Y2.1K [d57a5436](https://github.com/jpos/jPOS/commit/d57a5436e)
 
 
-## jPOS 2.1.9-SNAPSHOT
+## jPOS 2.1.10-SNAPSHOT
+
+
+## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
 * rc.CMF: add CONFIGURATION_ERROR, plus fixing typos and enum conflicts  (PR512)[https://github.com/jpos/jPOS/pull/512]
 * Fix/isomsg set isocomponent [PR513](https://github.com/jpos/jPOS/pull/513)
