@@ -71,9 +71,12 @@
 * TSpace: simplifying usage of monotonic nanoTime() [5aaa2490](https://github.com/jpos/jPOS/commit/5aaa24908)
 * Protect against NTP sending clock backward [b202cc1b](https://github.com/jpos/jPOS/commit/b202cc1b8)
 * ISODate.parseISODate protect against Y2.1K [d57a5436](https://github.com/jpos/jPOS/commit/d57a5436e)
+* Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
 
 
 ## jPOS 2.1.10-SNAPSHOT
+
+* Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
 
 
 ## jPOS 2.1.9 release 2023-12-22 
