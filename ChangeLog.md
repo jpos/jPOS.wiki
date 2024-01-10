@@ -72,7 +72,7 @@
 * Protect against NTP sending clock backward [b202cc1b](https://github.com/jpos/jPOS/commit/b202cc1b8)
 * ISODate.parseISODate protect against Y2.1K [d57a5436](https://github.com/jpos/jPOS/commit/d57a5436e)
 * Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
-
+* ISOUtil.protect: better handling of track1 data [f66f287b](https://github.com/jpos/jPOS/commit/f66f287bd)
 
 ## jPOS 2.1.10-SNAPSHOT
 
