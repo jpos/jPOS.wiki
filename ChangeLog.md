@@ -74,11 +74,13 @@
 * Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
 * ISOUtil.protect: better handling of track1 data [f66f287b](https://github.com/jpos/jPOS/commit/f66f287bd)
 * Enable handling of complex field for IsoTagStringFieldPackager [PR581](https://github.com/jpos/jPOS/pull/581)
+* Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
 
 ## jPOS 2.1.10-SNAPSHOT
 
 * Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
 * Enable handling of complex field for IsoTagStringFieldPackager [PR581](https://github.com/jpos/jPOS/pull/581)
+* Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
 
 
 ## jPOS 2.1.9 release 2023-12-22 
