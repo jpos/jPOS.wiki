@@ -75,6 +75,7 @@
 * ISOUtil.protect: better handling of track1 data [f66f287b](https://github.com/jpos/jPOS/commit/f66f287bd)
 * Enable handling of complex field for IsoTagStringFieldPackager [PR581](https://github.com/jpos/jPOS/pull/581)
 * Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
+* Upgrade Gradle to 8.6, use Version Catalogs
 
 ## jPOS 2.1.10-SNAPSHOT
 
