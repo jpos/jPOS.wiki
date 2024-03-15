@@ -76,6 +76,7 @@
 * Enable handling of complex field for IsoTagStringFieldPackager [PR581](https://github.com/jpos/jPOS/pull/581)
 * Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
 * Upgrade Gradle to 8.6, use Version Catalogs
+* Environment uses commaEncode to represent arrays [c03744f8](https://github.com/jpos/jPOS/commit/c03744f85)
 
 ## jPOS 2.1.10-SNAPSHOT
 
