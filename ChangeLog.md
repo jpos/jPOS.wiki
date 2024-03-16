@@ -77,6 +77,8 @@
 * Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
 * Upgrade Gradle to 8.6, use Version Catalogs
 * Environment uses commaEncode to represent arrays [c03744f8](https://github.com/jpos/jPOS/commit/c03744f85)
+* Q2 arguments via q2.args environment [6f2658dc](https://github.com/jpos/jPOS/commit/6f2658dc2)
+
 
 ## jPOS 2.1.10-SNAPSHOT
 
