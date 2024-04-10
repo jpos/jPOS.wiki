@@ -80,7 +80,7 @@
 * Q2 arguments via q2.args environment [6f2658dc](https://github.com/jpos/jPOS/commit/6f2658dc2)
 * ISOMsg.merge honors header [fbebfee7](https://github.com/jpos/jPOS/commit/fbebfee7e6d804609a698cd7a4fcfd20a36713c8)
 * Track1 and Track2 now generate track data [fb21890e](https://github.com/jpos/jPOS/commit/fb21890e0ca2fc146eb4c3d59e5123f8600eb3a1)
-
+* Add ISOUtil.toASCII and toLatin methods [81e10478](https://github.com/jpos/jPOS/commit/81e10478d)
 
 ## jPOS 2.1.10-SNAPSHOT
 
