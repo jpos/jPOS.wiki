@@ -89,6 +89,7 @@
 * Q2 added --shutdown-delay=xx and --no-shutdown-hook switches [PR582](https://github.com/jpos/jPOS/pull/582)
 * ISOMsg.merge honors header [fbebfee7](https://github.com/jpos/jPOS/commit/fbebfee7e6d804609a698cd7a4fcfd20a36713c8)
 * Track1 and Track2 now generate track data [fb21890e](https://github.com/jpos/jPOS/commit/fb21890e0ca2fc146eb4c3d59e5123f8600eb3a1)
+* FSDProtectedLogListener now supports a parameter to optionally print ellipsis for truncated fields [PR584](https://github.com/jpos/jPOS/pull/584)
 
 
 ## jPOS 2.1.9 release 2023-12-22 
