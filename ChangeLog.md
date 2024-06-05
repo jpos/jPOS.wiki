@@ -82,6 +82,7 @@
 * Track1 and Track2 now generate track data [fb21890e](https://github.com/jpos/jPOS/commit/fb21890e0ca2fc146eb4c3d59e5123f8600eb3a1)
 * Add ISOUtil.toASCII and toLatin methods [81e10478](https://github.com/jpos/jPOS/commit/81e10478d)
 * Add ISODate.formatDuration helper [44070167](https://github.com/jpos/jPOS/commit/440701673)
+* KeyUsage is now serializable [PR597](https://github.com/jpos/jPOS/pull/597)
 
 ## jPOS 2.1.10-SNAPSHOT
 
@@ -91,7 +92,7 @@
 * ISOMsg.merge honors header [fbebfee7](https://github.com/jpos/jPOS/commit/fbebfee7e6d804609a698cd7a4fcfd20a36713c8)
 * Track1 and Track2 now generate track data [fb21890e](https://github.com/jpos/jPOS/commit/fb21890e0ca2fc146eb4c3d59e5123f8600eb3a1)
 * FSDProtectedLogListener now supports a parameter to optionally print ellipsis for truncated fields [PR584](https://github.com/jpos/jPOS/pull/584)
-
+* KeyUsage is now serializable [PR597](https://github.com/jpos/jPOS/pull/597)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
