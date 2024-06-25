@@ -2,9 +2,10 @@
 
 - [jPOS Open Issues](https://jpos.org/issues) 
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
+
 ----
 
-## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next) - Baseline is Java 21
+## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next) - Baseline is Java 22
 
 - removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
 - Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
@@ -84,6 +85,7 @@
 * Add ISODate.formatDuration helper [44070167](https://github.com/jpos/jPOS/commit/440701673)
 * KeyUsage is now serializable [PR597](https://github.com/jpos/jPOS/pull/597)
 * Add the chance to autoconfigure enum fields [PR600](https://github.com/jpos/jPOS/pull/600)
+* Bugfix in TSpace gc(1) not honoring GCLONG [4defbc69](https://github.com/jpos/jPOS/commit/4defbc694)
 
 ## jPOS 2.1.10-SNAPSHOT
 
@@ -95,6 +97,7 @@
 * FSDProtectedLogListener now supports a parameter to optionally print ellipsis for truncated fields [PR584](https://github.com/jpos/jPOS/pull/584)
 * KeyUsage is now serializable [PR597](https://github.com/jpos/jPOS/pull/597)
 * Add the chance to autoconfigure enum fields [PR600](https://github.com/jpos/jPOS/pull/600)
+* Bugfix in TSpace gc(1) not honoring GCLONG [4defbc69](https://github.com/jpos/jPOS/commit/4defbc694)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
