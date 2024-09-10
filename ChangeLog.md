@@ -7,6 +7,7 @@
 
 ## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next) - Baseline is Java 22
 
+- Graduate ProtectDebugInfo to jPOS [b7359da6](https://github.com/jpos/jPOS/commit/b7359da6f)
 - Graduate TxnId to jPOS [86c3cce9](https://github.com/jpos/jPOS/commit/86c3cce9e)
 - removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
 - Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
