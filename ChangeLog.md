@@ -7,8 +7,6 @@
 
 ## jPOS 3.0.0-SNAPSHOT (aka jPOS-Next) - Baseline is Java 22
 
-- Graduate ProtectDebugInfo to jPOS [b7359da6](https://github.com/jpos/jPOS/commit/b7359da6f)
-- Graduate TxnId to jPOS [86c3cce9](https://github.com/jpos/jPOS/commit/86c3cce9e)
 - removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
 - Honor JEP 411 - SecurityManager is now deprecated for removal [5c33c1a1](https://github.com/jpos/jPOS/commit/5c33c1a1f)
 * Add ZoneId to RotateLogListener's rotate event [PR478](https://github.com/jpos/jPOS/pull/478)
@@ -88,6 +86,9 @@
 * KeyUsage is now serializable [PR597](https://github.com/jpos/jPOS/pull/597)
 * Add the chance to autoconfigure enum fields [PR600](https://github.com/jpos/jPOS/pull/600)
 * Bugfix in TSpace gc(1) not honoring GCLONG [4defbc69](https://github.com/jpos/jPOS/commit/4defbc694)
+* Graduate TxnId to jPOS [86c3cce9](https://github.com/jpos/jPOS/commit/86c3cce9e)
+* Graduate ProtectDebugInfo to jPOS [b7359da6](https://github.com/jpos/jPOS/commit/b7359da6f)
+* Define padding method for each CryptogramDataBuilder [PR613](https://github.com/jpos/jPOS/pull/613)
 
 ## jPOS 2.1.10-SNAPSHOT
 
@@ -101,6 +102,7 @@
 * Add the chance to autoconfigure enum fields [PR600](https://github.com/jpos/jPOS/pull/600)
 * Bugfix in TSpace gc(1) not honoring GCLONG [4defbc69](https://github.com/jpos/jPOS/commit/4defbc694)
 * fixed ISOServer usable channels [issue 602](https://github.com/jpos/jPOS/issues/602) 
+* Define padding method for each CryptogramDataBuilder [PR612](https://github.com/jpos/jPOS/pull/612)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
