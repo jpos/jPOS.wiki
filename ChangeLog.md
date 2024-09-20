@@ -89,6 +89,7 @@
 * Graduate TxnId to jPOS [86c3cce9](https://github.com/jpos/jPOS/commit/86c3cce9e)
 * Graduate ProtectDebugInfo to jPOS [b7359da6](https://github.com/jpos/jPOS/commit/b7359da6f)
 * Define padding method for each CryptogramDataBuilder [PR613](https://github.com/jpos/jPOS/pull/613)
+* Add SSH remote resize (WINCH) [53929360](https://github.com/jpos/jPOS/commit/53929360a)
 
 ## jPOS 2.1.10-SNAPSHOT
 
