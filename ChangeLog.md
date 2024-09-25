@@ -104,6 +104,7 @@
 * Bugfix in TSpace gc(1) not honoring GCLONG [4defbc69](https://github.com/jpos/jPOS/commit/4defbc694)
 * fixed ISOServer usable channels [issue 602](https://github.com/jpos/jPOS/issues/602) 
 * Define padding method for each CryptogramDataBuilder [PR612](https://github.com/jpos/jPOS/pull/612)
+* Add NoCardValidator [PR619](https://github.com/jpos/jPOS/pull/619)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
