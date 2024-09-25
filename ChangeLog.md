@@ -90,6 +90,7 @@
 * Graduate ProtectDebugInfo to jPOS [b7359da6](https://github.com/jpos/jPOS/commit/b7359da6f)
 * Define padding method for each CryptogramDataBuilder [PR613](https://github.com/jpos/jPOS/pull/613)
 * Add SSH remote resize (WINCH) [53929360](https://github.com/jpos/jPOS/commit/53929360a)
+* Add NoCardValidator [PR620](https://github.com/jpos/jPOS/pull/620)
 
 ## jPOS 2.1.10-SNAPSHOT
 
