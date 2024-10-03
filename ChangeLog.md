@@ -91,6 +91,7 @@
 * Define padding method for each CryptogramDataBuilder [PR613](https://github.com/jpos/jPOS/pull/613)
 * Add SSH remote resize (WINCH) [53929360](https://github.com/jpos/jPOS/commit/53929360a)
 * Add NoCardValidator [PR620](https://github.com/jpos/jPOS/pull/620)
+* Add QBean eager-start support [8b09f4f3](https://github.com/jpos/jPOS/commit/8b09f4f39)
 
 ## jPOS 2.1.10-SNAPSHOT
 
@@ -106,6 +107,7 @@
 * fixed ISOServer usable channels [issue 602](https://github.com/jpos/jPOS/issues/602) 
 * Define padding method for each CryptogramDataBuilder [PR612](https://github.com/jpos/jPOS/pull/612)
 * Add NoCardValidator [PR619](https://github.com/jpos/jPOS/pull/619)
+* Add QBean eager-start support [03b3bc15](https://github.com/jpos/jPOS/commit/03b3bc157260091f082a85ed33125a2807b3ee36)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
