@@ -108,6 +108,7 @@
 * Define padding method for each CryptogramDataBuilder [PR612](https://github.com/jpos/jPOS/pull/612)
 * Add NoCardValidator [PR619](https://github.com/jpos/jPOS/pull/619)
 * Add QBean eager-start support [03b3bc15](https://github.com/jpos/jPOS/commit/03b3bc157260091f082a85ed33125a2807b3ee36)
+* New ISOUtil.padISO9797Method2 method [PR622](https://github.com/jpos/jPOS/pull/622)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
