@@ -7,6 +7,8 @@
 
 ## jPOS 3.0.1-SNAPSHOT
 
+- ProtectDebugInfo should implement Configurable [5eb548c0](https://github.com/jpos/jPOS/commit/5eb548c0a497feb1f866566ebc8a03303312f96e)
+
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
 - removed compat_1_5_2 module - will remain part of jPOS-2 branch [35c79e73](https://github.com/jpos/jPOS/commit/35c79e7)
