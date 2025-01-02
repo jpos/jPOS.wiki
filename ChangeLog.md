@@ -9,7 +9,7 @@
 
 - ProtectDebugInfo should implement Configurable [5eb548c0](https://github.com/jpos/jPOS/commit/5eb548c0a497feb1f866566ebc8a03303312f96e)
 - Add SnapshotLogListener [100644](https://github.com/jpos/jPOS/commit/100644)
-
+- Add 'virtual-thread' property to ISOServer(default false), ChannelAdaptor(default false)  and TransactionManager (default true) [53b10f20](https://github.com/jpos/jPOS/commit/53b10f206)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
