@@ -11,7 +11,7 @@
 - Add SnapshotLogListener [100644](https://github.com/jpos/jPOS/commit/100644)
 - Add 'virtual-thread' property to ISOServer(default false), ChannelAdaptor(default false)  and TransactionManager (default true) [53b10f20](https://github.com/jpos/jPOS/commit/53b10f206)
 - Add /jpos/q2/status endpoint when metrics are enabled [a721d79b](https://github.com/jpos/jPOS/commit/a721d79b9)
-
+- New Q2 constructor can receive a main classloader. [6bd16741](https://github.com/jpos/jPOS/commit/6bd16741e73aed54cd98aa9b5027446246b78709)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
@@ -119,6 +119,7 @@
 * New ISOUtil.padISO9797Method2 method [PR622](https://github.com/jpos/jPOS/pull/622)
 * Display exceptions in Context.dump [PR624](https://github.com/jpos/jPOS/pull/624)
 * Mute BaseSMAdapter's log entries by default. [PR630](https://github.com/jpos/jPOS/pull/630)
+* New Q2 constructor can receive a main classloader. [7e16fe4e](https://github.com/jpos/jPOS/commit/7e16fe4e0228ea520213836421ee158206144464)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
