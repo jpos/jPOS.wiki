@@ -13,6 +13,7 @@
 - Add /jpos/q2/status endpoint when metrics are enabled [a721d79b](https://github.com/jpos/jPOS/commit/a721d79b9)
 - New Q2 constructor can receive a main classloader. [6bd16741](https://github.com/jpos/jPOS/commit/6bd16741e73aed54cd98aa9b5027446246b78709)
 - Add Q2.node() method [58897aca](https://github.com/jpos/jPOS/commit/58897aca761d49779896cadf7bbbd4556bba56ec)
+- Add property to debug iso errors [PR636](https://github.com/jpos/jPOS/pull/636)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
