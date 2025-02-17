@@ -14,6 +14,8 @@
 - New Q2 constructor can receive a main classloader. [6bd16741](https://github.com/jpos/jPOS/commit/6bd16741e73aed54cd98aa9b5027446246b78709)
 - Add Q2.node() method [58897aca](https://github.com/jpos/jPOS/commit/58897aca761d49779896cadf7bbbd4556bba56ec)
 - Add property to debug iso errors [PR636](https://github.com/jpos/jPOS/pull/636)
+- DirPoll now support virtual threads [1cf1c60a](https://github.com/jpos/jPOS/commit/1cf1c60ad43a6a7f7168cd69464ab57a10a831ca)
+- ChannelAdaptor - add soft-stop support [f6ff4273](https://github.com/jpos/jPOS/commit/f6ff42731)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
