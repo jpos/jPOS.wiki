@@ -16,6 +16,7 @@
 - Add property to debug iso errors [PR636](https://github.com/jpos/jPOS/pull/636)
 - DirPoll now support virtual threads [1cf1c60a](https://github.com/jpos/jPOS/commit/1cf1c60ad43a6a7f7168cd69464ab57a10a831ca)
 - ChannelAdaptor - add soft-stop support [f6ff4273](https://github.com/jpos/jPOS/commit/f6ff42731)
+- New Zimbabwe Gold currency ZWG [4ba7639f](https://github.com/jpos/jPOS/commit/4ba7639fed6ff49d9cd77af261133187a18ba58e)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
@@ -125,6 +126,7 @@
 * Mute BaseSMAdapter's log entries by default. [PR630](https://github.com/jpos/jPOS/pull/630)
 * New Q2 constructor can receive a main classloader. [7e16fe4e](https://github.com/jpos/jPOS/commit/7e16fe4e0228ea520213836421ee158206144464)
 * Graduate TxnId to jPOS [def04c89](https://github.com/jpos/jPOS/commit/def04c89a)
+* New Zimbabwe Gold currency ZWG [4ba7639f](https://github.com/jpos/jPOS/commit/4ba7639fed6ff49d9cd77af261133187a18ba58e)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
