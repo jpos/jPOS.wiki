@@ -127,6 +127,7 @@
 * New Q2 constructor can receive a main classloader. [7e16fe4e](https://github.com/jpos/jPOS/commit/7e16fe4e0228ea520213836421ee158206144464)
 * Graduate TxnId to jPOS [def04c89](https://github.com/jpos/jPOS/commit/def04c89a)
 * New Zimbabwe Gold currency ZWG [4ba7639f](https://github.com/jpos/jPOS/commit/4ba7639fed6ff49d9cd77af261133187a18ba58e)
+* Improved ChannelAdaptor reconnect logic [2a02ff7b](https://github.com/jpos/jPOS/commit/2a02ff7b1)
 
 ## jPOS 2.1.9 release 2023-12-22 
 * Upgrade BouncyCastle to 1.70 [508e689b](https://github.com/jpos/jPOS/commit/508e689b4a9d6ad639f1690c8bb5061834ca3f59)
