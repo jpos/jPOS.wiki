@@ -17,6 +17,7 @@
 - DirPoll now support virtual threads [1cf1c60a](https://github.com/jpos/jPOS/commit/1cf1c60ad43a6a7f7168cd69464ab57a10a831ca)
 - ChannelAdaptor - add soft-stop support [f6ff4273](https://github.com/jpos/jPOS/commit/f6ff42731)
 - New Zimbabwe Gold currency ZWG [4ba7639f](https://github.com/jpos/jPOS/commit/4ba7639fed6ff49d9cd77af261133187a18ba58e)
+- Improved ChannelAdaptor reconnect logic [9fc517b4](https://github.com/jpos/jPOS/commit/9fc517b41)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
