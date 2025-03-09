@@ -109,7 +109,9 @@
 * Add NoCardValidator [PR620](https://github.com/jpos/jPOS/pull/620)
 * Add QBean eager-start support [8b09f4f3](https://github.com/jpos/jPOS/commit/8b09f4f39)
 
-## jPOS 2.1.10-SNAPSHOT
+## jPOS 2.1.11-SNAPSHOT
+
+## jPOS 2.1.10 - released 2025-03-09
 
 * Added a padding option to cryptogram builder [PR577](https://github.com/jpos/jPOS/pull/577)
 * Enable handling of complex field for IsoTagStringFieldPackager [PR581](https://github.com/jpos/jPOS/pull/581)
