@@ -21,6 +21,7 @@
 - Add restricted context support for non-String keys [fe2209e6](https://github.com/jpos/jPOS/commit/fe2209e6893f7dde24cc5d517fc5c0fd98e8297b)
 - Q2.node() is now static [1dd73cbf](https://github.com/jpos/jPOS/commit/1dd73cbf9c0af1e89904d4faaf24172d491171e0)
 - Temporarily remove SSHd support due to multiple CVEs [50d4a80c](https://github.com/jpos/jPOS/commit/50d4a80c3)
+* Instrument QMUX metrics [ba0670df](https://github.com/jpos/jPOS/commit/ba0670df9006b5c656e517e49c948eb414bdbeae)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
