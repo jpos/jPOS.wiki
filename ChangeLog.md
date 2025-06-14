@@ -22,6 +22,7 @@
 - Q2.node() is now static [1dd73cbf](https://github.com/jpos/jPOS/commit/1dd73cbf9c0af1e89904d4faaf24172d491171e0)
 - Temporarily remove SSHd support due to multiple CVEs [50d4a80c](https://github.com/jpos/jPOS/commit/50d4a80c3)
 * Instrument QMUX metrics [ba0670df](https://github.com/jpos/jPOS/commit/ba0670df9006b5c656e517e49c948eb414bdbeae)
+- Early detection of dead peer [c03c2ede](https://github.com/jpos/jPOS/commit/c03c2ede3)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
@@ -112,6 +113,7 @@
 * Add QBean eager-start support [8b09f4f3](https://github.com/jpos/jPOS/commit/8b09f4f39)
 
 ## jPOS 2.1.11-SNAPSHOT
+- Early detection of dead peer [ec7d1a3c](https://github.com/jpos/jPOS/commit/ec7d1a3c6fa325586cf77b992c2b75475e72352c)
 
 ## jPOS 2.1.10 - released 2025-03-09
 
