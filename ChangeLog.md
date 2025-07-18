@@ -23,6 +23,7 @@
 - Temporarily remove SSHd support due to multiple CVEs [50d4a80c](https://github.com/jpos/jPOS/commit/50d4a80c3)
 * Instrument QMUX metrics [ba0670df](https://github.com/jpos/jPOS/commit/ba0670df9006b5c656e517e49c948eb414bdbeae)
 - Early detection of dead peer [c03c2ede](https://github.com/jpos/jPOS/commit/c03c2ede3)
+- Fix FSDMsg pack on field with separator to not unpad [PR641](https://github.com/jpos/jPOS/pull/641)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
