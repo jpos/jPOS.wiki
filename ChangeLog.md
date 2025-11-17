@@ -26,6 +26,7 @@
 - Fix FSDMsg pack on field with separator to not unpad [PR641](https://github.com/jpos/jPOS/pull/641)
 - Improve XMLPackager performance by reducing synchronized code [PR645](https://github.com/jpos/jPOS/pull/645)
 - Add MTI tag to counter metrics for transaction type identification  [PR650](https://github.com/jpos/jPOS/pull/650)
+- Q2 template enhancements (comments) [PR654](https://github.com/jpos/jPOS/pull/654)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
