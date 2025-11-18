@@ -28,6 +28,7 @@
 - Add MTI tag to counter metrics for transaction type identification  [PR650](https://github.com/jpos/jPOS/pull/650)
 - Q2 template enhancements (comments) [PR654](https://github.com/jpos/jPOS/pull/654)
 - Upgrade mockito and gradle wrapper [PR655](https://github.com/jpos/jPOS/pull/655)
+- Avoid exceptions when dumping ctx [PR656](https://github.com/jpos/jPOS/pull/656)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
