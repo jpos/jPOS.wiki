@@ -30,6 +30,7 @@
 - Upgrade mockito and gradle wrapper [PR655](https://github.com/jpos/jPOS/pull/655)
 - Avoid exceptions when dumping ctx [PR656](https://github.com/jpos/jPOS/pull/656)
 - feat(qmux): add support for pcode-based key mapping [PR648](https://github.com/jpos/jPOS/pull/648)
+- Fix channel name split issue in JPOS 3 [PR634](https://github.com/jpos/jPOS/pull/634)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
