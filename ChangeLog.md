@@ -124,6 +124,7 @@
 
 ## jPOS 2.1.11-SNAPSHOT
 - Early detection of dead peer [ec7d1a3c](https://github.com/jpos/jPOS/commit/ec7d1a3c6fa325586cf77b992c2b75475e72352c)
+- Allow Environment to resolve multiline strings [PR608](https://github.com/jpos/jPOS/pull/608)
 
 ## jPOS 2.1.10 - released 2025-03-09
 
