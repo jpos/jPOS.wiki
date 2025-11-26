@@ -32,6 +32,7 @@
 - feat(qmux): add support for pcode-based key mapping [PR648](https://github.com/jpos/jPOS/pull/648)
 - Fix channel name split issue in JPOS 3 [PR634](https://github.com/jpos/jPOS/pull/634)
 - Export org.jpos.iso.channel.* via JPMS [PR629](https://github.com/jpos/jPOS/pull/629)
+- Allow Environment to resolve multiline strings [PR609](https://github.com/jpos/jPOS/pull/609)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
