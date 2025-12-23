@@ -34,6 +34,26 @@
 - Export org.jpos.iso.channel.* via JPMS [PR629](https://github.com/jpos/jPOS/pull/629)
 - Allow Environment to resolve multiline strings [PR609](https://github.com/jpos/jPOS/pull/609)
 - MUXPool: sanitize mux list on startup and be lenient about missing muxes [PR659](https://github.com/jpos/jPOS/pull/659)
+- Library updates [e146216e](https://github.com/jpos/jPOS/commit/e146216e3)
+  Updated library versions:
+  - commonscli: 1.9.0 → 1.11.0
+  - commonslang3: 3.17.0 → 3.20.0
+  - jline: 3.26.3 → 3.30.6
+  - jna: 5.15.0 → 5.18.1
+  - mockito: 5.20.0 → 5.21.0
+  - mockitojupiter: 5.18.0 → 5.21.0
+  - junit: 5.11.0 → 6.0.1
+  - bouncycastle: 1.79 → 1.83
+  - yaml: 2.0 → 2.5
+  - micrometercore: 1.14.6 → 1.16.1
+  - micrometerprometheus: 1.14.6 → 1.16.1
+  - jackson: 2.17.2 → 2.20.1
+  Gradle plugins:
+  - org.gradlex.extra-java-module-info: 1.9 → 1.13.1
+  - org.owasp.dependencycheck: 11.1.0 → 12.1.9
+  - org.cyclonedx.bom: 2.3.0 → 3.1.0
+  Updated Gradle wrapper:
+  - Gradle: 9.2.0 → 9.2.1
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
