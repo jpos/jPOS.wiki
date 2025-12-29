@@ -54,6 +54,8 @@
   - org.cyclonedx.bom: 2.3.0 → 3.1.0
   Updated Gradle wrapper:
   - Gradle: 9.2.0 → 9.2.1
+- Add LSPace [a552b07d](https://github.com/jpos/jPOS/commit/a552b07dae6786b3847e8317e7493f31fba18921)
+- ISOServer: catch BindException [PR660](https://github.com/jpos/jPOS/pull/660)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
