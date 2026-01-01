@@ -57,6 +57,8 @@
 - Add LSPace [a552b07d](https://github.com/jpos/jPOS/commit/a552b07dae6786b3847e8317e7493f31fba18921)
 - ISOServer: catch BindException [PR660](https://github.com/jpos/jPOS/pull/660)
 - Environment equals match expression [PR661](https://github.com/jpos/jPOS/pull/661)
+- Add Metrics  Utility class for accessing Micrometer metrics [3df6be39](https://github.com/jpos/jPOS/commit/3df6be3951cf664b40626d238fcff90beaab566e)
+
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
