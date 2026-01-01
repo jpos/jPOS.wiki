@@ -58,7 +58,7 @@
 - ISOServer: catch BindException [PR660](https://github.com/jpos/jPOS/pull/660)
 - Environment equals match expression [PR661](https://github.com/jpos/jPOS/pull/661)
 - Add Metrics  Utility class for accessing Micrometer metrics [3df6be39](https://github.com/jpos/jPOS/commit/3df6be3951cf664b40626d238fcff90beaab566e)
-
+- Add ConfigValidator [c63aeb33](https://github.com/jpos/jPOS/commit/c63aeb334198b004bbf0832b6c0eeb2be3382b60)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
