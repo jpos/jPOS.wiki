@@ -59,6 +59,8 @@
 - Environment equals match expression [PR661](https://github.com/jpos/jPOS/pull/661)
 - Add Metrics  Utility class for accessing Micrometer metrics [3df6be39](https://github.com/jpos/jPOS/commit/3df6be3951cf664b40626d238fcff90beaab566e)
 - Add ConfigValidator [c63aeb33](https://github.com/jpos/jPOS/commit/c63aeb334198b004bbf0832b6c0eeb2be3382b60)
+- Refactor Environment class to avoid regexp stackoverflow [bb24ccbb](https://github.com/jpos/jPOS/commit/bb24ccbbe8ffb8caa222d2dcf783c37b2e451791)
+
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
