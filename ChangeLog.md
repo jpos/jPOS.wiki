@@ -62,6 +62,7 @@
 - Refactor Environment class to avoid regexp stackoverflow [bb24ccbb](https://github.com/jpos/jPOS/commit/bb24ccbbe8ffb8caa222d2dcf783c37b2e451791)
 - QServer: honor enabled attr for some children elements [33c69937](https://github.com/jpos/jPOS/commit/33c699371d2548fd51cdc76eaeb558b856390d7d)
 - new QFactory method to instantiate from Element [PR699](new QFactory method to instantiate from Element)
+- Enable PrometheusMeterRegistry throwExceptionOnRegistrationFailure [PR671](https://github.com/jpos/jPOS/pull/671)
 
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
