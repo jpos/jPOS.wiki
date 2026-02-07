@@ -64,6 +64,7 @@
 - new QFactory method to instantiate from Element [PR699](new QFactory method to instantiate from Element)
 - Enable PrometheusMeterRegistry throwExceptionOnRegistrationFailure [PR671](https://github.com/jpos/jPOS/pull/671)
 - Add Environment.resolve(String) static method [77047e7d](https://github.com/jpos/jPOS/commit/77047e7d2)
+- Channel metrics refactor [PR672](https://github.com/jpos/jPOS/pull/672)
 
 ## jPOS 3.0.0 (jPOS 'next') - released 2024-11-26 
 
