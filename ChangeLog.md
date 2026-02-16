@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 3.0.2-SNAPSHOT
+- Add CMFChannel [7956676e](https://github.com/jpos/jPOS/commit/7956676ea)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
