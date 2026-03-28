@@ -7,6 +7,11 @@
 
 ## jPOS 3.0.2-SNAPSHOT
 - Add CMFChannel [7956676e](https://github.com/jpos/jPOS/commit/7956676ea)
+- Add structured JSONL logging with PCI protection, tags and flat metadata. New `JsonlLogWriter` with built-in PAN masking, track/PIN wipe. Deprecates `JsonLogWriter`, `XmlLogWriter`, `TxtLogWriter`, `MarkdownLogWriter` [PR680](https://github.com/jpos/jPOS/pull/680)
+- Add core realm vocabulary and stable logging tags. Normalize channel/server/QBean realms; emit endpoint/session/participant as per-event tags [46994a76](https://github.com/jpos/jPOS/commit/46994a769)
+- KSN parse and serialize now uses standard 10-5-5 format [PR676](https://github.com/jpos/jPOS/pull/676)
+- CMF result codes aligned with ISO 8583:2023 and jPOS-CMF DocBook. Added 0085 (replaces 0885), 1813–1828 range codes [PR682](https://github.com/jpos/jPOS/pull/682)
+- Upgrade to Java 26 and Gradle 9.4.1 [39a3daa2](https://github.com/jpos/jPOS/commit/39a3daa21)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
