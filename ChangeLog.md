@@ -13,6 +13,8 @@
 - CMF result codes aligned with ISO 8583:2023 and jPOS-CMF DocBook. Added 0085 (replaces 0885), 1813–1828 range codes [PR682](https://github.com/jpos/jPOS/pull/682)
 - Upgrade to Java 26 and Gradle 9.4.1 [39a3daa2](https://github.com/jpos/jPOS/commit/39a3daa21)
 - Add ISO 8583:2023 composite data element (Dataset) support. New `DatasetPackager`, `ICCDataPackager`, `ISODatasetField`, fluent `ISOMsg.with()`/`without()` API, and `cmfv3.xml` packager with dataset-aware field definitions for DE-034, DE-043, DE-049, DE-055, DE-071, DE-104 [PR683](https://github.com/jpos/jPOS/pull/683)
+- Add `MessageErrorIndicator` for structured DE-018 (Message Error Indicator) wire encoding/decoding. Inner `ErrorCode` enum covers ISO 8583:2023 Table D.15 codes 0001–0013; `FieldError` factory methods support primitive, constructed, and composite DE errors [PR684](https://github.com/jpos/jPOS/pull/684)
+- Add `LifeCycleId` for structured DE-021 (Transaction Life Cycle Identification Data) encoding. Integrates with `TxnId` for trace identifier generation; fluent `toBuilder()` supports the financial presentment echo pattern [PR685](https://github.com/jpos/jPOS/pull/685)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
