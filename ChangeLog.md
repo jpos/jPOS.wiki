@@ -12,6 +12,7 @@
 - KSN parse and serialize now uses standard 10-5-5 format [PR676](https://github.com/jpos/jPOS/pull/676)
 - CMF result codes aligned with ISO 8583:2023 and jPOS-CMF DocBook. Added 0085 (replaces 0885), 1813–1828 range codes [PR682](https://github.com/jpos/jPOS/pull/682)
 - Upgrade to Java 26 and Gradle 9.4.1 [39a3daa2](https://github.com/jpos/jPOS/commit/39a3daa21)
+- Add ISO 8583:2023 composite data element (Dataset) support. New `DatasetPackager`, `ICCDataPackager`, `ISODatasetField`, fluent `ISOMsg.with()`/`without()` API, and `cmfv3.xml` packager with dataset-aware field definitions for DE-034, DE-043, DE-049, DE-055, DE-071, DE-104 [PR683](https://github.com/jpos/jPOS/pull/683)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
