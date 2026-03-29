@@ -15,6 +15,11 @@
 - Add ISO 8583:2023 composite data element (Dataset) support. New `DatasetPackager`, `ICCDataPackager`, `ISODatasetField`, fluent `ISOMsg.with()`/`without()` API, and `cmfv3.xml` packager with dataset-aware field definitions for DE-034, DE-043, DE-049, DE-055, DE-071, DE-104 [PR683](https://github.com/jpos/jPOS/pull/683)
 - Add `MessageErrorIndicator` for structured DE-018 (Message Error Indicator) wire encoding/decoding. Inner `ErrorCode` enum covers ISO 8583:2023 Table D.15 codes 0001–0013; `FieldError` factory methods support primitive, constructed, and composite DE errors [PR684](https://github.com/jpos/jPOS/pull/684)
 - Add `LifeCycleId` for structured DE-021 (Transaction Life Cycle Identification Data) encoding. Integrates with `TxnId` for trace identifier generation; fluent `toBuilder()` supports the financial presentment echo pattern [PR685](https://github.com/jpos/jPOS/pull/685)
+- Add `PosCapability` for structured DE-027 (POS Capability) encoding. Reuses `PosDataCode.ReadingMethod` and `VerificationMethod` enums for sub-fields 27-1/27-2; fluent builder for capacity and feature flags [PR688](https://github.com/jpos/jPOS/pull/688)
+- Fix DE-072 Data Record packager to use `IFB_LLLLBINARY` with `length=9999` per ISO 8583:2023 (was `IFB_LLLBINARY` with `length=999`) in both `cmf.xml` and `cmfv3.xml` [PR686](https://github.com/jpos/jPOS/pull/686)
+- Fix `cmfv3.xml` DE-096 Key Management Data to `IFB_LLLBINARY length=999`; was incorrectly labelled "Reserved for ISO use" with `IFB_LLLLBINARY length=9999` [PR687](https://github.com/jpos/jPOS/pull/687)
+- Fix `cmfv3.xml` DE-043 Card Acceptor Name/Location: add missing sub-fields geographic location (`LLVAR ans..19`) and additional address information (`LLLVAR an..255`) per ISO 8583:2023 Annex C [PR689](https://github.com/jpos/jPOS/pull/689)
+- Fix `cmfv3.xml` DE-043 and DE-049: remove dead `emitBitmap`/`bitmapField` attributes and unused `IFB_BITMAP` sub-field; `DatasetPackager` already encodes correct dataset envelopes regardless [PR690](https://github.com/jpos/jPOS/pull/690)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
