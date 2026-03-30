@@ -20,6 +20,13 @@
 - Fix `cmfv3.xml` DE-096 Key Management Data to `IFB_LLLBINARY length=999`; was incorrectly labelled "Reserved for ISO use" with `IFB_LLLLBINARY length=9999` [PR687](https://github.com/jpos/jPOS/pull/687)
 - Fix `cmfv3.xml` DE-043 Card Acceptor Name/Location: add missing sub-fields geographic location (`LLVAR ans..19`) and additional address information (`LLLVAR an..255`) per ISO 8583:2023 Annex C [PR689](https://github.com/jpos/jPOS/pull/689)
 - Fix `cmfv3.xml` DE-043 and DE-049: remove dead `emitBitmap`/`bitmapField` attributes and unused `IFB_BITMAP` sub-field; `DatasetPackager` already encodes correct dataset envelopes regardless [PR690](https://github.com/jpos/jPOS/pull/690)
+- Fix `cmfv3.xml` DE-113.14 State Code: widen from 2 to 3 characters and rename to "State, Province, or Region Code" to align with ISO 3166-2 and ISO 8583:2023 DE-043 [PR691](https://github.com/jpos/jPOS/pull/691)
+- Fix `cmfv3.xml` DE-113: add missing sub-fields 64 (Source Station), 65 (Destination Station), and 66 (Card Scheme) [PR692](https://github.com/jpos/jPOS/pull/692)
+- Fix `cmfv3.xml` DE-113.68 PayFac ID: correct from `AN1` (copy-paste error) to `IFB_LLCHAR length=15`; add full DE-113.67 (Tokenization Data) and DE-113.68 (PayFac Marketplace Data) composite sub-packagers [PR693](https://github.com/jpos/jPOS/pull/693)
+- Add DE-051 Customer Related Data as `DatasetPackager` with 5 datasets: PAR/PAN reference (0x71), contact (0x72), identification (0x73), wallet provider (0x74), account owner (0x75) [PR694](https://github.com/jpos/jPOS/pull/694)
+- Fix `cmfv3.xml` DE-113.67: replace sub-fields 4 (Wallet Provider Account Hash) and 5 (Tokenization Cardholder Name) with `IF_NOP`; superseded by DE-051 datasets 0x74 and 0x75 [PR695](https://github.com/jpos/jPOS/pull/695)
+- Fix `cmfv3.xml` DE-113.69/70/71: convert from fixed-length to variable-length packagers (`IFB_LLCHAR`/`IFB_LLNUM`) matching the `AN..40`/`N..19` design intent [PR696](https://github.com/jpos/jPOS/pull/696)
+- Fix `cmfv3.xml` DE-044 Additional Response Data: convert from opaque `IFB_LLLLBINARY` to `DatasetPackager` with dataset 0x71 carrying display/receipt data and issuer telephone number [PR697](https://github.com/jpos/jPOS/pull/697)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
