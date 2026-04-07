@@ -27,6 +27,7 @@
 - Fix `cmfv3.xml` DE-113.67: replace sub-fields 4 (Wallet Provider Account Hash) and 5 (Tokenization Cardholder Name) with `IF_NOP`; superseded by DE-051 datasets 0x74 and 0x75 [PR695](https://github.com/jpos/jPOS/pull/695)
 - Fix `cmfv3.xml` DE-113.69/70/71: convert from fixed-length to variable-length packagers (`IFB_LLCHAR`/`IFB_LLNUM`) matching the `AN..40`/`N..19` design intent [PR696](https://github.com/jpos/jPOS/pull/696)
 - Fix `cmfv3.xml` DE-044 Additional Response Data: convert from opaque `IFB_LLLLBINARY` to `DatasetPackager` with dataset 0x71 carrying display/receipt data and issuer telephone number [PR697](https://github.com/jpos/jPOS/pull/697)
+- Simplify `DirPollAdaptor` virtual-thread executor setup by switching to `Executors.newVirtualThreadPerTaskExecutor()` [PR698](https://github.com/jpos/jPOS/pull/698)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
