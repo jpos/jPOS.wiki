@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 3.0.2-SNAPSHOT
+- Bump JUnit from 6.0.1 to 6.0.3 [PR700](https://github.com/jpos/jPOS/pull/700)
 - Add CMFChannel [7956676e](https://github.com/jpos/jPOS/commit/7956676ea)
 - Add structured JSONL logging with PCI protection, tags and flat metadata. New `JsonlLogWriter` with built-in PAN masking, track/PIN wipe. Deprecates `JsonLogWriter`, `XmlLogWriter`, `TxtLogWriter`, `MarkdownLogWriter` [PR680](https://github.com/jpos/jPOS/pull/680)
 - Add core realm vocabulary and stable logging tags. Normalize channel/server/QBean realms; emit endpoint/session/participant as per-event tags [46994a76](https://github.com/jpos/jPOS/commit/46994a769)
