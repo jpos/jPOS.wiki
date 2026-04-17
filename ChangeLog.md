@@ -9,6 +9,7 @@
 - Add `ObjectInputFilter` to all deserialization points — introduce reject-list and allow-list filters in `Serializer` and `JESpace` to mitigate gadget-chain attacks (CWE-502); enforce maximum object graph depth of 32 [631b45f48](https://github.com/jpos/jPOS/commit/631b45f48)
 - Fix XXE vulnerability in `XML2003Packager` — remove backward-compatibility block that re-enabled DOCTYPE declarations and external entity processing, overriding `XMLPackager`'s secure defaults [52b6bce21](https://github.com/jpos/jPOS/commit/52b6bce21)
 - Fix hostname verification bypass in `GenericSSLSocketFactory` — replace naive substring-based CN extraction with proper RFC 2253 DN parsing using `X500Principal` and `LdapName`/`Rdn` APIs to prevent CN injection attacks [e41707078](https://github.com/jpos/jPOS/commit/e41707078) [GHSA-9vrg-2h5q-2xhg](https://github.com/jpos/jPOS/security/advisories/GHSA-9vrg-2h5q-2xhg)
+- Upgrade Bouncy Castle from 1.83 to 1.84, Micrometer core/prometheus from 1.16.4 to 1.16.5, and JLine from 3.30.6 to 4.0.12 [PR704](https://github.com/jpos/jPOS/pull/704)
 - Bump JUnit from 6.0.1 to 6.0.3 [PR700](https://github.com/jpos/jPOS/pull/700)
 - Add CMFChannel [7956676e](https://github.com/jpos/jPOS/commit/7956676ea)
 - Add structured JSONL logging with PCI protection, tags and flat metadata. New `JsonlLogWriter` with built-in PAN masking, track/PIN wipe. Deprecates `JsonLogWriter`, `XmlLogWriter`, `TxtLogWriter`, `MarkdownLogWriter` [PR680](https://github.com/jpos/jPOS/pull/680)
