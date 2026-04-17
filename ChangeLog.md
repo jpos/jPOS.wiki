@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 3.0.2-SNAPSHOT
+- Serialize log compression through a shared background thread — introduce singleton `LogCompressor` backed by a `TSpace` work queue so `DailyLogListener` compressions run one at a time; deprecate `getCompressorThread()` [0661bf4f9](https://github.com/jpos/jPOS/commit/0661bf4f9)
 - Add `ObjectInputFilter` to all deserialization points — introduce reject-list and allow-list filters in `Serializer` and `JESpace` to mitigate gadget-chain attacks (CWE-502); enforce maximum object graph depth of 32 [631b45f48](https://github.com/jpos/jPOS/commit/631b45f48)
 - Fix XXE vulnerability in `XML2003Packager` — remove backward-compatibility block that re-enabled DOCTYPE declarations and external entity processing, overriding `XMLPackager`'s secure defaults [52b6bce21](https://github.com/jpos/jPOS/commit/52b6bce21)
 - Fix hostname verification bypass in `GenericSSLSocketFactory` — replace naive substring-based CN extraction with proper RFC 2253 DN parsing using `X500Principal` and `LdapName`/`Rdn` APIs to prevent CN injection attacks [e41707078](https://github.com/jpos/jPOS/commit/e41707078) [GHSA-9vrg-2h5q-2xhg](https://github.com/jpos/jPOS/security/advisories/GHSA-9vrg-2h5q-2xhg)
