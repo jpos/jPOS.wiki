@@ -1414,3 +1414,5 @@ d
 * Added SunJsseSocketFactory contributed by Bharavi Gade.
 
 
+
+- Added `class-path` and `class-path-hash` to `SystemMonitor` audit output, exposing the full runtime classpath and its SHA-1 fingerprint via `Q2.getClassPath()` and `Q2.getClassPathHash()` for deployment auditability.
