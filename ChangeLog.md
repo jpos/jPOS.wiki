@@ -6,6 +6,7 @@
 ----
 
 ## jPOS 3.0.2-SNAPSHOT
+- Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
 - Serialize log compression through a shared background thread — introduce singleton `LogCompressor` backed by a `TSpace` work queue so `DailyLogListener` compressions run one at a time; deprecate `getCompressorThread()` [0661bf4f9](https://github.com/jpos/jPOS/commit/0661bf4f9)
 - Add `ObjectInputFilter` to all deserialization points — introduce reject-list and allow-list filters in `Serializer` and `JESpace` to mitigate gadget-chain attacks (CWE-502); enforce maximum object graph depth of 32 [631b45f48](https://github.com/jpos/jPOS/commit/631b45f48)
 - Fix XXE vulnerability in `XML2003Packager` — remove backward-compatibility block that re-enabled DOCTYPE declarations and external entity processing, overriding `XMLPackager`'s secure defaults [52b6bce21](https://github.com/jpos/jPOS/commit/52b6bce21)
