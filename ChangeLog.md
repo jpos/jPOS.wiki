@@ -37,6 +37,7 @@
 - Simplify `DirPollAdaptor` virtual-thread executor setup by switching to `Executors.newVirtualThreadPerTaskExecutor()` [PR698](https://github.com/jpos/jPOS/pull/698)
 - Bump `jansi` to 2.4.3, `micrometer-core`/`micrometer-prometheus` to 1.16.4, and `jackson` to 2.21.2; harden `JESpaceTestCase` expiration timings to avoid flaky boundary failures on slower hosts [PR699](https://github.com/jpos/jPOS/pull/699)
 - Added `class-path` and `class-path-hash` to `SystemMonitor` audit output, exposing the full runtime classpath and its SHA-1 fingerprint via `Q2.getClassPath()` and `Q2.getClassPathHash()` for deployment auditability.
+- Use try-with-resources in `DirPoll` and `SimpleKeyFile` [f004bbe2c](https://github.com/jpos/jPOS/commit/f004bbe2c)
 
 
 ## jPOS 3.0.1 -- released 2026-02-15
