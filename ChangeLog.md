@@ -40,7 +40,6 @@
 - Use try-with-resources in `DirPoll` and `SimpleKeyFile` [f004bbe2c](https://github.com/jpos/jPOS/commit/f004bbe2c)
 - Use TLS instead of deprecated SSL protocol in `GenericSSLSocketFactory` [c2e712dac](https://github.com/jpos/jPOS/commit/c2e712dac7f571549d25a714f443dd3dec46b2b8)
 - Honor `JAVA_OPTS` and auto-detect `JAVA_HOME` in `q2` launcher [bab103383](https://github.com/jpos/jPOS/commit/bab103383ccd762107fcda1088d1390c50d2b887)
-- Add Track1 IC card service code indicators [PR712](https://github.com/jpos/jPOS/pull/712)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
