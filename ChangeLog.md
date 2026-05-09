@@ -42,6 +42,7 @@
 - Honor `JAVA_OPTS` and auto-detect `JAVA_HOME` in `q2` launcher [bab103383](https://github.com/jpos/jPOS/commit/bab103383ccd762107fcda1088d1390c50d2b887)
 - Add Track1 IC card service code indicators [PR712](https://github.com/jpos/jPOS/pull/712)
 - Upgrade JLine to 4.0.14, Jackson to 2.21.3, and Gradle dependency plugins [PR714](https://github.com/jpos/jPOS/pull/714)
+- Avoid `ConcurrentModificationException` while dumping live `Profiler` instances [PR715](https://github.com/jpos/jPOS/pull/715)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
