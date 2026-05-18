@@ -43,6 +43,7 @@
 - Add Track1 IC card service code indicators [PR712](https://github.com/jpos/jPOS/pull/712)
 - Upgrade JLine to 4.0.14, Jackson to 2.21.3, and Gradle dependency plugins [PR714](https://github.com/jpos/jPOS/pull/714)
 - Avoid `ConcurrentModificationException` while dumping live `Profiler` instances [PR715](https://github.com/jpos/jPOS/pull/715)
+- Add `EMVSMAdapter` with EMV cryptogram generation, key derivation, secure messaging, and offline data authentication support [PR718](https://github.com/jpos/jPOS/pull/718)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
