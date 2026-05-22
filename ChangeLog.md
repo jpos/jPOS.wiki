@@ -46,6 +46,7 @@
 - Add `EMVSMAdapter` with EMV cryptogram generation, key derivation, secure messaging, and offline data authentication support [PR718](https://github.com/jpos/jPOS/pull/718)
 - Upgrade Gradle to 9.5.1 and JLine to 4.1.0; enable javadoc fail-on-error to catch malformed API docs early [PR719](https://github.com/jpos/jPOS/pull/719)
 - Add structured payload conversion for `JsonlLogWriter`, preserving frozen log-event payloads and rendering `Profiler`, `Context`, and nested `LogEvent` data as typed JSON [3edfeb442](https://github.com/jpos/jPOS/commit/3edfeb442a3800a2cb865e7407392df942161823)
+- Upgrade JLine to 4.1.1 and JUnit to 6.1.0 [PR720](https://github.com/jpos/jPOS/pull/720)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
@@ -1423,5 +1424,4 @@ d
 * BaseChannel uses ISOClientFactory (SSL hook).
 * Changes to BaseChannel and ISOServer to support SocketFactories
 * Added SunJsseSocketFactory contributed by Bharavi Gade.
-
 
