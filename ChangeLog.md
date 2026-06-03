@@ -48,6 +48,7 @@
 - Add structured payload conversion for `JsonlLogWriter`, preserving frozen log-event payloads and rendering `Profiler`, `Context`, and nested `LogEvent` data as typed JSON [3edfeb442](https://github.com/jpos/jPOS/commit/3edfeb442a3800a2cb865e7407392df942161823)
 - Upgrade JLine to 4.1.1 and JUnit to 6.1.0 [PR720](https://github.com/jpos/jPOS/pull/720)
 - Support nested ISO field paths in `JsonlLogWriter` `protect` and `wipe` configuration [PR721](https://github.com/jpos/jPOS/pull/721)
+- Add Q2 node number to `SystemMonitor` `SysInfo` audit output [PR723](https://github.com/jpos/jPOS/pull/723)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
