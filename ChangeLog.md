@@ -50,6 +50,7 @@
 - Support nested ISO field paths in `JsonlLogWriter` `protect` and `wipe` configuration [PR721](https://github.com/jpos/jPOS/pull/721)
 - Add Q2 node number to `SystemMonitor` `SysInfo` audit output [PR723](https://github.com/jpos/jPOS/pull/723)
 - Upgrade JLine to 4.1.3, JNA to 5.19.0, and Jackson to 2.22.0 [PR724](https://github.com/jpos/jPOS/pull/724)
+- Upgrade JNA to 5.19.1 and Micrometer to 1.17.0 [PR726](https://github.com/jpos/jPOS/pull/726)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
