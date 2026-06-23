@@ -52,6 +52,7 @@
 - Upgrade JLine to 4.1.3, JNA to 5.19.0, and Jackson to 2.22.0 [PR724](https://github.com/jpos/jPOS/pull/724)
 - Upgrade JNA to 5.19.1 and Micrometer to 1.17.0 [PR726](https://github.com/jpos/jPOS/pull/726)
 - Add DE-113.38 Cardholder Name Verification Result to `cmf.xml` and `cmfv3.xml` [PR727](https://github.com/jpos/jPOS/pull/727) [PR728](https://github.com/jpos/jPOS/pull/728)
+- Add DE-113.34 Extended Authorization Indicator to `cmf.xml` and `cmfv3.xml` [PR730](https://github.com/jpos/jPOS/pull/730)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
