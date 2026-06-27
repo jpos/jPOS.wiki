@@ -54,6 +54,7 @@
 - Add DE-113.38 Cardholder Name Verification Result to `cmf.xml` and `cmfv3.xml` [PR727](https://github.com/jpos/jPOS/pull/727) [PR728](https://github.com/jpos/jPOS/pull/728)
 - Add DE-113.34 Extended Authorization Indicator to `cmf.xml` and `cmfv3.xml` [PR730](https://github.com/jpos/jPOS/pull/730)
 - Add optional `log-connections` channel configuration while keeping routine connection logging enabled by default [PR725](https://github.com/jpos/jPOS/pull/725)
+- Upgrade JLine to 4.2.1 and Gradlex extra-java-module-info to 1.14.2 [PR731](https://github.com/jpos/jPOS/pull/731)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
