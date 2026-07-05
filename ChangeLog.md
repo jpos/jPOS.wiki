@@ -55,6 +55,7 @@
 - Add DE-113.34 Extended Authorization Indicator to `cmf.xml` and `cmfv3.xml` [PR730](https://github.com/jpos/jPOS/pull/730)
 - Add optional `log-connections` channel configuration while keeping routine connection logging enabled by default [PR725](https://github.com/jpos/jPOS/pull/725)
 - Upgrade JLine to 4.2.1 and Gradlex extra-java-module-info to 1.14.2 [PR731](https://github.com/jpos/jPOS/pull/731)
+- Support explicit enum keys in TransactionManager `requires`, `optional`, and `provides` context contracts [PR733](https://github.com/jpos/jPOS/pull/733)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
