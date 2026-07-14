@@ -57,6 +57,7 @@
 - Upgrade JLine to 4.2.1 and Gradlex extra-java-module-info to 1.14.2 [PR731](https://github.com/jpos/jPOS/pull/731)
 - Support explicit enum keys in TransactionManager `requires`, `optional`, and `provides` context contracts [PR733](https://github.com/jpos/jPOS/pull/733)
 - Upgrade Jackson to 2.22.1 [0c9dff05a](https://github.com/jpos/jPOS/commit/0c9dff05ab4788c0ace4ba92570c46b0549b6336)
+- Normalize raw Track 2 sentinels and lowercase separators before card parsing [PR735](https://github.com/jpos/jPOS/pull/735)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
