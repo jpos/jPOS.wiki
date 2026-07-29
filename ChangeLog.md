@@ -61,6 +61,7 @@
 - Upgrade JLine to 4.3.1, Bouncy Castle to 1.85, and CycloneDX to 3.3.0 [PR738](https://github.com/jpos/jPOS/pull/738)
 - Add self-inclusive binary length prefixes for `GenericPackager` fields [PR740](https://github.com/jpos/jPOS/pull/740)
 - Bump JUnit to 6.1.2 [PR745](https://github.com/jpos/jPOS/pull/745)
+- Use JSSE endpoint identification for TLS hostname verification [PR744](https://github.com/jpos/jPOS/pull/744)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
