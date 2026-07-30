@@ -62,6 +62,7 @@
 - Add self-inclusive binary length prefixes for `GenericPackager` fields [PR740](https://github.com/jpos/jPOS/pull/740)
 - Bump JUnit to 6.1.2 [PR745](https://github.com/jpos/jPOS/pull/745)
 - Use JSSE endpoint identification for TLS hostname verification [PR744](https://github.com/jpos/jPOS/pull/744)
+- Upgrade Gradle to 9.6.1 [PR746](https://github.com/jpos/jPOS/pull/746)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
