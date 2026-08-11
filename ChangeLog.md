@@ -63,6 +63,7 @@
 - Bump JUnit to 6.1.2 [PR745](https://github.com/jpos/jPOS/pull/745)
 - Use JSSE endpoint identification for TLS hostname verification [PR744](https://github.com/jpos/jPOS/pull/744)
 - Upgrade Gradle to 9.6.1 [PR746](https://github.com/jpos/jPOS/pull/746)
+- Add longest-prefix fallback mode to `Switch` [PR749](https://github.com/jpos/jPOS/pull/749)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
