@@ -64,6 +64,7 @@
 - Use JSSE endpoint identification for TLS hostname verification [PR744](https://github.com/jpos/jPOS/pull/744)
 - Upgrade Gradle to 9.6.1 [PR746](https://github.com/jpos/jPOS/pull/746)
 - Add longest-prefix fallback mode to `Switch` [PR749](https://github.com/jpos/jPOS/pull/749)
+- Upgrade Gradle to 9.7.0 and reduce test worker heap requirements [PR752](https://github.com/jpos/jPOS/pull/752)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
