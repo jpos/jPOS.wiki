@@ -66,6 +66,7 @@
 - Add longest-prefix fallback mode to `Switch` [PR749](https://github.com/jpos/jPOS/pull/749)
 - Upgrade Gradle to 9.7.0 and reduce test worker heap requirements [PR752](https://github.com/jpos/jPOS/pull/752)
 - Add CMF DE-113.72 Crypto Card Indicator and DE-113.73 Age Verification Data packagers [PR753](https://github.com/jpos/jPOS/pull/753)
+- Harden Context logging by suppressing values held under `Inhibit` keys [PR754](https://github.com/jpos/jPOS/pull/754)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
