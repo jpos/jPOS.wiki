@@ -67,6 +67,7 @@
 - Upgrade Gradle to 9.7.0 and reduce test worker heap requirements [PR752](https://github.com/jpos/jPOS/pull/752)
 - Add CMF DE-113.72 Crypto Card Indicator and DE-113.73 Age Verification Data packagers [PR753](https://github.com/jpos/jPOS/pull/753)
 - Harden Context logging by suppressing values held under `Inhibit` keys [PR754](https://github.com/jpos/jPOS/pull/754)
+- Reduce Q2 observability memory use by streaming Prometheus scrapes, limiting TM histogram buckets, and bounding default JFR recordings [PR756](https://github.com/jpos/jPOS/pull/756)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
