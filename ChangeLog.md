@@ -69,6 +69,7 @@
 - Harden Context logging by suppressing values held under `Inhibit` keys [PR754](https://github.com/jpos/jPOS/pull/754)
 - Reduce Q2 observability memory use by streaming Prometheus scrapes, limiting TM histogram buckets, and bounding default JFR recordings [PR756](https://github.com/jpos/jPOS/pull/756)
 - Add registered log-event kind vocabulary with family projection and type-implied kinds [PR760](https://github.com/jpos/jPOS/pull/760)
+- Align core log emissions with the registered `Kind` vocabulary [PR762](https://github.com/jpos/jPOS/pull/762)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
