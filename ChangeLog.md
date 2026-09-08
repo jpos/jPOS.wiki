@@ -70,6 +70,17 @@
 - Reduce Q2 observability memory use by streaming Prometheus scrapes, limiting TM histogram buckets, and bounding default JFR recordings [PR756](https://github.com/jpos/jPOS/pull/756)
 - Add registered log-event kind vocabulary with family projection and type-implied kinds [PR760](https://github.com/jpos/jPOS/pull/760)
 - Align core log emissions with the registered `Kind` vocabulary [PR762](https://github.com/jpos/jPOS/pull/762)
+- Fix PGP cleartext signature verification by stripping trailing spaces and tabs before signature verification [85eac1a20](https://github.com/jpos/jPOS/commit/85eac1a20)
+- Keep nested packager realms unchanged and identify nested fields with a `field` tag instead of a realm suffix; add the QBean `component` tag even with an explicit realm. Remove the unused protected `ISOServer.realmChannel` field [PR764](https://github.com/jpos/jPOS/pull/764)
+- Prevent embedded Q2 from terminating the host JVM on a startup exception; command-line Q2 retains its exit-on-error behavior [PR766](https://github.com/jpos/jPOS/pull/766)
+- Replace opaque `info` in `SessionStart` and `SessionEnd` payloads with typed `host`, `remotePort`, and `localPort` fields; add session `duration` to `SessionEnd`. Log consumers must accommodate the new payload shape [PR768](https://github.com/jpos/jPOS/pull/768)
+- Add content-derived wire-exchange trace IDs to `ISOMsg` and propagate them through `IncomingListener`, TransactionManager, and `SendResponse`. Channel `trace-id` now identifies the exchange rather than the connection; use the `session` tag for connection correlation and `trace-claimed` to link differing claimed IDs [PR771](https://github.com/jpos/jPOS/pull/771)
+- Remove TransactionManager's static thread-local context mapping and public static `getSerializable()`, `getContext()`, and `getId()` accessors. Callers must pass the transaction context and ID explicitly [PR772](https://github.com/jpos/jPOS/pull/772)
+- Have `QueryHost` claim the Context trace ID on outbound requests that have no existing claim, linking rebuilt outbound messages to the inbound transaction [PR774](https://github.com/jpos/jPOS/pull/774)
+- Document log kinds, families, realms, and tags; make `LogEventOutputStream` emit `info` rather than an empty event kind and clarify `SysLogListener` kind filtering [431ee99c1](https://github.com/jpos/jPOS/commit/431ee99c1)
+- Upgrade Gradle to 9.7.1, including the SDKMAN pin and wrapper checksum [PR776](https://github.com/jpos/jPOS/pull/776)
+- Preserve receive-side peer details when a socket closes concurrently, preventing disconnect diagnostics from masking the original I/O exception [2704e3972](https://github.com/jpos/jPOS/commit/2704e3972)
+- Upgrade Jackson to 2.22.2, Bouncy Castle provider to 1.85.2, JLine to 4.4.3, SnakeYAML to 2.7, Micrometer core/Prometheus to 1.17.1, and JUnit to 6.1.3. Keep `bcpg`/`bcutil` at 1.85 and declare the provider explicitly for published Maven dependencies [PR777](https://github.com/jpos/jPOS/pull/777)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
