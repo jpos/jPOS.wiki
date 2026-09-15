@@ -81,6 +81,7 @@
 - Upgrade Gradle to 9.7.1, including the SDKMAN pin and wrapper checksum [PR776](https://github.com/jpos/jPOS/pull/776)
 - Preserve receive-side peer details when a socket closes concurrently, preventing disconnect diagnostics from masking the original I/O exception [2704e3972](https://github.com/jpos/jPOS/commit/2704e3972)
 - Upgrade Jackson to 2.22.2, Bouncy Castle provider to 1.85.2, JLine to 4.4.3, SnakeYAML to 2.7, Micrometer core/Prometheus to 1.17.1, and JUnit to 6.1.3. Keep `bcpg`/`bcutil` at 1.85 and declare the provider explicitly for published Maven dependencies [PR777](https://github.com/jpos/jPOS/pull/777)
+- Fix `ISODate.parseISODate()` year inference for leap-day dates: evaluate candidate years independently so February 29 is not corrupted into March 1 by Calendar normalization. Reset all date/time fields between candidates to prevent DST-gap normalization from shifting later candidates, and capture the reference year before applying input fields so rollover cannot shift the candidate-year window [PR779](https://github.com/jpos/jPOS/pull/779)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
