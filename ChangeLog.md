@@ -85,6 +85,7 @@
 
 - Prevent `DailyLogListener` from overwriting same-day archives on POSIX systems by atomically reserving unused archive names before moving the active log; start compression only after a successful move [PR781](https://github.com/jpos/jPOS/pull/781)
 - Preserve log contents on rotation and compression failures: clean up only successfully reserved archive names, stop `RotateLogListener` numbered rotation on real move failures and attempt to reopen the active log, and publish compressed output only after successful compression and stream closure. Retain the raw archive on compression/publication failure (possibly under a compressed suffix), report failures, and fall back to the 128 KiB default for non-positive compression buffer sizes [PR782](https://github.com/jpos/jPOS/pull/782)
+- End `ISOServer` sessions normally when a request listener deliberately disconnects the channel, avoiding a subsequent receive and spurious `session-error` ("unconnected ISOChannel"). Preserve listener dispatch, disconnect/`SessionEnd` events, and logging of genuine receive, listener, and cleanup failures [PR784](https://github.com/jpos/jPOS/pull/784)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
