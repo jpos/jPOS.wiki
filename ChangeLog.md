@@ -83,6 +83,9 @@
 - Upgrade Jackson to 2.22.2, Bouncy Castle provider to 1.85.2, JLine to 4.4.3, SnakeYAML to 2.7, Micrometer core/Prometheus to 1.17.1, and JUnit to 6.1.3. Keep `bcpg`/`bcutil` at 1.85 and declare the provider explicitly for published Maven dependencies [PR777](https://github.com/jpos/jPOS/pull/777)
 - Fix `ISODate.parseISODate()` year inference for leap-day dates: evaluate candidate years independently so February 29 is not corrupted into March 1 by Calendar normalization. Reset all date/time fields between candidates to prevent DST-gap normalization from shifting later candidates, and capture the reference year before applying input fields so rollover cannot shift the candidate-year window [PR779](https://github.com/jpos/jPOS/pull/779)
 
+- Prevent `DailyLogListener` from overwriting same-day archives on POSIX systems by atomically reserving unused archive names before moving the active log; start compression only after a successful move [PR781](https://github.com/jpos/jPOS/pull/781)
+- Preserve log contents on rotation and compression failures: clean up only successfully reserved archive names, stop `RotateLogListener` numbered rotation on real move failures and attempt to reopen the active log, and publish compressed output only after successful compression and stream closure. Retain the raw archive on compression/publication failure (possibly under a compressed suffix), report failures, and fall back to the 128 KiB default for non-positive compression buffer sizes [PR782](https://github.com/jpos/jPOS/pull/782)
+
 ## jPOS 3.0.1 -- released 2026-02-15
 
 - ProtectDebugInfo should implement Configurable [5eb548c0](https://github.com/jpos/jPOS/commit/5eb548c0a497feb1f866566ebc8a03303312f96e)
