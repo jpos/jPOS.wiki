@@ -87,6 +87,7 @@
 - Preserve log contents on rotation and compression failures: clean up only successfully reserved archive names, stop `RotateLogListener` numbered rotation on real move failures and attempt to reopen the active log, and publish compressed output only after successful compression and stream closure. Retain the raw archive on compression/publication failure (possibly under a compressed suffix), report failures, and fall back to the 128 KiB default for non-positive compression buffer sizes [PR782](https://github.com/jpos/jPOS/pull/782)
 - End `ISOServer` sessions normally when a request listener deliberately disconnects the channel, avoiding a subsequent receive and spurious `session-error` ("unconnected ISOChannel"). Preserve listener dispatch, disconnect/`SessionEnd` events, and logging of genuine receive, listener, and cleanup failures [PR784](https://github.com/jpos/jPOS/pull/784)
 - Fix `ThroughputControl` polling intervals to scale with the configured period (10%, bounded to 50–500 ms) instead of always using 50 ms, reducing wakeups at the cost of coarser throttled-call responsiveness; configured rate limits remain unchanged [PR785](https://github.com/jpos/jPOS/pull/785)
+- Upgrade Jackson core/databind/Java Time/XML to 2.22.3, Bouncy Castle provider/OpenPGP/utility artifacts to 1.86, JLine to 4.4.6, and Mockito core/Jupiter to 5.24.0; reunify the Bouncy Castle version pin after the separate provider-only patch [PR786](https://github.com/jpos/jPOS/pull/786)
 
 ## jPOS 3.0.1 -- released 2026-02-15
 
