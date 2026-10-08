@@ -7,6 +7,7 @@
 
 ## jPOS 3.0.3-SNAPSHOT
 
+- Allow `CheckFields` mandatory and optional field lists to be split across repeated properties; concatenate values in declaration order instead of silently ignoring later declarations. Single-property behavior is unchanged; fields in later mandatory declarations are now required. [PR788](https://github.com/jpos/jPOS/pull/788)
 - Bound Java deserialization by object depth, reference count, array length, and stream bytes in `Serializer`, `NativePackager`, and `JESpace`; add configurable limits and validate array component types and exact-class/package allow-list entries. `NativePackager` uses `deserialization-max-*` properties and `JESpace` uses `serial.max-*` parameters. [3503fd767](https://github.com/jpos/jPOS/commit/3503fd767)
 - Require explicit permission to restore legacy `ISOMsg` packager metadata and validate packager types and filters before class initialization. Compatibility opt-ins are `allow-packager-metadata` for `NativePackager` and `serial.allow-packager-metadata` for `JESpace` (both default false). Validate `SimpleKeyFile` key classes without instantiating the configured class. [11b3f1f3a](https://github.com/jpos/jPOS/commit/11b3f1f3a) [0c01fcf0a](https://github.com/jpos/jPOS/commit/0c01fcf0a)
 - Validate configured packager, validator, tag-mapper, and CLI command classes against their expected types before initialization or construction. [4bbbac762](https://github.com/jpos/jPOS/commit/4bbbac762)
