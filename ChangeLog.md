@@ -27,6 +27,12 @@
 - Validate fixed-length, amount, and bitmap inputs, including truncated secondary/tertiary bitmaps and invalid hexadecimal or BCD data. Bound terminated-field reads, reject missing or embedded terminators, and validate tag widths and hexadecimal tags. [50ba38ac9](https://github.com/jpos/jPOS/commit/50ba38ac9) [bda8ff5af](https://github.com/jpos/jPOS/commit/bda8ff5af)
 - Add a deterministic security regression harness with bounded mutations and reproducible seeds, plus malformed TLV/XML corpus coverage and focused regression tests for deserialization, channels, reflection, and field packagers. [84e152a83](https://github.com/jpos/jPOS/commit/84e152a83) [22e7b6d5e](https://github.com/jpos/jPOS/commit/22e7b6d5e) [fc35967eb](https://github.com/jpos/jPOS/commit/fc35967eb)
 - Validate child-packager consumed lengths in composite ISO, subfield, tagged-sequence, and BER-TLV unpacking; reject negative or excessive consumption and require forward progress in input-driven loops while preserving supported zero-length placeholder fields. Report missing field packagers in CTC and Base1 subfields as `ISOException`. Harden BER-TLV tag/length decoding against truncated or oversized prefixes and unsupported indefinite lengths, accounting for interpreter packed widths. Add regression coverage for consumption validation and malformed BER-TLV prefixes. [ef01ebb9b3](https://github.com/jpos/jPOS/commit/ef01ebb9b3)
+- Reject variable-length binary fields that exceed the configured maximum when packing. [PR801](https://github.com/jpos/jPOS/pull/801)
+- Initialize default configuration and an executor for `ISOServer` instances used without an explicit configuration. [PR803](https://github.com/jpos/jPOS/pull/803)
+- Enforce `ISOServer` session limits before submitting sessions and release permits on submission or session failures. [PR804](https://github.com/jpos/jPOS/pull/804)
+- Fix `ISOServer` allow/deny checks throwing `NullPointerException` when a client has no exact-IP rule, allowing wildcard rules to be evaluated. [PR806](https://github.com/jpos/jPOS/pull/806)
+- Disconnect denied `ISOServer` clients through normal session cleanup and emit session-end events instead of a server-shutdown event. [PR808](https://github.com/jpos/jPOS/pull/808)
+- Decode `NACChannel` TPDU header strings as hexadecimal rather than BCD, correctly handling A–F digits. [PR812](https://github.com/jpos/jPOS/pull/812)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
@@ -264,6 +270,10 @@
 ## jPOS 2.1.11-SNAPSHOT
 - Early detection of dead peer [ec7d1a3c](https://github.com/jpos/jPOS/commit/ec7d1a3c6fa325586cf77b992c2b75475e72352c)
 - Allow Environment to resolve multiline strings [PR608](https://github.com/jpos/jPOS/pull/608)
+- Use a separate disconnect lock for each `ChannelAdaptor`, avoiding synchronization on the shared `Boolean.TRUE` object. [PR586](https://github.com/jpos/jPOS/pull/586)
+- Honor the `debug` configuration property in `JCESecurityModule`. [PR667](https://github.com/jpos/jPOS/pull/667)
+- Prevent concurrent channel-map updates from causing `ConcurrentModificationException` in `ISOServer` diagnostics. [PR539](https://github.com/jpos/jPOS/pull/539)
+- Decode `NACChannel` TPDU header strings as hexadecimal rather than BCD, correctly handling A–F digits. [PR537](https://github.com/jpos/jPOS/pull/537)
 
 ## jPOS 2.1.10 - released 2025-03-09
 
