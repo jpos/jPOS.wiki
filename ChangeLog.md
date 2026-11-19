@@ -35,6 +35,7 @@
 - Decode `NACChannel` TPDU header strings as hexadecimal rather than BCD, correctly handling A–F digits. [PR812](https://github.com/jpos/jPOS/pull/812)
 - Add conditional field rules to `CheckFields`, requiring companion fields or any-of alternatives when a trigger field is present. [PR813](https://github.com/jpos/jPOS/pull/813)
 - Add DE-113.79 (PIN Step-up Continuation) to `cmf.xml` and `cmfv3.xml` [PR814](https://github.com/jpos/jPOS/pull/814)
+- Fix the `listJars` diagnostic task on Gradle 9 by replacing removed configuration and directory APIs. [PR815](https://github.com/jpos/jPOS/pull/815)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
