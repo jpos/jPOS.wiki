@@ -38,6 +38,7 @@
 - Fix the `listJars` diagnostic task on Gradle 9 by replacing removed configuration and directory APIs. [PR815](https://github.com/jpos/jPOS/pull/815)
 - Upgrade Jackson to 2.23.0, Commons Lang to 3.22.0, Micrometer to 1.17.3, and Mockito to 5.25.0. [PR816](https://github.com/jpos/jPOS/pull/816)
 - Upgrade Bouncy Castle to 1.87 and JLine to 4.7.1. [PR817](https://github.com/jpos/jPOS/pull/817)
+- Reject non-ASCII digits in `ISOAmount` values and non-decimal BCD value nibbles when unpacking `IFB_NUMERIC` (including `IFB_AMOUNT2003`), preventing malformed amounts from being interpreted as exponent notation. Padding nibbles remain accepted; fields carrying hexadecimal values must use an appropriate packager or explicit interpreter. [PR818](https://github.com/jpos/jPOS/pull/818)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
