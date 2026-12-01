@@ -37,6 +37,7 @@
 - Add DE-113.79 (PIN Step-up Continuation) to `cmf.xml` and `cmfv3.xml` [PR814](https://github.com/jpos/jPOS/pull/814)
 - Fix the `listJars` diagnostic task on Gradle 9 by replacing removed configuration and directory APIs. [PR815](https://github.com/jpos/jPOS/pull/815)
 - Upgrade Jackson to 2.23.0, Commons Lang to 3.22.0, Micrometer to 1.17.3, and Mockito to 5.25.0. [PR816](https://github.com/jpos/jPOS/pull/816)
+- Upgrade Bouncy Castle to 1.87 and JLine to 4.7.1. [PR817](https://github.com/jpos/jPOS/pull/817)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
