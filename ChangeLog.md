@@ -4,6 +4,7 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
+- Fix `TxnId` conformance: use locale-independent ASCII output and 12-character zero-padded RRNs, reject malformed RRNs and invalid day-of-year values, and standardize invalid-timestamp and null-input exceptions. [PR823](https://github.com/jpos/jPOS/pull/823)
 
 ## jPOS 3.0.3-SNAPSHOT
 
