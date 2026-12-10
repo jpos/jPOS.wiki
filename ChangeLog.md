@@ -5,6 +5,7 @@
 
 ----
 - Fix `TxnId` conformance: use locale-independent ASCII output and 12-character zero-padded RRNs, reject malformed RRNs and invalid day-of-year values, and standardize invalid-timestamp and null-input exceptions. [PR823](https://github.com/jpos/jPOS/pull/823)
+- Fix `GZIPChannel` reading past a GZIP trailer on Java 25 and corrupting the next frame, preserving back-to-back message reception across JDK versions. [PR810](https://github.com/jpos/jPOS/pull/810)
 
 ## jPOS 3.0.3-SNAPSHOT
 
