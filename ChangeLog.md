@@ -4,8 +4,6 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
-- Fix `TxnId` conformance: use locale-independent ASCII output and 12-character zero-padded RRNs, reject malformed RRNs and invalid day-of-year values, and standardize invalid-timestamp and null-input exceptions. [PR823](https://github.com/jpos/jPOS/pull/823)
-- Fix `GZIPChannel` reading past a GZIP trailer on Java 25 and corrupting the next frame, preserving back-to-back message reception across JDK versions. [PR810](https://github.com/jpos/jPOS/pull/810)
 
 ## jPOS 3.0.3-SNAPSHOT
 
@@ -44,6 +42,9 @@
 - Upgrade Bouncy Castle to 1.87 and JLine to 4.7.1. [PR817](https://github.com/jpos/jPOS/pull/817)
 - Reject any character other than ASCII `0`-`9` in `ISOAmount` values and non-decimal BCD value nibbles when unpacking `IFB_NUMERIC` (including `IFB_AMOUNT2003`), preventing malformed amounts from being interpreted as exponent notation. Padding nibbles remain accepted; fields carrying hexadecimal values must use an appropriate packager or explicit interpreter. [PR818](https://github.com/jpos/jPOS/pull/818)
 - Add `APPROVAL_CODE`, `RRN`, `STAN`, and `LIFECYCLE_ID` validation and context extraction to `CheckFields`, and update the participant guide. [PR821](https://github.com/jpos/jPOS/pull/821)
+- Fix `TxnId` conformance: use locale-independent ASCII output and 12-character zero-padded RRNs, reject malformed RRNs and invalid day-of-year values, and standardize invalid-timestamp and null-input exceptions. [PR823](https://github.com/jpos/jPOS/pull/823)
+- Fix `GZIPChannel` reading past a GZIP trailer on Java 25 and corrupting the next frame, preserving back-to-back message reception across JDK versions. [PR810](https://github.com/jpos/jPOS/pull/810)
+- Fix `ISOUtil` EBCDIC output length, charset-independent hex decoding, and strict BCD/hex validation; reject invalid buffer slices before writing while preserving valid BCD padding and merge behavior. [PR828](https://github.com/jpos/jPOS/pull/828)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
