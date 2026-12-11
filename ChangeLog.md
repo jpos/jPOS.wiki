@@ -4,6 +4,7 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
+- Fix `ISOUtil` bitmap handling, decimal padding, PAN/Track 2 masking and buffer validation; overwrite complete BCD/hex fields instead of merging bytes, reject bitmap overflow, and document TCK-covered contracts. [PR830](https://github.com/jpos/jPOS/pull/830)
 
 ## jPOS 3.0.3-SNAPSHOT
 
