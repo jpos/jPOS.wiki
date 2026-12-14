@@ -4,8 +4,6 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
-- Upgrade Jackson core, databind, Java-time and XML modules to 2.23.1. [PR833](https://github.com/jpos/jPOS/pull/833)
-- Upgrade Micrometer core and Prometheus registry to 1.18.0. [PR834](https://github.com/jpos/jPOS/pull/834)
 
 ## jPOS 3.0.3-SNAPSHOT
 
@@ -49,6 +47,8 @@
 - Fix `ISOUtil` EBCDIC output length, charset-independent hex decoding, and strict BCD/hex validation; reject invalid buffer slices before writing while preserving valid BCD padding and merge behavior. [PR828](https://github.com/jpos/jPOS/pull/828)
 - Fix `ISOUtil` bitmap handling, decimal padding, PAN/Track 2 masking and buffer validation; overwrite complete BCD/hex fields instead of merging bytes, reject bitmap overflow, and document TCK-covered contracts. [PR830](https://github.com/jpos/jPOS/pull/830)
 - Harden `ISOUtil` bitmap validation and text helpers; make numeric/alphanumeric checks ASCII-only with explicit Unicode alternatives, fix signed amount formatting, and extend XMLPackager Unicode escape decoding. [PR832](https://github.com/jpos/jPOS/pull/832)
+- Upgrade Jackson core, databind, Java-time and XML modules to 2.23.1. [PR833](https://github.com/jpos/jPOS/pull/833)
+- Upgrade Micrometer core and Prometheus registry to 1.18.0. [PR834](https://github.com/jpos/jPOS/pull/834)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
