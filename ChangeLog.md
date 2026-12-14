@@ -4,6 +4,8 @@
 - [jPOS-EE ChangeLog](https://github.com/jpos/jPOS-EE/wiki/ChangeLog)
 
 ----
+- Upgrade Jackson core, databind, Java-time and XML modules to 2.23.1. [PR833](https://github.com/jpos/jPOS/pull/833)
+- Upgrade Micrometer core and Prometheus registry to 1.18.0. [PR834](https://github.com/jpos/jPOS/pull/834)
 
 ## jPOS 3.0.3-SNAPSHOT
 
