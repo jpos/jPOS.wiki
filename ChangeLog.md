@@ -49,6 +49,7 @@
 - Harden `ISOUtil` bitmap validation and text helpers; make numeric/alphanumeric checks ASCII-only with explicit Unicode alternatives, fix signed amount formatting, and extend XMLPackager Unicode escape decoding. [PR832](https://github.com/jpos/jPOS/pull/832)
 - Upgrade Jackson core, databind, Java-time and XML modules to 2.23.1. [PR833](https://github.com/jpos/jPOS/pull/833)
 - Upgrade Micrometer core and Prometheus registry to 1.18.0. [PR834](https://github.com/jpos/jPOS/pull/834)
+- Fix intermittent certificate validation failures in concurrent calls to `JCESecurityModule` by using a fresh SHA-1 digest per operation. (Reported by Ayman A. M. Suliman [@aymenread1](https://github.com/aymenread1)) [PR838](https://github.com/jpos/jPOS/pull/838)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
