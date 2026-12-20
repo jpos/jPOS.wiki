@@ -51,6 +51,7 @@
 - Upgrade Micrometer core and Prometheus registry to 1.18.0. [PR834](https://github.com/jpos/jPOS/pull/834)
 - Fix intermittent certificate validation failures in concurrent calls to `JCESecurityModule` by using a fresh SHA-1 digest per operation. (Reported by Ayman A. M. Suliman [@aymenread1](https://github.com/aymenread1)) [PR838](https://github.com/jpos/jPOS/pull/838)
 - Add DE 113.33 (Related Transaction Identifier) to the `cmf.xml` and `cmfv3.xml` packagers. [PR839](https://github.com/jpos/jPOS/pull/839)
+- Add `Q2.shutdown(int status)` to set the process exit status on shutdown. The first nonzero status takes precedence. [PR836](https://github.com/jpos/jPOS/pull/836)
 
 ## jPOS 3.0.2 -- released 2026-09-30 
 - Fix path traversal in `ENABLE`/`DISABLE` CLI commands by canonicalizing deploy paths and rejecting resolved files outside the deploy directory, blocking inputs such as `../../etc/passwd` [991400fde](https://github.com/jpos/jPOS/commit/991400fde)
